@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T19:02:34Z",
+  "generated_at": "2026-12-23T19:14:23Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
     "discoveries": 135,
     "correlations": 109,
     "hypotheses": 17,
-    "reviews": 14,
-    "open_reviews": 9,
+    "reviews": 15,
+    "open_reviews": 10,
     "questions": 14,
     "phenomena": 16,
     "journal": 8,
@@ -52,7 +52,7 @@
     "discovery": "D-0136",
     "correlation": "C-0110",
     "hypothesis": "H-0018",
-    "review": "COM-0015",
+    "review": "COM-0016",
     "journal": "J-0009",
     "question": "Q-15",
     "phenomenon": "P-17",
@@ -2961,6 +2961,16 @@
         "priority": "Haute",
         "status": "Nouveau",
         "file": "reviews/COM-0014.md"
+      },
+      {
+        "id": "COM-0015",
+        "date": "23/12/2026",
+        "author": "Thelgaar",
+        "review_type": "Test mathématique / falsification",
+        "target_ids": "H-0017, H-0015, D-0134, COM-0014, Q-10",
+        "priority": "Haute",
+        "status": "Nouveau",
+        "file": "reviews/COM-0015.md"
       }
     ],
     "questions": [

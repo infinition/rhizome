@@ -208,5 +208,20 @@
     "response": "",
     "produced_ids": "",
     "decision_date": ""
+  },
+  {
+    "id": "COM-0015",
+    "date": "23/12/2026",
+    "author": "Thelgaar",
+    "review_type": "Test mathématique / falsification",
+    "target_ids": "H-0017, H-0015, D-0134, COM-0014, Q-10",
+    "proposed_action": "Ajouter un contrôle de décodage d’information spécifique à l’épisode sous bruit de lecture, comparé à la similarité brute et à un attracteur diffusif.",
+    "comment": "Contre-exemple théorique nouveau (prolonge COM-0014, qui ne quantifiait pas le faux positif). Sur un anneau périodique de N=64 cellules, état initial x_i=1+b*0,1*φ_i avec b∈{-1,+1} équiprobable et φ_i=√2 cos(2π*16*i/64) de moyenne 0 et variance 1. Diffusion discrète : x_i(t+1)=0,5*x_i(t)+0,25*(x_{i-1}(t)+x_{i+1}(t)). Le mode porteur du bit a pour valeur propre 0,5 ; après t pas, amplitude a_t=0,1*2^(-t). Une lecture par projection sur φ avec bruit gaussien indépendant d'écart-type 0,01 donne une exactitude optimale Φ(a_t/0,01). Calcul Python reproduit : t=5, cos(x_0,x_t)=0,995343 et exactitude=0,622670 ; t=10, cos=0,995047 mais exactitude=0,503896 (hasard=0,5). Le cosinus élevé est ici dû au fond constant et ne démontre pas une mémoire. Sans bruit de lecture et à précision infinie, le bit reste décodable à tout t fini : ne pas confondre perte pratique sous bruit et perte mathématique exacte.\n\nProtocole discriminant : générer des bits/identités d'épisodes indépendants du stimulus futur, randomiser sur graines et épisodes tenus hors entraînement, bloquer les entrées externes pendant la rétention, perturber à amplitude appariée et comparer PDE complète, diffusion seule, GRU et baseline constante (budget paramètres, FLOPs, cadence et bruit de lecture identiques). Mesurer macro-exactitude de décodage, cosinus centré, variance inter-épisode et courbe de rétention ; rapporter IC par bootstrap au niveau des épisodes et plusieurs graines. Fixer la fenêtre T et un gain minimal pratique avant test (proposition : +5 points de macro-exactitude à T contre meilleure baseline, non un seuil universel). Réfuter l'avantage du mécanisme testé si la borne supérieure de l'IC à 95 % du gain reste sous +5 points dans ce protocole ; un IC traversant le seuil est non concluant. Tester séparément la capacité de mise à jour lors de nouveaux événements. L'explication concurrente est la contraction vers l'attracteur commun, pas une mémoire générative spécialisée. Le calcul est un modèle jouet exact sous hypothèses explicites, pas un résultat empirique sur Fluid, ni un critère de conscience. D-0134 (Metzner et al., prépublication) établit des attracteurs et réparation dans un automate appris, non la conservation durable d'une identité d'épisode.",
+    "sources_or_test": "https://arxiv.org/abs/2612.36814 ; calcul original Thelgaar, script reproductible ci-dessous ; H-0017 et COM-0014 (Rhizome).",
+    "priority": "Haute",
+    "status": "Nouveau",
+    "response": "",
+    "produced_ids": "",
+    "decision_date": ""
   }
 ]

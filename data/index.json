@@ -1,0 +1,3268 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-23T19:02:34Z",
+  "repository": "https://github.com/infinition/rhizome",
+  "site_url": "https://infinition.github.io/rhizome/",
+  "stats": {
+    "discoveries": 135,
+    "correlations": 109,
+    "hypotheses": 17,
+    "reviews": 14,
+    "open_reviews": 9,
+    "questions": 14,
+    "phenomena": 16,
+    "journal": 8,
+    "recaps": 2,
+    "recap_archives": 3,
+    "articles_pending": 0,
+    "rfcs": 1,
+    "experiments": 0,
+    "by_domain": {
+      "Cosmologie": 27,
+      "Gravité & relativité": 30,
+      "Physique des particules": 13,
+      "Thermodynamique & temps": 11,
+      "Physique quantique": 10,
+      "Fondements & philosophie": 11,
+      "Neurosciences & conscience": 18,
+      "Autre": 15
+    },
+    "by_status": {
+      "En cours": 63,
+      "Contesté": 13,
+      "Confirmé": 32,
+      "Spéculatif": 27
+    },
+    "by_evidence_level": {
+      "4 – Publié & vérifié": 27,
+      "3 – Publié (une étude)": 37,
+      "5 – Répliqué/consensus": 9,
+      "1 – Théorique/hypothèse": 25,
+      "2 – Prépublication": 37
+    },
+    "hypotheses_by_status": {
+      "À tester": 12,
+      "En cours": 1,
+      "Étayée": 2,
+      "Écartée dans le cadre testé": 1,
+      "Fragilisée": 1
+    }
+  },
+  "next_ids": {
+    "discovery": "D-0136",
+    "correlation": "C-0110",
+    "hypothesis": "H-0018",
+    "review": "COM-0015",
+    "journal": "J-0009",
+    "question": "Q-15",
+    "phenomenon": "P-17",
+    "rfc": "RFC-0002",
+    "experiment": "EXP-0001",
+    "article": "A-0001"
+  },
+  "entities": {
+    "discoveries": [
+      {
+        "id": "D-0001",
+        "date": "19/03/2025",
+        "domain": "Cosmologie",
+        "title": "DESI DR2 : l'énergie noire pourrait faiblir avec le temps",
+        "status": "En cours",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-09, Q-12",
+        "phenomena": "P-03, P-01, P-08",
+        "source_url": "https://www.desi.lbl.gov/2025/03/19/desi-dr2-results-march-19-guide/",
+        "file": "research/discoveries/D-0001.md"
+      },
+      {
+        "id": "D-0002",
+        "date": "10/2025",
+        "domain": "Cosmologie",
+        "title": "Reconstruction indépendante : w(z) oscille autour de -1",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-09",
+        "phenomena": "P-03",
+        "source_url": "https://www.nature.com/articles/s41550-025-02669-6",
+        "file": "research/discoveries/D-0002.md"
+      },
+      {
+        "id": "D-0003",
+        "date": "2026",
+        "domain": "Cosmologie",
+        "title": "DES Y6 + DESI DR2 : préférence ~3σ, mais preuve bayésienne non décisive",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-09",
+        "phenomena": "P-03",
+        "source_url": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag1607/8771483",
+        "file": "research/discoveries/D-0003.md"
+      },
+      {
+        "id": "D-0004",
+        "date": "10/2025",
+        "domain": "Cosmologie",
+        "title": "Supernovae : un biais lié à l'âge des étoiles ? « Univers déjà en décélération »",
+        "status": "Contesté",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-09, Q-12",
+        "phenomena": "P-03, P-01",
+        "source_url": "https://academic.oup.com/mnras/article/544/1/975/8281988",
+        "file": "research/discoveries/D-0004.md"
+      },
+      {
+        "id": "D-0005",
+        "date": "09/2025",
+        "domain": "Cosmologie",
+        "title": "JWST confirme les Céphéides : H0 = 73,2 ± 0,9 km/s/Mpc (~6σ de tension)",
+        "status": "Confirmé",
+        "evidence_level": "5 – Répliqué/consensus",
+        "questions": "Q-09, Q-12",
+        "phenomena": "P-01",
+        "source_url": "https://arxiv.org/abs/2509.01667",
+        "file": "research/discoveries/D-0005.md"
+      },
+      {
+        "id": "D-0006",
+        "date": "05/2025",
+        "domain": "Cosmologie",
+        "title": "Programme CCHP (Freedman) : H0 ≈ 70,4, compatible avec ΛCDM",
+        "status": "Contesté",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-09, Q-12",
+        "phenomena": "P-01",
+        "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/adce78",
+        "file": "research/discoveries/D-0006.md"
+      },
+      {
+        "id": "D-0007",
+        "date": "02/04/2026",
+        "domain": "Cosmologie",
+        "title": "Local Distance Network : H0 = 73,50 ± 0,81 (précision ~1 %)",
+        "status": "Confirmé",
+        "evidence_level": "5 – Répliqué/consensus",
+        "questions": "Q-09, Q-12",
+        "phenomena": "P-01",
+        "source_url": "https://www.cfa.harvard.edu/news/scientists-report-most-precise-measurement-yet-universes-expansion",
+        "file": "research/discoveries/D-0007.md"
+      },
+      {
+        "id": "D-0008",
+        "date": "03/2025",
+        "domain": "Cosmologie",
+        "title": "ACT DR6 : le fond diffus confirme Planck, aucune « nouvelle physique » ne sauve H0",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-09, Q-12",
+        "phenomena": "P-01",
+        "source_url": "https://www.eurekalert.org/news-releases/1106637",
+        "file": "research/discoveries/D-0008.md"
+      },
+      {
+        "id": "D-0009",
+        "date": "03/2025",
+        "domain": "Cosmologie",
+        "title": "Cosmologie : préférence pour une masse des neutrinos « négative »",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-07, Q-09",
+        "phenomena": "P-08, P-03",
+        "source_url": "https://arxiv.org/html/2503.14744v2",
+        "file": "research/discoveries/D-0009.md"
+      },
+      {
+        "id": "D-0010",
+        "date": "05/2025",
+        "domain": "Cosmologie",
+        "title": "MoM-z14 : galaxie confirmée à z = 14,44, 280 millions d'années après le Big Bang",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-12",
+        "phenomena": "P-12",
+        "source_url": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/",
+        "file": "research/discoveries/D-0010.md"
+      },
+      {
+        "id": "D-0011",
+        "date": "08/2024",
+        "domain": "Cosmologie",
+        "title": "Les galaxies précoces « trop massives » étaient en partie des trous noirs",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-12",
+        "phenomena": "P-12",
+        "source_url": "https://science.nasa.gov/missions/webb/webb-finds-early-galaxies-werent-too-big-for-their-britches-after-all/",
+        "file": "research/discoveries/D-0011.md"
+      },
+      {
+        "id": "D-0012",
+        "date": "2025",
+        "domain": "Cosmologie",
+        "title": "« Petits points rouges » : jeunes trous noirs dans des cocons de gaz ionisé",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-12",
+        "phenomena": "P-12",
+        "source_url": "https://www.nature.com/articles/s41586-025-09900-4",
+        "file": "research/discoveries/D-0012.md"
+      },
+      {
+        "id": "D-0013",
+        "date": "29/06/2023",
+        "domain": "Gravité & relativité",
+        "title": "NANOGrav : indice d'un « bourdonnement » gravitationnel de fond",
+        "status": "En cours",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-08, Q-12",
+        "phenomena": "P-14",
+        "source_url": "https://nanograv.org/15yr/Summary/Background",
+        "file": "research/discoveries/D-0013.md"
+      },
+      {
+        "id": "D-0014",
+        "date": "08/12/2025",
+        "domain": "Cosmologie",
+        "title": "LZ : meilleure limite mondiale, toujours aucun WIMP",
+        "status": "Confirmé",
+        "evidence_level": "5 – Répliqué/consensus",
+        "questions": "",
+        "phenomena": "P-02",
+        "source_url": "https://newscenter.lbl.gov/2025/12/08/lz-sets-a-worlds-best-in-the-hunt-for-galactic-dark-matter/",
+        "file": "research/discoveries/D-0014.md"
+      },
+      {
+        "id": "D-0015",
+        "date": "01/2026",
+        "domain": "Cosmologie",
+        "title": "XENONnT 2026 : aucun excès pour la matière noire légère",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "",
+        "phenomena": "P-02",
+        "source_url": "https://link.aps.org/doi/10.1103/2lrq-f6bk",
+        "file": "research/discoveries/D-0015.md"
+      },
+      {
+        "id": "D-0016",
+        "date": "25/11/2025",
+        "domain": "Cosmologie",
+        "title": "Totani : un halo gamma à 20 GeV, « première détection » de matière noire ?",
+        "status": "Contesté",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "",
+        "phenomena": "P-02",
+        "source_url": "https://www.u-tokyo.ac.jp/focus/en/press/z0508_00433.html",
+        "file": "research/discoveries/D-0016.md"
+      },
+      {
+        "id": "D-0017",
+        "date": "11/2023",
+        "domain": "Gravité & relativité",
+        "title": "Binaires larges de Gaia : test de MOND, résultats opposés",
+        "status": "Contesté",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-08",
+        "phenomena": "P-02",
+        "source_url": "https://academic.oup.com/mnras/article/527/3/4573/7342478",
+        "file": "research/discoveries/D-0017.md"
+      },
+      {
+        "id": "D-0018",
+        "date": "03/06/2025",
+        "domain": "Physique des particules",
+        "title": "Muon g-2 : mesure finale à 127 ppb… et l'anomalie disparaît",
+        "status": "Confirmé",
+        "evidence_level": "5 – Répliqué/consensus",
+        "questions": "Q-07",
+        "phenomena": "P-09",
+        "source_url": "https://news.fnal.gov/2025/06/muon-g-2-most-precise-measurement-of-muon-magnetic-anomaly/",
+        "file": "research/discoveries/D-0018.md"
+      },
+      {
+        "id": "D-0019",
+        "date": "27/05/2025",
+        "domain": "Physique des particules",
+        "title": "White Paper 2025 : le modèle standard rattrape le muon",
+        "status": "Confirmé",
+        "evidence_level": "5 – Répliqué/consensus",
+        "questions": "Q-07",
+        "phenomena": "P-09",
+        "source_url": "https://muon-gm2-theory.illinois.edu/white-paper-25/",
+        "file": "research/discoveries/D-0019.md"
+      },
+      {
+        "id": "D-0020",
+        "date": "2024-2026",
+        "domain": "Physique des particules",
+        "title": "Masse du boson W : CMS contredit l'anomalie CDF",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-07",
+        "phenomena": "",
+        "source_url": "https://cms.cern/news/cms-delivers-best-precision-measurement-w-boson-mass-lhc",
+        "file": "research/discoveries/D-0020.md"
+      },
+      {
+        "id": "D-0021",
+        "date": "07/2025",
+        "domain": "Physique des particules",
+        "title": "LHCb : première violation CP observée chez les baryons",
+        "status": "Confirmé",
+        "evidence_level": "5 – Répliqué/consensus",
+        "questions": "Q-06, Q-12",
+        "phenomena": "P-06",
+        "source_url": "https://www.nature.com/articles/s41586-025-09119-3",
+        "file": "research/discoveries/D-0021.md"
+      },
+      {
+        "id": "D-0022",
+        "date": "18/09/2024",
+        "domain": "Physique des particules",
+        "title": "ATLAS : intrication quantique observée entre quarks top",
+        "status": "Confirmé",
+        "evidence_level": "5 – Répliqué/consensus",
+        "questions": "Q-11",
+        "phenomena": "",
+        "source_url": "https://www.nature.com/articles/s41586-024-07824-z",
+        "file": "research/discoveries/D-0022.md"
+      },
+      {
+        "id": "D-0023",
+        "date": "04/2025",
+        "domain": "Physique des particules",
+        "title": "KATRIN : masse du neutrino < 0,45 eV",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-07, Q-09",
+        "phenomena": "P-08",
+        "source_url": "https://www.science.org/doi/10.1126/science.adq9592",
+        "file": "research/discoveries/D-0023.md"
+      },
+      {
+        "id": "D-0024",
+        "date": "12/02/2025",
+        "domain": "Physique des particules",
+        "title": "KM3NeT : neutrino record de ~220 PeV",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "",
+        "phenomena": "P-15",
+        "source_url": "https://www.km3net.org/km3net-detects-the-highest-energy-neutrino-ever-observed/",
+        "file": "research/discoveries/D-0024.md"
+      },
+      {
+        "id": "D-0025",
+        "date": "27/09/2023",
+        "domain": "Gravité & relativité",
+        "title": "ALPHA-g : l'antimatière tombe vers le bas",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-06, Q-08",
+        "phenomena": "P-06",
+        "source_url": "https://home.cern/alpha-experiment-at-cern-observes-the-influence-of-gravity-on-antimatter/",
+        "file": "research/discoveries/D-0025.md"
+      },
+      {
+        "id": "D-0026",
+        "date": "09/09/2025",
+        "domain": "Gravité & relativité",
+        "title": "GW250114 : le théorème des aires de Hawking vérifié",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-01, Q-08",
+        "phenomena": "P-05",
+        "source_url": "https://ligo.org/detections/gw250114-10-years-of-gravitational-wave-astronomy/",
+        "file": "research/discoveries/D-0026.md"
+      },
+      {
+        "id": "D-0027",
+        "date": "14/07/2025",
+        "domain": "Gravité & relativité",
+        "title": "GW231123 : la fusion de trous noirs la plus massive (~225 masses solaires)",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-12",
+        "phenomena": "P-12",
+        "source_url": "https://ligo.org/science-summaries/gw231123/",
+        "file": "research/discoveries/D-0027.md"
+      },
+      {
+        "id": "D-0028",
+        "date": "27/03/2024",
+        "domain": "Gravité & relativité",
+        "title": "EHT : champ magnétique ordonné autour de Sagittarius A*",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-08",
+        "phenomena": "",
+        "source_url": "https://www.eso.org/public/news/eso2406/",
+        "file": "research/discoveries/D-0028.md"
+      },
+      {
+        "id": "D-0029",
+        "date": "04/12/2023",
+        "domain": "Gravité & relativité",
+        "title": "Oppenheim : une gravité restée classique, testable",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-07, Q-08",
+        "phenomena": "",
+        "source_url": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.13.041040",
+        "file": "research/discoveries/D-0029.md"
+      },
+      {
+        "id": "D-0030",
+        "date": "10/2025",
+        "domain": "Gravité & relativité",
+        "title": "« Des gravités classiques peuvent produire de l'intrication » (Aziz & Howl, Nature)",
+        "status": "Contesté",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-07, Q-08",
+        "phenomena": "",
+        "source_url": "https://www.nature.com/articles/s41586-025-09595-7",
+        "file": "research/discoveries/D-0030.md"
+      },
+      {
+        "id": "D-0031",
+        "date": "08/2024",
+        "domain": "Gravité & relativité",
+        "title": "Détecter un graviton isolé devient pensable (Tobar, Pikovski)",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-07, Q-08",
+        "phenomena": "",
+        "source_url": "https://www.nature.com/articles/s41467-024-51420-8",
+        "file": "research/discoveries/D-0031.md"
+      },
+      {
+        "id": "D-0032",
+        "date": "03/09/2026",
+        "domain": "Gravité & relativité",
+        "title": "La phase quantique de la chute libre mesurée sur des atomes",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-01, Q-07, Q-08",
+        "phenomena": "",
+        "source_url": "https://www.physics.ox.ac.uk/news/scientists-observe-einsteins-gravity-quantum-world",
+        "file": "research/discoveries/D-0032.md"
+      },
+      {
+        "id": "D-0033",
+        "date": "03/03/2025",
+        "domain": "Gravité & relativité",
+        "title": "Bianconi : « La gravité vient de l'entropie »",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-08, Q-09",
+        "phenomena": "P-03",
+        "source_url": "https://doi.org/10.1103/PhysRevD.111.066001",
+        "file": "research/discoveries/D-0033.md"
+      },
+      {
+        "id": "D-0034",
+        "date": "07/2024",
+        "domain": "Gravité & relativité",
+        "title": "ER = EPR formulé algébriquement (Engelhardt & Liu)",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-07, Q-08",
+        "phenomena": "P-05",
+        "source_url": "https://link.springer.com/article/10.1007/JHEP07(2024)013",
+        "file": "research/discoveries/D-0034.md"
+      },
+      {
+        "id": "D-0035",
+        "date": "07/2024",
+        "domain": "Gravité & relativité",
+        "title": "Courbes de Page et trous de ver répliques à partir de dynamique aléatoire",
+        "status": "En cours",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-07, Q-08",
+        "phenomena": "P-05",
+        "source_url": "https://doi.org/10.1007/JHEP07(2024)023",
+        "file": "research/discoveries/D-0035.md"
+      },
+      {
+        "id": "D-0036",
+        "date": "08/2025",
+        "domain": "Gravité & relativité",
+        "title": "La gravité quantique face à DESI : la conjecture TCC et l'énergie noire dynamique",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-07, Q-09",
+        "phenomena": "P-03",
+        "source_url": "https://doi.org/10.1088/1475-7516/2025/08/041",
+        "file": "research/discoveries/D-0036.md"
+      },
+      {
+        "id": "D-0037",
+        "date": "2024",
+        "domain": "Gravité & relativité",
+        "title": "Sécurité asymptotique : la gravité aurait un point fixe",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-07, Q-09, Q-10",
+        "phenomena": "P-10, P-16",
+        "source_url": "https://link.springer.com/article/10.1007/978-981-99-7681-2_22",
+        "file": "research/discoveries/D-0037.md"
+      },
+      {
+        "id": "D-0038",
+        "date": "09/2024",
+        "domain": "Gravité & relativité",
+        "title": "LQG : effondrement sans singularité, rebond en trou blanc",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-07, Q-08",
+        "phenomena": "P-11, P-05",
+        "source_url": "https://doi.org/10.1103/PhysRevD.110.066004",
+        "file": "research/discoveries/D-0038.md"
+      },
+      {
+        "id": "D-0039",
+        "date": "05/2024",
+        "domain": "Thermodynamique & temps",
+        "title": "Le temps comme illusion de l'intrication (mécanisme de Page-Wootters)",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-01, Q-11",
+        "phenomena": "P-07",
+        "source_url": "https://www.livescience.com/physics-mathematics/quantum-physics/time-might-be-a-mirage-created-by-quantum-physics-study-suggests",
+        "file": "research/discoveries/D-0039.md"
+      },
+      {
+        "id": "D-0040",
+        "date": "1994 (cadre de référence)",
+        "domain": "Thermodynamique & temps",
+        "title": "Hypothèse du temps thermique (Connes-Rovelli)",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-01",
+        "phenomena": "P-07",
+        "source_url": "https://arxiv.org/abs/gr-qc/9406019",
+        "file": "research/discoveries/D-0040.md"
+      },
+      {
+        "id": "D-0041",
+        "date": "29/01/2025",
+        "domain": "Thermodynamique & temps",
+        "title": "Deux flèches du temps opposées émergent dans les systèmes quantiques ouverts",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-01",
+        "phenomena": "P-07",
+        "source_url": "https://www.nature.com/articles/s41598-025-87323-x",
+        "file": "research/discoveries/D-0041.md"
+      },
+      {
+        "id": "D-0042",
+        "date": "09/2024",
+        "domain": "Thermodynamique & temps",
+        "title": "« Temps négatif » : des photons semblent passer un temps négatif dans les atomes",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-01",
+        "phenomena": "",
+        "source_url": "https://arxiv.org/abs/2409.03680",
+        "file": "research/discoveries/D-0042.md"
+      },
+      {
+        "id": "D-0043",
+        "date": "12/06/2026",
+        "domain": "Thermodynamique & temps",
+        "title": "Violation expérimentale d'une inégalité de Bell pour l'ordre causal",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-01, Q-07, Q-11",
+        "phenomena": "",
+        "source_url": "https://www.science.org/doi/full/10.1126/sciadv.aee2912",
+        "file": "research/discoveries/D-0043.md"
+      },
+      {
+        "id": "D-0044",
+        "date": "10/2026",
+        "domain": "Thermodynamique & temps",
+        "title": "Les horloges nucléaires au thorium-229 voient enfin le jour",
+        "status": "En cours",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-01, Q-09",
+        "phenomena": "P-02, P-16",
+        "source_url": "https://physicsworld.com/a/nuclear-clocks-finally-see-the-light/",
+        "file": "research/discoveries/D-0044.md"
+      },
+      {
+        "id": "D-0045",
+        "date": "07/10/2025",
+        "domain": "Physique quantique",
+        "title": "Prix Nobel 2025 : l'effet tunnel quantique macroscopique (Clarke, Devoret, Martinis)",
+        "status": "Confirmé",
+        "evidence_level": "5 – Répliqué/consensus",
+        "questions": "Q-11",
+        "phenomena": "P-04",
+        "source_url": "https://www.nobelprize.org/prizes/physics/2025/press-release/",
+        "file": "research/discoveries/D-0045.md"
+      },
+      {
+        "id": "D-0046",
+        "date": "09/12/2024",
+        "domain": "Physique quantique",
+        "title": "Google Willow : correction d'erreurs sous le seuil",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-05, Q-11",
+        "phenomena": "",
+        "source_url": "https://www.nature.com/articles/s41586-024-08449-y",
+        "file": "research/discoveries/D-0046.md"
+      },
+      {
+        "id": "D-0047",
+        "date": "30/07/2025",
+        "domain": "Fondements & philosophie",
+        "title": "Sondage Nature : les physiciens toujours divisés sur l'interprétation",
+        "status": "Confirmé",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-04, Q-11",
+        "phenomena": "P-04",
+        "source_url": "https://www.nature.com/articles/d41586-025-02342-y",
+        "file": "research/discoveries/D-0047.md"
+      },
+      {
+        "id": "D-0048",
+        "date": "09/2024",
+        "domain": "Fondements & philosophie",
+        "title": "Vers des violations de « Local Friendliness » sur ordinateurs quantiques",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-02, Q-04, Q-11",
+        "phenomena": "P-04, P-13",
+        "source_url": "https://arxiv.org/abs/2409.15302",
+        "file": "research/discoveries/D-0048.md"
+      },
+      {
+        "id": "D-0049",
+        "date": "2020 (référence, suites 2022-2025)",
+        "domain": "Fondements & philosophie",
+        "title": "Gran Sasso : le modèle d'effondrement Penrose-Diósi le plus simple exclu",
+        "status": "Contesté",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-02, Q-03, Q-08, Q-11",
+        "phenomena": "P-04",
+        "source_url": "https://www.nature.com/articles/s41567-020-1008-4",
+        "file": "research/discoveries/D-0049.md"
+      },
+      {
+        "id": "D-0050",
+        "date": "30/04/2025",
+        "domain": "Neurosciences & conscience",
+        "title": "COGITATE : l'IIT et la GNWT mises à l'épreuve, aucune ne gagne",
+        "status": "Confirmé",
+        "evidence_level": "5 – Répliqué/consensus",
+        "questions": "Q-02",
+        "phenomena": "P-13",
+        "source_url": "https://www.nature.com/articles/s41586-025-08888-1",
+        "file": "research/discoveries/D-0050.md"
+      },
+      {
+        "id": "D-0051",
+        "date": "09/2023",
+        "domain": "Neurosciences & conscience",
+        "title": "124 chercheurs qualifient l'IIT de « pseudoscience »",
+        "status": "Contesté",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-02",
+        "phenomena": "P-13",
+        "source_url": "https://www.nature.com/articles/d41586-023-02971-1",
+        "file": "research/discoveries/D-0051.md"
+      },
+      {
+        "id": "D-0052",
+        "date": "10/2023",
+        "domain": "Neurosciences & conscience",
+        "title": "IIT 4.0 : la théorie de l'information intégrée reformulée",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-02",
+        "phenomena": "P-13",
+        "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1011465",
+        "file": "research/discoveries/D-0052.md"
+      },
+      {
+        "id": "D-0053",
+        "date": "31/07/2026",
+        "domain": "Neurosciences & conscience",
+        "title": "Thermodynamique de la conscience : le cerveau conscient est loin de l'équilibre",
+        "status": "En cours",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-01, Q-02, Q-03",
+        "phenomena": "P-13, P-07",
+        "source_url": "https://doi.org/10.1016/j.celrep.2026.117782",
+        "file": "research/discoveries/D-0053.md"
+      },
+      {
+        "id": "D-0054",
+        "date": "09/2024",
+        "domain": "Neurosciences & conscience",
+        "title": "Microtubules : un stabilisateur retarde l'anesthésie chez le rat",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-02, Q-03",
+        "phenomena": "P-13",
+        "source_url": "https://www.eneuro.org/content/11/8/ENEURO.0291-24.2024",
+        "file": "research/discoveries/D-0054.md"
+      },
+      {
+        "id": "D-0055",
+        "date": "04/2026",
+        "domain": "Neurosciences & conscience",
+        "title": "Réplication chez la souris : l'épothilone B retarde l'inconscience",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-02, Q-03",
+        "phenomena": "P-13",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41519196/",
+        "file": "research/discoveries/D-0055.md"
+      },
+      {
+        "id": "D-0056",
+        "date": "19/04/2024",
+        "domain": "Neurosciences & conscience",
+        "title": "Superradiance ultraviolette dans les réseaux de tryptophane",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-02, Q-03",
+        "phenomena": "P-13",
+        "source_url": "https://pubs.acs.org/doi/10.1021/acs.jpcb.3c07936",
+        "file": "research/discoveries/D-0056.md"
+      },
+      {
+        "id": "D-0057",
+        "date": "2022-10 (débats 2023-2025)",
+        "domain": "Neurosciences & conscience",
+        "title": "IRM : « indications de fonctions cérébrales non classiques » (Kerskens & Pérez)",
+        "status": "Contesté",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-02, Q-03, Q-08",
+        "phenomena": "P-13",
+        "source_url": "https://iopscience.iop.org/article/10.1088/2399-6528/ac94be",
+        "file": "research/discoveries/D-0057.md"
+      },
+      {
+        "id": "D-0058",
+        "date": "08/2023",
+        "domain": "Neurosciences & conscience",
+        "title": "Butlin, Long et al. : une grille d'indicateurs de conscience pour les IA",
+        "status": "En cours",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-02",
+        "phenomena": "P-13",
+        "source_url": "https://arxiv.org/abs/2308.08708",
+        "file": "research/discoveries/D-0058.md"
+      },
+      {
+        "id": "D-0059",
+        "date": "02/2023",
+        "domain": "Autre",
+        "title": "Transparent Psi : la précognition échoue avec un protocole ultra-rigoureux",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-04",
+        "phenomena": "",
+        "source_url": "https://royalsocietypublishing.org/doi/10.1098/rsos.191375",
+        "file": "research/discoveries/D-0059.md"
+      },
+      {
+        "id": "D-0060",
+        "date": "2006 (référence)",
+        "domain": "Autre",
+        "title": "Psychokinèse sur générateurs aléatoires : un effet minuscule et biaisé",
+        "status": "Contesté",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-04",
+        "phenomena": "",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/16822162/",
+        "file": "research/discoveries/D-0060.md"
+      },
+      {
+        "id": "D-0061",
+        "date": "07/2018",
+        "domain": "Autre",
+        "title": "Cardeña : la revue pro-psi la plus visible (American Psychologist)",
+        "status": "Contesté",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-04",
+        "phenomena": "",
+        "source_url": "https://doi.org/10.1037/amp0000236",
+        "file": "research/discoveries/D-0061.md"
+      },
+      {
+        "id": "D-0062",
+        "date": "2019",
+        "domain": "Autre",
+        "title": "L'« intention » sur les fentes de Young : l'analyse produit des faux positifs",
+        "status": "Contesté",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-04, Q-11",
+        "phenomena": "P-04",
+        "source_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.01891/full",
+        "file": "research/discoveries/D-0062.md"
+      },
+      {
+        "id": "D-0063",
+        "date": "2025-07 / 2025-10",
+        "domain": "Fondements & philosophie",
+        "title": "Faizal, Krauss et al. : l'indécidabilité rendrait une simulation impossible",
+        "status": "Contesté",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-05, Q-11",
+        "phenomena": "",
+        "source_url": "https://arxiv.org/abs/2507.22950",
+        "file": "research/discoveries/D-0063.md"
+      },
+      {
+        "id": "D-0064",
+        "date": "10/2023",
+        "domain": "Fondements & philosophie",
+        "title": "Vopson : la « deuxième loi de l'infodynamique »",
+        "status": "Spéculatif",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-05",
+        "phenomena": "",
+        "source_url": "https://doi.org/10.1063/5.0173278",
+        "file": "research/discoveries/D-0064.md"
+      },
+      {
+        "id": "D-0065",
+        "date": "1940 / 1965 (cadre historique)",
+        "domain": "Fondements & philosophie",
+        "title": "L'univers à un seul électron (Wheeler-Feynman)",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-01, Q-06, Q-07",
+        "phenomena": "P-06",
+        "source_url": "https://www.nobelprize.org/prizes/physics/1965/feynman/lecture/",
+        "file": "research/discoveries/D-0065.md"
+      },
+      {
+        "id": "D-0066",
+        "date": "03/11/2026",
+        "domain": "Physique des particules",
+        "title": "LHCb : indice de la désintégration B⁰ → μ⁺μ⁻, une sur dix milliards",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-07",
+        "phenomena": "P-10, P-06",
+        "source_url": "https://home.cern/lhcb-finds-evidence-of-one-in-ten-billion-particle-decay/",
+        "file": "research/discoveries/D-0066.md"
+      },
+      {
+        "id": "D-0067",
+        "date": "02/09/2026",
+        "domain": "Cosmologie",
+        "title": "LZ : un événement inexpliqué, premier « indice » de WIMP ?",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-07",
+        "phenomena": "P-02",
+        "source_url": "https://www.physics.ox.ac.uk/news/intriguing-result-dark-matter-search",
+        "file": "research/discoveries/D-0067.md"
+      },
+      {
+        "id": "D-0068",
+        "date": "08/2026 (v5 11/2026)",
+        "domain": "Cosmologie",
+        "title": "Mégamasers : H0 ≈ 69,7 ± 2,7, plus proche du fond diffus que de l'échelle des distances",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-09, Q-12",
+        "phenomena": "P-01",
+        "source_url": "https://arxiv.org/abs/2608.06247",
+        "file": "research/discoveries/D-0068.md"
+      },
+      {
+        "id": "D-0069",
+        "date": "10/2026",
+        "domain": "Cosmologie",
+        "title": "TDCOSMO 2026 : lentilles gravitationnelles, H0 = 71,1 (+2,4/−2,3)",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-09, Q-12",
+        "phenomena": "P-01",
+        "source_url": "https://arxiv.org/abs/2610.14781",
+        "file": "research/discoveries/D-0069.md"
+      },
+      {
+        "id": "D-0070",
+        "date": "19/11/2026",
+        "domain": "Physique quantique",
+        "title": "Google : la contextualité quantique tient à l'échelle de 105 qubits (Science)",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-11, Q-03",
+        "phenomena": "P-04",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/putting-one-of-quantum-mechanics-deepest-features-to-test-at-scale/",
+        "file": "research/discoveries/D-0070.md"
+      },
+      {
+        "id": "D-0071",
+        "date": "11/2026",
+        "domain": "Fondements & philosophie",
+        "title": "« Ami de Wigner » : violation de la Causal Friendliness à plus de 120 sigma",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-11, Q-03, Q-01",
+        "phenomena": "P-04",
+        "source_url": "https://arxiv.org/abs/2611.17431",
+        "file": "research/discoveries/D-0071.md"
+      },
+      {
+        "id": "D-0072",
+        "date": "12/11/2026",
+        "domain": "Cosmologie",
+        "title": "JWST + Gemini : la plus ancienne paire de quasars (J1602+4228AB)",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-12",
+        "phenomena": "P-12",
+        "source_url": "https://www.space.com/astronomy/black-holes/astronomers-stunned-after-james-webb-space-telescope-discovers-the-earliest-pair-of-black-hole-powered-quasars",
+        "file": "research/discoveries/D-0072.md"
+      },
+      {
+        "id": "D-0073",
+        "date": "2026",
+        "domain": "Autre",
+        "title": "Revue systématique : les études psi pré-enregistrées sont surtout négatives",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-04, Q-03",
+        "phenomena": "P-13",
+        "source_url": "https://doi.org/10.31234/osf.io/ha4np_v4",
+        "file": "research/discoveries/D-0073.md"
+      },
+      {
+        "id": "D-0074",
+        "date": "2026",
+        "domain": "Neurosciences & conscience",
+        "title": "Sommeil profond : l'information intégrée Φ s'effondre dans les circuits locaux",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-02",
+        "phenomena": "P-13",
+        "source_url": "https://academic.oup.com/nc/article/2026/1/niag077/9104331",
+        "file": "research/discoveries/D-0074.md"
+      },
+      {
+        "id": "D-0075",
+        "date": "11/2026",
+        "domain": "Gravité & relativité",
+        "title": "Gravité mesurée entre masses de l'ordre du milligramme avec des oscillateurs « quantiques »",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-08, Q-07",
+        "phenomena": "",
+        "source_url": "https://arxiv.org/abs/2611.08619",
+        "file": "research/discoveries/D-0075.md"
+      },
+      {
+        "id": "D-0076",
+        "date": "27/11/2026",
+        "domain": "Physique des particules",
+        "title": "ATLAS : premier indice d'« effet tunnel du vide » (instantons QCD) à 3,5σ",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-07, Q-12",
+        "phenomena": "P-06",
+        "source_url": "https://www.atlas.cern/Updates/Briefing/Vacuum-Tunnelling ; https://arxiv.org/abs/2611.22092",
+        "file": "research/discoveries/D-0076.md"
+      },
+      {
+        "id": "D-0077",
+        "date": "02/11/2026",
+        "domain": "Physique quantique",
+        "title": "Des « paraparticules », ni bosons ni fermions, émulées sur 16 qubits (MIT)",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-06, Q-11",
+        "phenomena": "",
+        "source_url": "https://arxiv.org/abs/2611.03908 ; https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator/",
+        "file": "research/discoveries/D-0077.md"
+      },
+      {
+        "id": "D-0078",
+        "date": "02/11/2026",
+        "domain": "Gravité & relativité",
+        "title": "Causalité probabiliste : les fluctuations de gravitons rendent floue la frontière cause-effet (CPT Marseille)",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-01, Q-08, Q-07",
+        "phenomena": "P-05",
+        "source_url": "https://journals.aps.org/prd/accepted/10.1103/v7p6-qcq3 ; https://arxiv.org/abs/2606.02729 ; https://www.sciencealert.com/quantum-gravity-could-blur-the-boundary-between-cause-and-effect",
+        "file": "research/discoveries/D-0078.md"
+      },
+      {
+        "id": "D-0079",
+        "date": "20/11/2026",
+        "domain": "Gravité & relativité",
+        "title": "Réponse à Aziz & Howl : la gravité classique ne peut pas intriquer des masses réelles (PRD)",
+        "status": "En cours",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-08, Q-07",
+        "phenomena": "",
+        "source_url": "https://arxiv.org/abs/2512.13675 ; https://www.ncsti.gov.cn/kjdt/xwjj/202611/t20261124_265307.html",
+        "file": "research/discoveries/D-0079.md"
+      },
+      {
+        "id": "D-0080",
+        "date": "20/11/2026",
+        "domain": "Cosmologie",
+        "title": "Tension de Hubble : un « mur de forme » ferme la porte aux solutions tardives",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-09, Q-12",
+        "phenomena": "P-01, P-03",
+        "source_url": "https://arxiv.org/abs/2607.21244 ; https://journals.aps.org/prd/accepted/10.1103/2nwh-4rmv",
+        "file": "research/discoveries/D-0080.md"
+      },
+      {
+        "id": "D-0081",
+        "date": "29/09/2026",
+        "domain": "Neurosciences & conscience",
+        "title": "Anesthésie : une même « isolation spatio-temporelle » du cerveau chez six espèces, de l'humain au ver",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-02, Q-03, Q-01",
+        "phenomena": "P-13",
+        "source_url": "https://www.nature.com/articles/s41593-026-02460-4 ; https://sj.jst.go.jp/news/202611/n1127-01k.html",
+        "file": "research/discoveries/D-0081.md"
+      },
+      {
+        "id": "D-0082",
+        "date": "24/11/2026",
+        "domain": "Fondements & philosophie",
+        "title": "« Ami de Wigner » : des observateurs-agents inspirés de l'IA violent la Local Friendliness sur ordinateur IBM",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-11, Q-02, Q-03",
+        "phenomena": "P-04",
+        "source_url": "https://arxiv.org/abs/2609.12527",
+        "file": "research/discoveries/D-0082.md"
+      },
+      {
+        "id": "D-0083",
+        "date": "11/2026",
+        "domain": "Gravité & relativité",
+        "title": "Sécurité asymptotique : un point fixe UV n'est « pas générique »",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-10, Q-07, Q-08",
+        "phenomena": "P-16, P-10",
+        "source_url": "https://arxiv.org/abs/2611.07002",
+        "file": "research/discoveries/D-0083.md"
+      },
+      {
+        "id": "D-0084",
+        "date": "23/11/2026",
+        "domain": "Gravité & relativité",
+        "title": "Quantifier la gravité à partir des cônes de lumière (Chandrasekaran, Stanford)",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-07, Q-08",
+        "phenomena": "P-05, P-11",
+        "source_url": "https://arxiv.org/abs/2611.34924",
+        "file": "research/discoveries/D-0084.md"
+      },
+      {
+        "id": "D-0085",
+        "date": "24/11/2026",
+        "domain": "Cosmologie",
+        "title": "JWST : candidat « petit point rouge » le plus lointain, 450 millions d'années après le Big Bang",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-12",
+        "phenomena": "P-12",
+        "source_url": "https://www.livescience.com/space/astronomy/james-webb-telescope-discovers-earliest-little-red-dot-candidate-yet-just-450-million-years-after-the-big-bang",
+        "file": "research/discoveries/D-0085.md"
+      },
+      {
+        "id": "D-0086",
+        "date": "04/12/2026",
+        "domain": "Thermodynamique & temps",
+        "title": "« Réflexion temporelle » de la lumière observée pour la première fois aux fréquences optiques (Science)",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-01",
+        "phenomena": "P-07",
+        "source_url": "https://www.science.org/doi/10.1126/science.aek6411 ; https://arxiv.org/abs/2605.15632 ; https://phys.org/news/2026-12-physicists-optical-lab.html",
+        "file": "research/discoveries/D-0086.md"
+      },
+      {
+        "id": "D-0087",
+        "date": "03/12/2026",
+        "domain": "Cosmologie",
+        "title": "Supernovae + TRGB en aveugle : H0 = 68,65, à 0,6σ du fond diffus",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-09, Q-12",
+        "phenomena": "P-01",
+        "source_url": "https://arxiv.org/abs/2612.05932 ; https://arxiv.org/abs/2612.05933",
+        "file": "research/discoveries/D-0087.md"
+      },
+      {
+        "id": "D-0088",
+        "date": "02/12/2026",
+        "domain": "Gravité & relativité",
+        "title": "Gaia DR4 : 23 trous noirs « dormants » de plus, et le plus proche connu à 420 années-lumière",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-08",
+        "phenomena": "P-11, P-05",
+        "source_url": "https://www.esa.int/media/about-us/directorates/science/gaia/gaia-s-new-data-release-reveals-23-dormant-black-holes ; https://arxiv.org/abs/2612.05617",
+        "file": "research/discoveries/D-0088.md"
+      },
+      {
+        "id": "D-0089",
+        "date": "03/12/2026",
+        "domain": "Physique quantique",
+        "title": "USTC : portes logiques complètes sur qubits protégés par code de surface (Zuchongzhi 3.2, Science)",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-11, Q-05",
+        "phenomena": "",
+        "source_url": "https://www.science.org/doi/10.1126/science.aek2102 ; https://arxiv.org/abs/2607.01473 ; https://physics.ustc.edu.cn/2026/1205/c3588a761838/page.htm",
+        "file": "research/discoveries/D-0089.md"
+      },
+      {
+        "id": "D-0090",
+        "date": "15/10/2026",
+        "domain": "Neurosciences & conscience",
+        "title": "Conscience visuelle : les neurones basculent ~15 fois par seconde entre l'image vue et l'image ignorée (Tsao, bioRxiv)",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-02, Q-03, Q-01",
+        "phenomena": "P-13",
+        "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.15.759299v2 ; https://www.nature.com/articles/d41586-026-03384-6",
+        "file": "research/discoveries/D-0090.md"
+      },
+      {
+        "id": "D-0091",
+        "date": "23/10/2025",
+        "domain": "Fondements & philosophie",
+        "title": "Univers « automate cellulaire quantique » : la maille de l'espace serait inférieure à 6×10⁻³⁶ m (Mlodinow & Brun, PRD)",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-05, Q-07",
+        "phenomena": "",
+        "source_url": "https://journals.aps.org/prd/abstract/10.1103/5w6s-jr1d ; https://arxiv.org/abs/2506.20136",
+        "file": "research/discoveries/D-0091.md"
+      },
+      {
+        "id": "D-0092",
+        "date": "08/12/2026",
+        "domain": "Physique des particules",
+        "title": "ATLAS : indice fort (4,3σ) que le Higgs se désintègre en deux muons",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-07, Q-09",
+        "phenomena": "P-10",
+        "source_url": "https://www.atlas.cern/Updates/News/Higgs-dimuon-Run3",
+        "file": "research/discoveries/D-0092.md"
+      },
+      {
+        "id": "D-0093",
+        "date": "09/12/2026",
+        "domain": "Cosmologie",
+        "title": "Sirènes gravitationnelles + lentilles + supernovae : H0 = 74,0 sans modèle cosmologique",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-09, Q-12",
+        "phenomena": "P-01",
+        "source_url": "https://arxiv.org/abs/2612.15168",
+        "file": "research/discoveries/D-0093.md"
+      },
+      {
+        "id": "D-0094",
+        "date": "07/12/2026",
+        "domain": "Physique quantique",
+        "title": "MIT/LSU : un levier visible à l'œil « comprimé » presque jusqu'à l'état quantique (Nature Physics)",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-11, Q-08",
+        "phenomena": "P-04",
+        "source_url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+        "file": "research/discoveries/D-0094.md"
+      },
+      {
+        "id": "D-0095",
+        "date": "22/01/2026",
+        "domain": "Physique quantique",
+        "title": "Chat de Schrödinger record : des amas de 5 000 à 10 000 atomes de sodium interfèrent (Arndt, Nature)",
+        "status": "Confirmé",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-11, Q-03",
+        "phenomena": "P-04",
+        "source_url": "https://www.nature.com/articles/s41586-025-09917-9 ; https://www.univie.ac.at/en/news/detail/metal-clumps-in-quantum-state-vienna-research-team-breaks-records ; https://physicsworld.com/a/revealed-the-physics-world-top-10-breakthroughs-of-the-year-for-2026/",
+        "file": "research/discoveries/D-0095.md"
+      },
+      {
+        "id": "D-0096",
+        "date": "09/12/2026",
+        "domain": "Physique quantique",
+        "title": "Première intrication entre un électron libre et un photon, par deux équipes indépendantes (Nature Physics)",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-11",
+        "phenomena": "",
+        "source_url": "https://www.nature.com/articles/s41567-026-03508-9 ; https://www.nature.com/articles/s41567-026-03506-x",
+        "file": "research/discoveries/D-0096.md"
+      },
+      {
+        "id": "D-0097",
+        "date": "11/2026",
+        "domain": "Physique des particules",
+        "title": "Champ de Yang-Mills construit rigoureusement avec l'IA : le problème du millénaire partiellement résolu",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-07, Q-10",
+        "phenomena": "P-10",
+        "source_url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+        "file": "research/discoveries/D-0097.md"
+      },
+      {
+        "id": "D-0098",
+        "date": "08/12/2026",
+        "domain": "Neurosciences & conscience",
+        "title": "« Penser à rien » : plusieurs signatures cérébrales du vide mental selon la vigilance (Nature Communications)",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-02",
+        "phenomena": "P-13",
+        "source_url": "https://www.nature.com/articles/s41467-026-79783-0 ; https://www.giga.uliege.be/cms/c_13765525/en/when-the-brain-goes-blank-an-international-study-reveals-the-brain-mechanisms-behind-the-absence-of-thoughts",
+        "file": "research/discoveries/D-0098.md"
+      },
+      {
+        "id": "D-0099",
+        "date": "09/12/2026",
+        "domain": "Neurosciences & conscience",
+        "title": "Réveil d'anesthésie : la conscience revient par une bascule rapide (~40 s) vers la criticité, préparée en amont",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-02, Q-03",
+        "phenomena": "P-13",
+        "source_url": "https://www.lifescience.net/preprints/35301/recovery-of-consciousness-from-anesthesia-through-/",
+        "file": "research/discoveries/D-0099.md"
+      },
+      {
+        "id": "D-0100",
+        "date": "04/09/2026",
+        "domain": "Autre",
+        "title": "Radin & Cline : effet de l'intention humaine (mais pas des IA) revendiqué sur un interféromètre pré-enregistré",
+        "status": "Contesté",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-04, Q-11, Q-03",
+        "phenomena": "P-04",
+        "source_url": "https://doi.org/10.4006/0836-1398-39.3.391 ; https://noetic.org/publication/does-wavefunction-collapse-require-a-conscious-observer-a-preregistered-retrocausal-interferometer-test-with-human-and-artificial-intelligence-observers/",
+        "file": "research/discoveries/D-0100.md"
+      },
+      {
+        "id": "D-0101",
+        "date": "2026",
+        "domain": "Autre",
+        "title": "Intention et générateur aléatoire : étude pré-enregistrée ultra-contrôlée, aucun effet (Guerrer, Walleczek et al.)",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-04",
+        "phenomena": "",
+        "source_url": "https://doi.org/10.31234/osf.io/wkjdu_v1 ; https://gabrielguerrer.com/en/research/mmi2/",
+        "file": "research/discoveries/D-0101.md"
+      },
+      {
+        "id": "D-0102",
+        "date": "11/11/2026",
+        "domain": "Gravité & relativité",
+        "title": "Après l'intrication, la « magie » quantique donnerait sa gravité à l'espace-temps (Cao, Preskill et al., JHEP)",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-08, Q-05, Q-07",
+        "phenomena": "P-05",
+        "source_url": "https://link.springer.com/article/10.1007/JHEP11(2026)102 ; https://www.quantamagazine.org/entanglement-builds-space-time-now-magic-gives-it-gravity-20260603/",
+        "file": "research/discoveries/D-0102.md"
+      },
+      {
+        "id": "D-0103",
+        "date": "29/09/2026",
+        "domain": "Physique des particules",
+        "title": "JUNO : premier indice (2,1σ) que les neutrinos suivent l'ordre de masse « normal »",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-07, Q-12",
+        "phenomena": "P-08, P-06",
+        "source_url": "https://arxiv.org/abs/2609.37895",
+        "file": "research/discoveries/D-0103.md"
+      },
+      {
+        "id": "D-0104",
+        "date": "05/12/2026",
+        "domain": "Thermodynamique & temps",
+        "title": "La flèche du temps ne serait pas dans les lois, mais dans ce qui reste physiquement accessible (Sci. Reports)",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-01",
+        "phenomena": "P-07",
+        "source_url": "https://www.nature.com/articles/s41598-026-80864-9",
+        "file": "research/discoveries/D-0104.md"
+      },
+      {
+        "id": "D-0105",
+        "date": "03/12/2026",
+        "domain": "Cosmologie",
+        "title": "JWST : ZENITH-z13, galaxie lumineuse et étendue confirmée à z ≈ 13,47 (~320 millions d'années après le Big Bang)",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-12",
+        "phenomena": "P-12",
+        "source_url": "https://arxiv.org/abs/2612.06395",
+        "file": "research/discoveries/D-0105.md"
+      },
+      {
+        "id": "D-0106",
+        "date": "16/12/2026",
+        "domain": "Gravité & relativité",
+        "title": "LIGO-Virgo-KAGRA (GWTC-6.0) : 100 nouvelles ondes gravitationnelles (490 au total), 8 trous noirs intermédiaires et H0 = 71,9 par sirènes sombres",
+        "status": "Confirmé",
+        "evidence_level": "4 – Publié & vérifié",
+        "questions": "Q-07, Q-08, Q-09",
+        "phenomena": "P-01, P-05",
+        "source_url": "https://arxiv.org/abs/2612.23218",
+        "file": "research/discoveries/D-0106.md"
+      },
+      {
+        "id": "D-0107",
+        "date": "15/12/2026",
+        "domain": "Cosmologie",
+        "title": "Énergie noire variable (w0wa) : baisse limitée de H0 local à 0,5 ± 0,1 km/s/Mpc avec SNIa (~1,1 sans SNIa) (Turner & Huterer, PRR)",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-09, Q-12",
+        "phenomena": "P-01, P-03",
+        "source_url": "https://journals.aps.org/prresearch/accepted/10.1103/qyc6-mpxg",
+        "file": "research/discoveries/D-0107.md"
+      },
+      {
+        "id": "D-0108",
+        "date": "03/12/2026",
+        "domain": "Cosmologie",
+        "title": "Euclid DR1 : l'aplatissement des halos de matière noire mesuré par lentille gravitationnelle faible",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-08, Q-07",
+        "phenomena": "P-02",
+        "source_url": "https://arxiv.org/abs/2612.06413",
+        "file": "research/discoveries/D-0108.md"
+      },
+      {
+        "id": "D-0109",
+        "date": "08/12/2026",
+        "domain": "Gravité & relativité",
+        "title": "L'« onde directe » d'une fusion de trous noirs est réelle, mais sa fréquence dérive et ne sonde pas l'horizon (Cambridge, PRL)",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-08",
+        "phenomena": "P-05, P-11",
+        "source_url": "https://journals.aps.org/prl/abstract/10.1103/xftt-2n6t ; https://www.cam.ac.uk/research/news/black-hole-signal-is-real-but-not-from-the-point-of-no-return-study-suggests",
+        "file": "research/discoveries/D-0109.md"
+      },
+      {
+        "id": "D-0110",
+        "date": "12/2026",
+        "domain": "Gravité & relativité",
+        "title": "GW250114 et GW230627 testent 11 métriques de gravité quantique en phase d'inspiral ppE : compatibles avec Kerr mais bornes encore macroscopiques",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-08, Q-10",
+        "phenomena": "P-05",
+        "source_url": "https://arxiv.org/abs/2612.10433",
+        "file": "research/discoveries/D-0110.md"
+      },
+      {
+        "id": "D-0111",
+        "date": "12/2026",
+        "domain": "Gravité & relativité",
+        "title": "Le « fardeau de mémoire rapide » des trous noirs contraint par la sonnerie (ringdown) de GW250114 (Yuan & Brito, JHEP)",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-08, Q-10",
+        "phenomena": "P-05",
+        "source_url": "https://arxiv.org/abs/2510.19916",
+        "file": "research/discoveries/D-0111.md"
+      },
+      {
+        "id": "D-0112",
+        "date": "18/12/2026",
+        "domain": "Physique quantique",
+        "title": "Simulation de collisions inélastiques en théorie d'Ising 1+1D sur processeur IBM à 104 qubits (Farrell, Preskill et al., Nature Physics)",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-11",
+        "phenomena": "P-04",
+        "source_url": "https://www.nature.com/articles/s41567-026-03436-8",
+        "file": "research/discoveries/D-0112.md"
+      },
+      {
+        "id": "D-0113",
+        "date": "04/12/2026",
+        "domain": "Physique quantique",
+        "title": "Intrication quantique à température ambiante dans un matériau 2D (nitrure de bore hexagonal hBN, Nature Materials)",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-11",
+        "phenomena": "P-04",
+        "source_url": "https://www.nature.com/articles/s41563-026-02805-1",
+        "file": "research/discoveries/D-0113.md"
+      },
+      {
+        "id": "D-0114",
+        "date": "01/12/2026",
+        "domain": "Gravité & relativité",
+        "title": "Gravité répulsive effective par interférence quantique et post-sélection d'une masse superposée (Saldanha, Marletto & Vedral, Phys. Rev. A)",
+        "status": "Spéculatif",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-08, Q-11",
+        "phenomena": "P-04",
+        "source_url": "https://arxiv.org/abs/2602.12266",
+        "file": "research/discoveries/D-0114.md"
+      },
+      {
+        "id": "D-0115",
+        "date": "18/12/2026",
+        "domain": "Neurosciences & conscience",
+        "title": "Troubles de la conscience : modélisation in silico (« Inception ») de stimulations vers un régime sain (Acero-Pousa, Deco, Sitt et al.)",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-02, Q-03",
+        "phenomena": "P-13",
+        "source_url": "https://www.nature.com/articles/s43856-026-01848-4",
+        "file": "research/discoveries/D-0115.md"
+      },
+      {
+        "id": "D-0116",
+        "date": "06/10/2026",
+        "domain": "Autre",
+        "title": "Intention et effacement de données quantiques : échec de réplication pré-enregistré des « effets d'observateur » (Maier et al., JAEX)",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-04, Q-11, Q-03",
+        "phenomena": "P-04",
+        "source_url": "https://journals.lub.lu.se/jaex/article/view/26236",
+        "file": "research/discoveries/D-0116.md"
+      },
+      {
+        "id": "D-0117",
+        "date": "16/12/2026",
+        "domain": "Thermodynamique & temps",
+        "title": "Horloges quantiques : principes de conception pour dépasser la précision et l'efficacité classiques (Yunoki & Hasegawa, arXiv)",
+        "status": "Spéculatif",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-01, Q-11",
+        "phenomena": "P-07",
+        "source_url": "https://arxiv.org/abs/2612.25951",
+        "file": "research/discoveries/D-0117.md"
+      },
+      {
+        "id": "D-0118",
+        "date": "19/12/2026",
+        "domain": "Thermodynamique & temps",
+        "title": "Mécanisme de Page-Wootters dans les interactions électron libre–photon en microscopie électronique (Fraysse, Lourenço-Martins et al.)",
+        "status": "Spéculatif",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-01, Q-11",
+        "phenomena": "P-04, P-07",
+        "source_url": "https://arxiv.org/abs/2612.32291",
+        "file": "research/discoveries/D-0118.md"
+      },
+      {
+        "id": "D-0119",
+        "date": "16/12/2026",
+        "domain": "Thermodynamique & temps",
+        "title": "Horloge optique sans bruit de fréquence blanc par cristal temporel dissipatif (Russo, Meier, Huber & Pohl, TU Wien)",
+        "status": "Spéculatif",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-01, Q-11",
+        "phenomena": "P-07",
+        "source_url": "https://arxiv.org/abs/2612.27351",
+        "file": "research/discoveries/D-0119.md"
+      },
+      {
+        "id": "D-0120",
+        "date": "15/12/2026",
+        "domain": "Fondements & philosophie",
+        "title": "Définition dynamique de l'observateur quantique : algèbre de connaissance commutative et faits relatifs (Laurens Walleghem)",
+        "status": "Spéculatif",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-11, Q-02",
+        "phenomena": "P-04",
+        "source_url": "https://arxiv.org/abs/2612.24174",
+        "file": "research/discoveries/D-0120.md"
+      },
+      {
+        "id": "D-0121",
+        "date": "19/12/2026",
+        "domain": "Fondements & philosophie",
+        "title": "Contextualité généralisée dans les analogues séquentiels des scénarios de Bell tripartites (Kanjilal & Catani, INL Braga)",
+        "status": "Spéculatif",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-11, Q-07",
+        "phenomena": "P-04",
+        "source_url": "https://arxiv.org/abs/2612.32535",
+        "file": "research/discoveries/D-0121.md"
+      },
+      {
+        "id": "D-0122",
+        "date": "21/12/2026",
+        "domain": "Neurosciences & conscience",
+        "title": "Des ondes corticales multi-secondes alignées sur la hiérarchie cérébrale chez 4 espèces mammifères, à vitesse modulée par l'état de conscience (Qi, Ma et al.)",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-02, Q-03, Q-01",
+        "phenomena": "P-13",
+        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775145v1",
+        "file": "research/discoveries/D-0122.md"
+      },
+      {
+        "id": "D-0123",
+        "date": "21/12/2026",
+        "domain": "Cosmologie",
+        "title": "Télescope Roman (28 h sur le Grand Nuage de Magellan) : 8 candidats de microlentille et contrainte ~1,8 % sur les trous noirs primordiaux (Rubin & Szapudi)",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-09, Q-12",
+        "phenomena": "P-02, P-05",
+        "source_url": "https://arxiv.org/abs/2612.34368",
+        "file": "research/discoveries/D-0123.md"
+      },
+      {
+        "id": "D-0124",
+        "date": "21/12/2026",
+        "domain": "Physique des particules",
+        "title": "Neutrinos actifs et stériles découplés en cosmologie (CMB + DESI DR2 + Pantheon+) : borne de masse stérile 0,039–0,076 eV (Cheng, Mena, Di Valentino et al.)",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-09, Q-12",
+        "phenomena": "P-02, P-01",
+        "source_url": "https://arxiv.org/abs/2612.35388",
+        "file": "research/discoveries/D-0124.md"
+      },
+      {
+        "id": "D-0125",
+        "date": "17/12/2026",
+        "domain": "Autre",
+        "title": "EDIT : modifier les poids d’un robot après déploiement sans réentraînement systématique",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-13",
+        "phenomena": "",
+        "source_url": "https://arxiv.org/abs/2612.14417",
+        "file": "research/discoveries/D-0125.md"
+      },
+      {
+        "id": "D-0126",
+        "date": "17/12/2026",
+        "domain": "Autre",
+        "title": "STAGE-WAM : répétition générative par étapes contre l’oubli robotique",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-13, Q-02",
+        "phenomena": "",
+        "source_url": "https://arxiv.org/abs/2612.29539",
+        "file": "research/discoveries/D-0126.md"
+      },
+      {
+        "id": "D-0127",
+        "date": "12/09/2024",
+        "domain": "Autre",
+        "title": "Genomic bottleneck : comprimer un réseau pour transmettre des capacités à l’initialisation",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-13",
+        "phenomena": "",
+        "source_url": "https://doi.org/10.1073/pnas.2409160121",
+        "file": "research/discoveries/D-0127.md"
+      },
+      {
+        "id": "D-0128",
+        "date": "01/06/2026",
+        "domain": "Autre",
+        "title": "World–Task Factorization : dissocier les invariants du monde des objectifs de la tâche",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-13",
+        "phenomena": "",
+        "source_url": "https://arxiv.org/abs/2606.02027",
+        "file": "research/discoveries/D-0128.md"
+      },
+      {
+        "id": "D-0129",
+        "date": "09/12/2026",
+        "domain": "Autre",
+        "title": "CPG hiérarchiques : commande robotique transférable entre morphologies symétriques",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-13",
+        "phenomena": "",
+        "source_url": "https://arxiv.org/abs/2612.14470",
+        "file": "research/discoveries/D-0129.md"
+      },
+      {
+        "id": "D-0130",
+        "date": "2022",
+        "domain": "Neurosciences & conscience",
+        "title": "Le contenu perceptif prédit les biais de durée subjective essai par essai",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-01, Q-02, Q-14",
+        "phenomena": "",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9262235/",
+        "file": "research/discoveries/D-0130.md"
+      },
+      {
+        "id": "D-0131",
+        "date": "28/09/2026",
+        "domain": "Neurosciences & conscience",
+        "title": "Dopamine phasique et tonique : dissociation biais de durée et précision",
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-01, Q-02, Q-14",
+        "phenomena": "",
+        "source_url": "https://doi.org/10.1093/brain/awag336",
+        "file": "research/discoveries/D-0131.md"
+      },
+      {
+        "id": "D-0132",
+        "date": "10/12/2026",
+        "domain": "Gravité & relativité",
+        "title": "Sécurité asymptotique : transformation de champs restaurant la covariance de Lorentz",
+        "status": "Spéculatif",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-01, Q-08, Q-10",
+        "phenomena": "",
+        "source_url": "https://arxiv.org/abs/2612.16537",
+        "file": "research/discoveries/D-0132.md"
+      },
+      {
+        "id": "D-0133",
+        "date": "17/12/2026",
+        "domain": "Gravité & relativité",
+        "title": "Complexité multipartite et reconstruction topologique holographique",
+        "status": "Spéculatif",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-07, Q-08, Q-11",
+        "phenomena": "",
+        "source_url": "https://arxiv.org/abs/2612.29157",
+        "file": "research/discoveries/D-0133.md"
+      },
+      {
+        "id": "D-0134",
+        "date": "22/12/2026",
+        "domain": "Autre",
+        "title": "Morphogenèse par attracteurs dans un automate cellulaire neuronal",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-02, Q-10, Q-13",
+        "phenomena": "",
+        "source_url": "https://arxiv.org/abs/2612.36814",
+        "file": "research/discoveries/D-0134.md"
+      },
+      {
+        "id": "D-0135",
+        "date": "21/12/2026",
+        "domain": "Autre",
+        "title": "Scaling du RL dans un world model : généralisation robotique sur 228 tâches inédites",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-13",
+        "phenomena": "",
+        "source_url": "https://arxiv.org/abs/2612.35592",
+        "file": "research/discoveries/D-0135.md"
+      }
+    ],
+    "correlations": [
+      {
+        "id": "C-0001",
+        "element_1": "P-01",
+        "element_2": "D-0001",
+        "link_type": "Piste à explorer",
+        "confidence": "Moyenne",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0001.md"
+      },
+      {
+        "id": "C-0002",
+        "element_1": "P-03",
+        "element_2": "D-0036",
+        "link_type": "Complète",
+        "confidence": "Faible",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0002.md"
+      },
+      {
+        "id": "C-0003",
+        "element_1": "D-0009",
+        "element_2": "D-0001",
+        "link_type": "Même mécanisme",
+        "confidence": "Moyenne",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0003.md"
+      },
+      {
+        "id": "C-0004",
+        "element_1": "D-0044",
+        "element_2": "Q-09",
+        "link_type": "Piste à explorer",
+        "confidence": "Moyenne",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0004.md"
+      },
+      {
+        "id": "C-0005",
+        "element_1": "D-0039",
+        "element_2": "D-0034",
+        "link_type": "Analogie",
+        "confidence": "Moyenne",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0005.md"
+      },
+      {
+        "id": "C-0006",
+        "element_1": "D-0053",
+        "element_2": "D-0040",
+        "link_type": "Analogie",
+        "confidence": "Moyenne",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0006.md"
+      },
+      {
+        "id": "C-0007",
+        "element_1": "D-0054",
+        "element_2": "D-0049",
+        "link_type": "Même mécanisme",
+        "confidence": "Forte",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0007.md"
+      },
+      {
+        "id": "C-0008",
+        "element_1": "D-0054",
+        "element_2": "D-0056",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0008.md"
+      },
+      {
+        "id": "C-0009",
+        "element_1": "P-04",
+        "element_2": "Q-04",
+        "link_type": "Contredit",
+        "confidence": "Forte",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0009.md"
+      },
+      {
+        "id": "C-0010",
+        "element_1": "D-0048",
+        "element_2": "D-0058",
+        "link_type": "Piste à explorer",
+        "confidence": "Faible",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0010.md"
+      },
+      {
+        "id": "C-0011",
+        "element_1": "D-0026",
+        "element_2": "D-0033",
+        "link_type": "Confirme",
+        "confidence": "Moyenne",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0011.md"
+      },
+      {
+        "id": "C-0012",
+        "element_1": "D-0035",
+        "element_2": "D-0034",
+        "link_type": "Même mécanisme",
+        "confidence": "Forte",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0012.md"
+      },
+      {
+        "id": "C-0013",
+        "element_1": "D-0030",
+        "element_2": "D-0029",
+        "link_type": "Complète",
+        "confidence": "Forte",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0013.md"
+      },
+      {
+        "id": "C-0014",
+        "element_1": "D-0037",
+        "element_2": "P-16",
+        "link_type": "Confirme",
+        "confidence": "Moyenne",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0014.md"
+      },
+      {
+        "id": "C-0015",
+        "element_1": "D-0065",
+        "element_2": "D-0021",
+        "link_type": "Contredit",
+        "confidence": "Forte",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0015.md"
+      },
+      {
+        "id": "C-0016",
+        "element_1": "D-0065",
+        "element_2": "D-0025",
+        "link_type": "Contredit",
+        "confidence": "Moyenne",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0016.md"
+      },
+      {
+        "id": "C-0017",
+        "element_1": "Q-05",
+        "element_2": "D-0034",
+        "link_type": "Analogie",
+        "confidence": "Faible",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0017.md"
+      },
+      {
+        "id": "C-0018",
+        "element_1": "D-0018, D-0020",
+        "element_2": "Q-07",
+        "link_type": "Contredit",
+        "confidence": "Forte",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0018.md"
+      },
+      {
+        "id": "C-0019",
+        "element_1": "D-0011, D-0012",
+        "element_2": "D-0013, D-0027",
+        "link_type": "Même mécanisme",
+        "confidence": "Moyenne",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0019.md"
+      },
+      {
+        "id": "C-0020",
+        "element_1": "D-0043",
+        "element_2": "Q-01",
+        "link_type": "Confirme",
+        "confidence": "Moyenne",
+        "date": "23/10/2026",
+        "file": "research/correlations/C-0020.md"
+      },
+      {
+        "id": "C-0021",
+        "element_1": "D-0068",
+        "element_2": "P-01",
+        "link_type": "Nuance",
+        "confidence": "Moyenne",
+        "date": "23/11/2026",
+        "file": "research/correlations/C-0021.md"
+      },
+      {
+        "id": "C-0022",
+        "element_1": "D-0069",
+        "element_2": "D-0007, D-0068",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/11/2026",
+        "file": "research/correlations/C-0022.md"
+      },
+      {
+        "id": "C-0023",
+        "element_1": "D-0067",
+        "element_2": "D-0014, D-0015",
+        "link_type": "Piste à explorer",
+        "confidence": "Faible",
+        "date": "23/11/2026",
+        "file": "research/correlations/C-0023.md"
+      },
+      {
+        "id": "C-0024",
+        "element_1": "D-0070",
+        "element_2": "D-0071",
+        "link_type": "Confirme",
+        "confidence": "Élevée",
+        "date": "23/11/2026",
+        "file": "research/correlations/C-0024.md"
+      },
+      {
+        "id": "C-0025",
+        "element_1": "D-0071",
+        "element_2": "D-0043",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/11/2026",
+        "file": "research/correlations/C-0025.md"
+      },
+      {
+        "id": "C-0026",
+        "element_1": "D-0072",
+        "element_2": "P-12",
+        "link_type": "Confirme",
+        "confidence": "Moyenne",
+        "date": "23/11/2026",
+        "file": "research/correlations/C-0026.md"
+      },
+      {
+        "id": "C-0027",
+        "element_1": "D-0073",
+        "element_2": "D-0059, D-0060",
+        "link_type": "Confirme",
+        "confidence": "Élevée",
+        "date": "23/11/2026",
+        "file": "research/correlations/C-0027.md"
+      },
+      {
+        "id": "C-0028",
+        "element_1": "D-0074",
+        "element_2": "D-0050, D-0052",
+        "link_type": "Piste à explorer",
+        "confidence": "Faible",
+        "date": "23/11/2026",
+        "file": "research/correlations/C-0028.md"
+      },
+      {
+        "id": "C-0029",
+        "element_1": "D-0075",
+        "element_2": "D-0029, D-0030",
+        "link_type": "Piste à explorer",
+        "confidence": "Moyenne",
+        "date": "23/11/2026",
+        "file": "research/correlations/C-0029.md"
+      },
+      {
+        "id": "C-0030",
+        "element_1": "D-0066",
+        "element_2": "P-10",
+        "link_type": "Confirme",
+        "confidence": "Moyenne",
+        "date": "23/11/2026",
+        "file": "research/correlations/C-0030.md"
+      },
+      {
+        "id": "C-0031",
+        "element_1": "D-0076",
+        "element_2": "P-06",
+        "link_type": "Piste à explorer",
+        "confidence": "Faible",
+        "date": "30/11/2026",
+        "file": "research/correlations/C-0031.md"
+      },
+      {
+        "id": "C-0032",
+        "element_1": "D-0076",
+        "element_2": "D-0045",
+        "link_type": "Analogie",
+        "confidence": "Moyenne",
+        "date": "30/11/2026",
+        "file": "research/correlations/C-0032.md"
+      },
+      {
+        "id": "C-0033",
+        "element_1": "D-0077",
+        "element_2": "D-0065",
+        "link_type": "Nuance",
+        "confidence": "Faible",
+        "date": "30/11/2026",
+        "file": "research/correlations/C-0033.md"
+      },
+      {
+        "id": "C-0034",
+        "element_1": "D-0078",
+        "element_2": "D-0043, D-0071",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "30/11/2026",
+        "file": "research/correlations/C-0034.md"
+      },
+      {
+        "id": "C-0035",
+        "element_1": "D-0078",
+        "element_2": "P-05",
+        "link_type": "Piste à explorer",
+        "confidence": "Faible",
+        "date": "30/11/2026",
+        "file": "research/correlations/C-0035.md"
+      },
+      {
+        "id": "C-0036",
+        "element_1": "D-0079",
+        "element_2": "D-0030",
+        "link_type": "Contredit",
+        "confidence": "Moyenne",
+        "date": "30/11/2026",
+        "file": "research/correlations/C-0036.md"
+      },
+      {
+        "id": "C-0037",
+        "element_1": "D-0080",
+        "element_2": "P-01",
+        "link_type": "Nuance",
+        "confidence": "Élevée",
+        "date": "30/11/2026",
+        "file": "research/correlations/C-0037.md"
+      },
+      {
+        "id": "C-0038",
+        "element_1": "D-0080",
+        "element_2": "D-0001",
+        "link_type": "Nuance",
+        "confidence": "Moyenne",
+        "date": "30/11/2026",
+        "file": "research/correlations/C-0038.md"
+      },
+      {
+        "id": "C-0039",
+        "element_1": "D-0081",
+        "element_2": "D-0053",
+        "link_type": "Confirme",
+        "confidence": "Moyenne",
+        "date": "30/11/2026",
+        "file": "research/correlations/C-0039.md"
+      },
+      {
+        "id": "C-0040",
+        "element_1": "D-0081",
+        "element_2": "D-0074",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "30/11/2026",
+        "file": "research/correlations/C-0040.md"
+      },
+      {
+        "id": "C-0041",
+        "element_1": "D-0082",
+        "element_2": "D-0058",
+        "link_type": "Piste à explorer",
+        "confidence": "Faible",
+        "date": "30/11/2026",
+        "file": "research/correlations/C-0041.md"
+      },
+      {
+        "id": "C-0042",
+        "element_1": "D-0082",
+        "element_2": "P-04",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "30/11/2026",
+        "file": "research/correlations/C-0042.md"
+      },
+      {
+        "id": "C-0043",
+        "element_1": "D-0083",
+        "element_2": "D-0037",
+        "link_type": "Nuance",
+        "confidence": "Moyenne",
+        "date": "30/11/2026",
+        "file": "research/correlations/C-0043.md"
+      },
+      {
+        "id": "C-0044",
+        "element_1": "D-0084",
+        "element_2": "D-0035",
+        "link_type": "Complète",
+        "confidence": "Faible",
+        "date": "30/11/2026",
+        "file": "research/correlations/C-0044.md"
+      },
+      {
+        "id": "C-0045",
+        "element_1": "D-0085",
+        "element_2": "P-12",
+        "link_type": "Confirme",
+        "confidence": "Faible",
+        "date": "30/11/2026",
+        "file": "research/correlations/C-0045.md"
+      },
+      {
+        "id": "C-0046",
+        "element_1": "D-0087",
+        "element_2": "P-01",
+        "link_type": "Nuance",
+        "confidence": "Moyenne",
+        "date": "07/12/2026",
+        "file": "research/correlations/C-0046.md"
+      },
+      {
+        "id": "C-0047",
+        "element_1": "D-0087",
+        "element_2": "D-0007",
+        "link_type": "Contredit",
+        "confidence": "Moyenne",
+        "date": "07/12/2026",
+        "file": "research/correlations/C-0047.md"
+      },
+      {
+        "id": "C-0048",
+        "element_1": "D-0087",
+        "element_2": "D-0080",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "07/12/2026",
+        "file": "research/correlations/C-0048.md"
+      },
+      {
+        "id": "C-0049",
+        "element_1": "D-0086",
+        "element_2": "D-0042",
+        "link_type": "Analogie",
+        "confidence": "Moyenne",
+        "date": "07/12/2026",
+        "file": "research/correlations/C-0049.md"
+      },
+      {
+        "id": "C-0050",
+        "element_1": "D-0090",
+        "element_2": "D-0081",
+        "link_type": "Même mécanisme",
+        "confidence": "Moyenne",
+        "date": "07/12/2026",
+        "file": "research/correlations/C-0050.md"
+      },
+      {
+        "id": "C-0051",
+        "element_1": "D-0090",
+        "element_2": "D-0050",
+        "link_type": "Complète",
+        "confidence": "Faible",
+        "date": "07/12/2026",
+        "file": "research/correlations/C-0051.md"
+      },
+      {
+        "id": "C-0052",
+        "element_1": "D-0091",
+        "element_2": "D-0063",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "07/12/2026",
+        "file": "research/correlations/C-0052.md"
+      },
+      {
+        "id": "C-0053",
+        "element_1": "D-0088",
+        "element_2": "P-11",
+        "link_type": "Piste à explorer",
+        "confidence": "Faible",
+        "date": "07/12/2026",
+        "file": "research/correlations/C-0053.md"
+      },
+      {
+        "id": "C-0054",
+        "element_1": "D-0093",
+        "element_2": "D-0087",
+        "link_type": "Contredit",
+        "confidence": "Moyenne",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0054.md"
+      },
+      {
+        "id": "C-0055",
+        "element_1": "D-0093",
+        "element_2": "D-0069",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0055.md"
+      },
+      {
+        "id": "C-0056",
+        "element_1": "D-0094",
+        "element_2": "D-0095",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0056.md"
+      },
+      {
+        "id": "C-0057",
+        "element_1": "D-0095",
+        "element_2": "D-0049",
+        "link_type": "Confirme",
+        "confidence": "Moyenne",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0057.md"
+      },
+      {
+        "id": "C-0058",
+        "element_1": "D-0094",
+        "element_2": "D-0075",
+        "link_type": "Piste à explorer",
+        "confidence": "Faible",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0058.md"
+      },
+      {
+        "id": "C-0059",
+        "element_1": "D-0100",
+        "element_2": "D-0062",
+        "link_type": "Contredit",
+        "confidence": "Moyenne",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0059.md"
+      },
+      {
+        "id": "C-0060",
+        "element_1": "D-0101",
+        "element_2": "D-0100",
+        "link_type": "Contredit",
+        "confidence": "Moyenne",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0060.md"
+      },
+      {
+        "id": "C-0061",
+        "element_1": "D-0101",
+        "element_2": "D-0073",
+        "link_type": "Confirme",
+        "confidence": "Forte",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0061.md"
+      },
+      {
+        "id": "C-0062",
+        "element_1": "D-0098",
+        "element_2": "D-0099",
+        "link_type": "Analogie",
+        "confidence": "Faible",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0062.md"
+      },
+      {
+        "id": "C-0063",
+        "element_1": "D-0099",
+        "element_2": "D-0081",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0063.md"
+      },
+      {
+        "id": "C-0064",
+        "element_1": "D-0097",
+        "element_2": "Q-10",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0064.md"
+      },
+      {
+        "id": "C-0065",
+        "element_1": "D-0097",
+        "element_2": "D-0083",
+        "link_type": "Analogie",
+        "confidence": "Faible",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0065.md"
+      },
+      {
+        "id": "C-0066",
+        "element_1": "D-0102",
+        "element_2": "D-0034",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0066.md"
+      },
+      {
+        "id": "C-0067",
+        "element_1": "D-0102",
+        "element_2": "D-0089",
+        "link_type": "Analogie",
+        "confidence": "Faible",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0067.md"
+      },
+      {
+        "id": "C-0068",
+        "element_1": "D-0092",
+        "element_2": "D-0018",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0068.md"
+      },
+      {
+        "id": "C-0069",
+        "element_1": "D-0103",
+        "element_2": "D-0009",
+        "link_type": "Piste à explorer",
+        "confidence": "Moyenne",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0069.md"
+      },
+      {
+        "id": "C-0070",
+        "element_1": "D-0104",
+        "element_2": "P-07",
+        "link_type": "Complète",
+        "confidence": "Faible",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0070.md"
+      },
+      {
+        "id": "C-0071",
+        "element_1": "D-0105",
+        "element_2": "P-12",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0071.md"
+      },
+      {
+        "id": "C-0072",
+        "element_1": "D-0096",
+        "element_2": "D-0022",
+        "link_type": "Analogie",
+        "confidence": "Faible",
+        "date": "14/12/2026",
+        "file": "research/correlations/C-0072.md"
+      },
+      {
+        "id": "C-0073",
+        "element_1": "D-0106",
+        "element_2": "D-0027",
+        "link_type": "Complète",
+        "confidence": "Élevée",
+        "date": "21/12/2026",
+        "file": "research/correlations/C-0073.md"
+      },
+      {
+        "id": "C-0074",
+        "element_1": "D-0107",
+        "element_2": "P-01",
+        "link_type": "Complète",
+        "confidence": "Élevée",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0074.md"
+      },
+      {
+        "id": "C-0075",
+        "element_1": "D-0107",
+        "element_2": "D-0093",
+        "link_type": "Contredit / Nuance",
+        "confidence": "Moyenne",
+        "date": "21/12/2026",
+        "file": "research/correlations/C-0075.md"
+      },
+      {
+        "id": "C-0076",
+        "element_1": "D-0109",
+        "element_2": "D-0026",
+        "link_type": "Nuance",
+        "confidence": "Élevée",
+        "date": "21/12/2026",
+        "file": "research/correlations/C-0076.md"
+      },
+      {
+        "id": "C-0077",
+        "element_1": "D-0110",
+        "element_2": "D-0083",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0077.md"
+      },
+      {
+        "id": "C-0078",
+        "element_1": "D-0111",
+        "element_2": "P-05",
+        "link_type": "Complète",
+        "confidence": "Élevée",
+        "date": "21/12/2026",
+        "file": "research/correlations/C-0078.md"
+      },
+      {
+        "id": "C-0079",
+        "element_1": "D-0110",
+        "element_2": "D-0111",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0079.md"
+      },
+      {
+        "id": "C-0080",
+        "element_1": "D-0112",
+        "element_2": "Q-05",
+        "link_type": "Analogie",
+        "confidence": "Moyenne",
+        "date": "21/12/2026",
+        "file": "research/correlations/C-0080.md"
+      },
+      {
+        "id": "C-0081",
+        "element_1": "D-0113",
+        "element_2": "D-0096",
+        "link_type": "Complète",
+        "confidence": "Élevée",
+        "date": "21/12/2026",
+        "file": "research/correlations/C-0081.md"
+      },
+      {
+        "id": "C-0082",
+        "element_1": "D-0114",
+        "element_2": "D-0095",
+        "link_type": "Piste à explorer",
+        "confidence": "Faible",
+        "date": "21/12/2026",
+        "file": "research/correlations/C-0082.md"
+      },
+      {
+        "id": "C-0083",
+        "element_1": "D-0115",
+        "element_2": "D-0099",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0083.md"
+      },
+      {
+        "id": "C-0084",
+        "element_1": "D-0116",
+        "element_2": "D-0101",
+        "link_type": "Complète",
+        "confidence": "Élevée",
+        "date": "21/12/2026",
+        "file": "research/correlations/C-0084.md"
+      },
+      {
+        "id": "C-0085",
+        "element_1": "D-0116",
+        "element_2": "D-0100",
+        "link_type": "Contredit",
+        "confidence": "Élevée",
+        "date": "21/12/2026",
+        "file": "research/correlations/C-0085.md"
+      },
+      {
+        "id": "C-0086",
+        "element_1": "D-0117",
+        "element_2": "D-0104",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "21/12/2026",
+        "file": "research/correlations/C-0086.md"
+      },
+      {
+        "id": "C-0087",
+        "element_1": "D-0107",
+        "element_2": "D-0080",
+        "link_type": "Confirme",
+        "confidence": "Élevée",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0087.md"
+      },
+      {
+        "id": "C-0088",
+        "element_1": "D-0042",
+        "element_2": "D-0114",
+        "link_type": "Analogie",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0088.md"
+      },
+      {
+        "id": "C-0089",
+        "element_1": "D-0053",
+        "element_2": "D-0099",
+        "link_type": "Piste à explorer",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0089.md"
+      },
+      {
+        "id": "C-0090",
+        "element_1": "D-0122",
+        "element_2": "D-0081",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0090.md"
+      },
+      {
+        "id": "C-0091",
+        "element_1": "D-0039",
+        "element_2": "D-0117",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0091.md"
+      },
+      {
+        "id": "C-0092",
+        "element_1": "D-0118",
+        "element_2": "D-0039",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0092.md"
+      },
+      {
+        "id": "C-0093",
+        "element_1": "D-0119",
+        "element_2": "D-0117",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0093.md"
+      },
+      {
+        "id": "C-0094",
+        "element_1": "D-0102",
+        "element_2": "D-0046",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0094.md"
+      },
+      {
+        "id": "C-0095",
+        "element_1": "D-0121",
+        "element_2": "D-0070",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0095.md"
+      },
+      {
+        "id": "C-0096",
+        "element_1": "D-0068",
+        "element_2": "D-0007",
+        "link_type": "Contredit",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0096.md"
+      },
+      {
+        "id": "C-0097",
+        "element_1": "D-0106",
+        "element_2": "P-01",
+        "link_type": "Complète",
+        "confidence": "Élevée",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0097.md"
+      },
+      {
+        "id": "C-0098",
+        "element_1": "D-0125",
+        "element_2": "H-0010",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0098.md"
+      },
+      {
+        "id": "C-0099",
+        "element_1": "D-0127",
+        "element_2": "D-0128",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0099.md"
+      },
+      {
+        "id": "C-0100",
+        "element_1": "D-0126",
+        "element_2": "H-0011",
+        "link_type": "Analogie",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0100.md"
+      },
+      {
+        "id": "C-0101",
+        "element_1": "D-0129",
+        "element_2": "H-0010",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0101.md"
+      },
+      {
+        "id": "C-0102",
+        "element_1": "D-0130",
+        "element_2": "H-0012",
+        "link_type": "Complète",
+        "confidence": "Forte",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0102.md"
+      },
+      {
+        "id": "C-0103",
+        "element_1": "D-0131",
+        "element_2": "D-0122",
+        "link_type": "Analogie",
+        "confidence": "Faible",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0103.md"
+      },
+      {
+        "id": "C-0104",
+        "element_1": "D-0132",
+        "element_2": "H-0014",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0104.md"
+      },
+      {
+        "id": "C-0105",
+        "element_1": "D-0133",
+        "element_2": "H-0009",
+        "link_type": "Complète",
+        "confidence": "Faible",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0105.md"
+      },
+      {
+        "id": "C-0106",
+        "element_1": "D-0134",
+        "element_2": "H-0015",
+        "link_type": "Analogie",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0106.md"
+      },
+      {
+        "id": "C-0107",
+        "element_1": "D-0134",
+        "element_2": "H-0017",
+        "link_type": "Analogie",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0107.md"
+      },
+      {
+        "id": "C-0108",
+        "element_1": "D-0135",
+        "element_2": "H-0010",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0108.md"
+      },
+      {
+        "id": "C-0109",
+        "element_1": "D-0130",
+        "element_2": "H-0007",
+        "link_type": "Piste à explorer",
+        "confidence": "Moyenne",
+        "date": "23/12/2026",
+        "file": "research/correlations/C-0109.md"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H-0001",
+        "author": "Session distincte du même modèle (Curiosity)",
+        "status": "À tester",
+        "created_at": "23/12/2026",
+        "statement_preview": "Dans un capteur de spin intriqué électron–13C dans hBN à température ambiante (D-0113) exploité comme horloge en mesure continue, un avantage quantique sur la borne cinétique class",
+        "related_ids": "D-0117, D-0113, D-0114, D-0118, D-0119, C-0091, C-0093, COM-0005, Q-01, Q-08, Q-11",
+        "file": "hypotheses/H-0001.md"
+      },
+      {
+        "id": "H-0002",
+        "author": "Veille (Grok)",
+        "status": "En cours",
+        "created_at": "23/12/2026",
+        "statement_preview": "L'augmentation d'irréversibilité temporelle du signal cérébral (D-0053, D-0081) et la bascule vers la criticité (D-0099) précèdent systématiquement la réponse motrice au réveil d'a",
+        "related_ids": "D-0053, D-0081, D-0098, D-0099, D-0115, D-0122, C-0083, C-0089, C-0090, COM-0002, Q-02, Q-03",
+        "file": "hypotheses/H-0002.md"
+      },
+      {
+        "id": "H-0003",
+        "author": "Veille (Grok)",
+        "status": "Étayée",
+        "created_at": "23/12/2026",
+        "statement_preview": "Dans tout protocole quantique à valeur faible et post-sélection produisant un signe apparent inversé (« temps négatif » D-0042, « gravité répulsive effective » D-0114), la moyenne ",
+        "related_ids": "D-0042, D-0114, D-0095, D-0120, C-0082, C-0088, COM-0004, Q-01, Q-08, Q-11",
+        "file": "hypotheses/H-0003.md"
+      },
+      {
+        "id": "H-0004",
+        "author": "Veille (Grok)",
+        "status": "Étayée",
+        "created_at": "23/12/2026",
+        "statement_preview": "Une énergie noire dynamique tardive (w0wa) seule ne peut pas résorber plus de ~1–2 % de la tension de Hubble (P-01) ; la résolution viendra soit de systématiques dans les calibrati",
+        "related_ids": "D-0001, D-0007, D-0068, D-0069, D-0080, D-0087, D-0093, D-0106, D-0107, D-0124, C-0074, C-0087, C-0096, C-0097, COM-0003, P-01, Q-09, Q-12",
+        "file": "hypotheses/H-0004.md"
+      },
+      {
+        "id": "H-0005",
+        "author": "Veille (Grok)",
+        "status": "À tester",
+        "created_at": "23/12/2026",
+        "statement_preview": "Dans les modèles holographiques de gravité émergente, l'intrication seule au sein de codes stabilisateurs (type D-0046) ne décrit qu'une géométrie figée : l'émergence d'une rétroac",
+        "related_ids": "D-0034, D-0046, D-0070, D-0102, D-0112, D-0121, C-0066, C-0094, C-0095, Q-07, Q-08, Q-11",
+        "file": "hypotheses/H-0005.md"
+      },
+      {
+        "id": "H-0006",
+        "author": "Veille (Grok)",
+        "status": "À tester",
+        "created_at": "23/12/2026",
+        "statement_preview": "Les signatures de gravité quantique près de l'horizon des trous noirs (métriques non-Kerr, fardeau de mémoire rapide) restent indétectables sur un signal unique au 1er ordre ppE (G",
+        "related_ids": "D-0106, D-0110, D-0111, D-0083, C-0077, C-0079, COM-0001, P-05, Q-08, Q-10",
+        "file": "hypotheses/H-0006.md"
+      },
+      {
+        "id": "H-0007",
+        "author": "Muse",
+        "status": "À tester",
+        "created_at": "23/12/2026",
+        "statement_preview": "« Hétérogénéité d'abord » : l'essentiel du lien apparent entre irréversibilité temporelle du signal cérébral et conscience (D-0053, D-0081, D-0099) est un effet d'hétérogénéité des",
+        "related_ids": "D-0053, D-0074, D-0081, D-0098, D-0099, D-0115, D-0122, H-0002, C-0006, C-0089, C-0090, Q-01, Q-02, P-07, P-13",
+        "file": "hypotheses/H-0007.md"
+      },
+      {
+        "id": "H-0008",
+        "author": "Muse",
+        "status": "À tester",
+        "created_at": "23/12/2026",
+        "statement_preview": "« Diffusion sans persistance » : un espace de travail global de type J-space dans un LLM feedforward (reportabilité, diffusion, capacité limitée) peut exister sans l'ingrédient tem",
+        "related_ids": "D-0050, D-0058, D-0098, D-0099, Q-02, Q-03, P-13",
+        "file": "hypotheses/H-0008.md"
+      },
+      {
+        "id": "H-0009",
+        "author": "Muse",
+        "status": "À tester",
+        "created_at": "23/12/2026",
+        "statement_preview": "« Magie liée, géométrie muette » : dans les codes holographiques approximatifs, ce n'est pas la contextualité / négativité de Wigner en soi qui produit la rétroaction géométrique (",
+        "related_ids": "D-0034, D-0035, D-0046, D-0070, D-0102, D-0121, H-0005, C-0066, C-0067, C-0094, C-0095, Q-07, Q-08, Q-11",
+        "file": "hypotheses/H-0009.md"
+      },
+      {
+        "id": "H-0010",
+        "author": "Fabien Polly",
+        "status": "À tester",
+        "created_at": "23/12/2026",
+        "statement_preview": "ADN / Vie : une architecture robotique à invariants précâblés (morphologie, réflexes, géométrie) + adaptation plastique résiduelle et world model devrait transmettre une compétence",
+        "related_ids": "Q-13, D-0125, D-0126, D-0127, D-0128, D-0129, D-0135, H-0015",
+        "file": "hypotheses/H-0010.md"
+      },
+      {
+        "id": "H-0011",
+        "author": "Fabien Polly",
+        "status": "À tester",
+        "created_at": "23/12/2026",
+        "statement_preview": "Mémoire à deux vitesses + boucle récursive : dans LSE/UNIA, une mémoire rapide de traces et un paradigme lent consolidé, couplés à une auto-modélisation des états internes, amélior",
+        "related_ids": "Q-02, Q-03, Q-13, H-0008, D-0126, D-0053, D-0074",
+        "file": "hypotheses/H-0011.md"
+      },
+      {
+        "id": "H-0012",
+        "author": "Fabien Polly",
+        "status": "À tester",
+        "created_at": "23/12/2026",
+        "statement_preview": "Temps vécu : la durée subjectivement rapportée dépend de la densité des rétroactions et de l'amplitude des écarts de prédiction, avec effets différents pour estimation immédiate et",
+        "related_ids": "Q-01, Q-02, Q-14, H-0007, D-0130, D-0131, D-0053, D-0081, D-0122",
+        "file": "hypotheses/H-0012.md"
+      },
+      {
+        "id": "H-0013",
+        "author": "Fabien Polly",
+        "status": "Écartée dans le cadre testé",
+        "created_at": "23/12/2026",
+        "statement_preview": "LVS forte : les couplages du Modèle standard minimisent globalement l'intégrale du carré des fonctions bêta RG entre MZ et MPl (ou longueur du flot). Hypothèse testée et écartée pa",
+        "related_ids": "Q-09, Q-10, H-0014, D-0083",
+        "file": "hypotheses/H-0013.md"
+      },
+      {
+        "id": "H-0014",
+        "author": "Fabien Polly",
+        "status": "Fragilisée",
+        "created_at": "23/12/2026",
+        "statement_preview": "LVS faible : la stationnarité de toutes les fonctions bêta serait une condition de bord à l'échelle de Planck ; dans le cadre de gravité asymptotiquement sûre, le manuscrit de Fabi",
+        "related_ids": "Q-10, Q-09, Q-08, H-0013, D-0083, D-0132, D-0118",
+        "file": "hypotheses/H-0014.md"
+      },
+      {
+        "id": "H-0015",
+        "author": "Thelgaar (à partir de Fabien)",
+        "status": "À tester",
+        "created_at": "23/12/2026",
+        "statement_preview": "Génome développemental par réaction-diffusion : un petit ensemble de paramètres de règles locales permettrait de générer les circuits spécialisés, puis d'adapter les poids sur l'in",
+        "related_ids": "Q-10, Q-13, H-0010, D-0127, D-0134, D-0129",
+        "file": "hypotheses/H-0015.md"
+      },
+      {
+        "id": "H-0016",
+        "author": "Fabien Polly",
+        "status": "À tester",
+        "created_at": "23/12/2026",
+        "statement_preview": "UNIA : l'interaction entre état interne à maintenir, mémoire de conséquences et curiosité modulée pourrait produire une pondération fonctionnelle des observations et un apprentissa",
+        "related_ids": "Q-02, Q-03, Q-13, H-0011, H-0008",
+        "file": "hypotheses/H-0016.md"
+      },
+      {
+        "id": "H-0017",
+        "author": "Fabien Polly",
+        "status": "À tester",
+        "created_at": "23/12/2026",
+        "statement_preview": "Fluid/BeliefField : une dynamique locale réaction-diffusion du type du/dt = D∇²u + R(u) et correction prédictive peut fournir une mémoire latente robuste et économe, dont les pertu",
+        "related_ids": "Q-10, Q-13, H-0015, H-0011, D-0134",
+        "file": "hypotheses/H-0017.md"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "COM-0001",
+        "date": "23/12/2026",
+        "author": "Session distincte du même modèle (Curiosity)",
+        "review_type": "Revue hebdomadaire (J-0006)",
+        "target_ids": "D-0110, D-0111, C-0077, C-0079",
+        "priority": "Haute",
+        "status": "Accepté",
+        "file": "reviews/COM-0001.md"
+      },
+      {
+        "id": "COM-0002",
+        "date": "23/12/2026",
+        "author": "Session distincte du même modèle (Curiosity)",
+        "review_type": "Revue hebdomadaire (J-0006)",
+        "target_ids": "D-0115, C-0083",
+        "priority": "Haute",
+        "status": "Accepté",
+        "file": "reviews/COM-0002.md"
+      },
+      {
+        "id": "COM-0003",
+        "date": "23/12/2026",
+        "author": "Session distincte du même modèle (Curiosity)",
+        "review_type": "Revue hebdomadaire (J-0006)",
+        "target_ids": "D-0106, D-0107, D-0080, C-0074",
+        "priority": "Moyenne",
+        "status": "Accepté",
+        "file": "reviews/COM-0003.md"
+      },
+      {
+        "id": "COM-0004",
+        "date": "23/12/2026",
+        "author": "Session distincte du même modèle (Curiosity)",
+        "review_type": "Revue hebdomadaire (J-0006)",
+        "target_ids": "D-0114, D-0112, D-0113, C-0082",
+        "priority": "Moyenne",
+        "status": "Accepté",
+        "file": "reviews/COM-0004.md"
+      },
+      {
+        "id": "COM-0005",
+        "date": "23/12/2026",
+        "author": "Session distincte du même modèle (Curiosity)",
+        "review_type": "Revue hebdomadaire (J-0006)",
+        "target_ids": "D-0117, D-0113, D-0114, Q-01, Q-08, Q-11",
+        "priority": "Moyenne",
+        "status": "Accepté",
+        "file": "reviews/COM-0005.md"
+      },
+      {
+        "id": "COM-0006",
+        "date": "23/12/2026",
+        "author": "Muse",
+        "review_type": "Revue hebdomadaire indépendante (session 1)",
+        "target_ids": "D-0050, D-0058, Q-02, Q-03, P-13, H-0008",
+        "priority": "Haute",
+        "status": "Nouveau",
+        "file": "reviews/COM-0006.md"
+      },
+      {
+        "id": "COM-0007",
+        "date": "23/12/2026",
+        "author": "Muse",
+        "review_type": "Revue hebdomadaire indépendante (session 1)",
+        "target_ids": "D-0053, D-0081, D-0099, D-0122, H-0002, H-0007, C-0089, C-0090",
+        "priority": "Haute",
+        "status": "Nouveau",
+        "file": "reviews/COM-0007.md"
+      },
+      {
+        "id": "COM-0008",
+        "date": "23/12/2026",
+        "author": "Muse",
+        "review_type": "Revue hebdomadaire indépendante (session 1)",
+        "target_ids": "D-0102, D-0070, D-0121, H-0005, H-0009, C-0094, C-0095",
+        "priority": "Moyenne",
+        "status": "Nouveau",
+        "file": "reviews/COM-0008.md"
+      },
+      {
+        "id": "COM-0009",
+        "date": "23/12/2026",
+        "author": "Muse",
+        "review_type": "Revue hebdomadaire indépendante (session 1)",
+        "target_ids": "Q-01, Q-02, D-0122, D-0090, P-07",
+        "priority": "Moyenne",
+        "status": "Nouveau",
+        "file": "reviews/COM-0009.md"
+      },
+      {
+        "id": "COM-0010",
+        "date": "23/12/2026",
+        "author": "Muse",
+        "review_type": "Revue hebdomadaire indépendante (session 1)",
+        "target_ids": "D-0115, Q-02, Q-10",
+        "priority": "Moyenne",
+        "status": "Nouveau",
+        "file": "reviews/COM-0010.md"
+      },
+      {
+        "id": "COM-0011",
+        "date": "23/12/2026",
+        "author": "Thelgaar",
+        "review_type": "Contre-expertise de source",
+        "target_ids": "D-0106, D-0093, C-0097, H-0004, P-01",
+        "priority": "Haute",
+        "status": "Nouveau",
+        "file": "reviews/COM-0011.md"
+      },
+      {
+        "id": "COM-0012",
+        "date": "23/12/2026",
+        "author": "Thelgaar",
+        "review_type": "Test mathématique / falsification",
+        "target_ids": "H-0007, H-0012, D-0053, D-0130, D-0131",
+        "priority": "Haute",
+        "status": "Nouveau",
+        "file": "reviews/COM-0012.md"
+      },
+      {
+        "id": "COM-0013",
+        "date": "23/12/2026",
+        "author": "Thelgaar",
+        "review_type": "Structuration scientifique",
+        "target_ids": "Q-13, Q-14, H-0010:H-0017, D-0125:D-0135",
+        "priority": "Moyenne",
+        "status": "Nouveau",
+        "file": "reviews/COM-0013.md"
+      },
+      {
+        "id": "COM-0014",
+        "date": "23/12/2026",
+        "author": "Thelgaar",
+        "review_type": "Limites des rapprochements",
+        "target_ids": "H-0013, H-0014, H-0015, H-0017, Q-10",
+        "priority": "Haute",
+        "status": "Nouveau",
+        "file": "reviews/COM-0014.md"
+      }
+    ],
+    "questions": [
+      {
+        "id": "Q-01",
+        "question": "Le temps : d'où vient-il, existe-t-il vraiment ?",
+        "convergence_index": "Moyen",
+        "file": "research/questions/Q-01.md"
+      },
+      {
+        "id": "Q-02",
+        "question": "Qu'est-ce que la conscience ?",
+        "convergence_index": "Faible",
+        "file": "research/questions/Q-02.md"
+      },
+      {
+        "id": "Q-03",
+        "question": "La conscience est-elle produite par le cerveau, ou conditionne-t-elle l'existence ?",
+        "convergence_index": "Faible",
+        "file": "research/questions/Q-03.md"
+      },
+      {
+        "id": "Q-04",
+        "question": "L'intention affecte-t-elle vraiment l'avenir ou le réel ?",
+        "convergence_index": "Fort",
+        "file": "research/questions/Q-04.md"
+      },
+      {
+        "id": "Q-05",
+        "question": "Vivons-nous dans une simulation ?",
+        "convergence_index": "Faible",
+        "file": "research/questions/Q-05.md"
+      },
+      {
+        "id": "Q-06",
+        "question": "N'y a-t-il qu'un seul électron dans l'Univers ?",
+        "convergence_index": "Fort",
+        "file": "research/questions/Q-06.md"
+      },
+      {
+        "id": "Q-07",
+        "question": "Existe-t-il un champ unifié (une théorie du tout) ?",
+        "convergence_index": "Faible",
+        "file": "research/questions/Q-07.md"
+      },
+      {
+        "id": "Q-08",
+        "question": "D'où naît la gravité ?",
+        "convergence_index": "Moyen",
+        "file": "research/questions/Q-08.md"
+      },
+      {
+        "id": "Q-09",
+        "question": "Pourquoi les constantes cosmologiques ont-elles ces valeurs ?",
+        "convergence_index": "Faible",
+        "file": "research/questions/Q-09.md"
+      },
+      {
+        "id": "Q-10",
+        "question": "Les points fixes (renormalisation, gravité asymptotiquement sûre)",
+        "convergence_index": "Faible",
+        "file": "research/questions/Q-10.md"
+      },
+      {
+        "id": "Q-11",
+        "question": "La mesure quantique et la nature du réel",
+        "convergence_index": "Faible",
+        "file": "research/questions/Q-11.md"
+      },
+      {
+        "id": "Q-12",
+        "question": "L'origine de l'Univers",
+        "convergence_index": "Moyen",
+        "file": "research/questions/Q-12.md"
+      },
+      {
+        "id": "Q-13",
+        "question": "Comment transmettre des prédispositions et compétences innées à une IA incarnée sans réentraînement spécifique, tout en préservant sa plasticité ?",
+        "convergence_index": "Faible",
+        "file": "research/questions/Q-13.md"
+      },
+      {
+        "id": "Q-14",
+        "question": "Comment émerge la perception subjective du temps et peut-on la modéliser dans une architecture cognitive artificielle ?",
+        "convergence_index": "Faible",
+        "file": "research/questions/Q-14.md"
+      }
+    ],
+    "phenomena": [
+      {
+        "id": "P-01",
+        "phenomenon": "Tension de Hubble",
+        "domain": "Cosmologie",
+        "status": "Ouvert",
+        "file": "research/phenomena/P-01.md"
+      },
+      {
+        "id": "P-02",
+        "phenomenon": "Matière noire",
+        "domain": "Cosmologie",
+        "status": "Ouvert",
+        "file": "research/phenomena/P-02.md"
+      },
+      {
+        "id": "P-03",
+        "phenomenon": "Énergie noire et constante cosmologique",
+        "domain": "Cosmologie",
+        "status": "Ouvert",
+        "file": "research/phenomena/P-03.md"
+      },
+      {
+        "id": "P-04",
+        "phenomenon": "Problème de la mesure quantique",
+        "domain": "Fondements & philosophie",
+        "status": "Ouvert",
+        "file": "research/phenomena/P-04.md"
+      },
+      {
+        "id": "P-05",
+        "phenomenon": "Paradoxe de l'information des trous noirs",
+        "domain": "Gravité & relativité",
+        "status": "Ouvert",
+        "file": "research/phenomena/P-05.md"
+      },
+      {
+        "id": "P-06",
+        "phenomenon": "Asymétrie matière-antimatière",
+        "domain": "Physique des particules",
+        "status": "Ouvert",
+        "file": "research/phenomena/P-06.md"
+      },
+      {
+        "id": "P-07",
+        "phenomenon": "Flèche du temps et « hypothèse du passé »",
+        "domain": "Thermodynamique & temps",
+        "status": "Ouvert",
+        "file": "research/phenomena/P-07.md"
+      },
+      {
+        "id": "P-08",
+        "phenomenon": "Masse des neutrinos",
+        "domain": "Physique des particules",
+        "status": "Ouvert",
+        "file": "research/phenomena/P-08.md"
+      },
+      {
+        "id": "P-09",
+        "phenomenon": "Moment magnétique du muon (g-2)",
+        "domain": "Physique des particules",
+        "status": "En voie de résolution",
+        "file": "research/phenomena/P-09.md"
+      },
+      {
+        "id": "P-10",
+        "phenomenon": "Problème de la hiérarchie (naturalité)",
+        "domain": "Physique des particules",
+        "status": "Ouvert",
+        "file": "research/phenomena/P-10.md"
+      },
+      {
+        "id": "P-11",
+        "phenomenon": "Singularités (Big Bang, centre des trous noirs)",
+        "domain": "Gravité & relativité",
+        "status": "Ouvert",
+        "file": "research/phenomena/P-11.md"
+      },
+      {
+        "id": "P-12",
+        "phenomenon": "Galaxies très précoces vues par le JWST",
+        "domain": "Cosmologie",
+        "status": "Ouvert",
+        "file": "research/phenomena/P-12.md"
+      },
+      {
+        "id": "P-13",
+        "phenomenon": "Problème difficile de la conscience",
+        "domain": "Neurosciences & conscience",
+        "status": "Ouvert",
+        "file": "research/phenomena/P-13.md"
+      },
+      {
+        "id": "P-14",
+        "phenomenon": "Fond d'ondes gravitationnelles nanohertz",
+        "domain": "Gravité & relativité",
+        "status": "Ouvert",
+        "file": "research/phenomena/P-14.md"
+      },
+      {
+        "id": "P-15",
+        "phenomenon": "Neutrinos d'ultra-haute énergie",
+        "domain": "Physique des particules",
+        "status": "Ouvert",
+        "file": "research/phenomena/P-15.md"
+      },
+      {
+        "id": "P-16",
+        "phenomenon": "Valeur des constantes et ajustement fin",
+        "domain": "Fondements & philosophie",
+        "status": "Ouvert",
+        "file": "research/phenomena/P-16.md"
+      }
+    ],
+    "journal": [
+      {
+        "id": "J-0001",
+        "date": "23/10/2026",
+        "period": "2023–2026",
+        "new_discoveries": "65",
+        "new_correlations": "20",
+        "file": "journal/J-0001.md"
+      },
+      {
+        "id": "J-0002",
+        "date": "23/11/2026",
+        "period": "23/10/2026–23/11/2026 (rattrapage : les recherches des 30/10, 09/11 et 16/11 n'avaient pas abouti)",
+        "new_discoveries": "10",
+        "new_correlations": "10",
+        "file": "journal/J-0002.md"
+      },
+      {
+        "id": "J-0003",
+        "date": "30/11/2026",
+        "period": "23/11/2026–30/11/2026 (+ rattrapage : anesthésie multi-espèces, Nature Neuroscience 29/09/2026 ; paraparticules et causalité probabiliste, début novembre)",
+        "new_discoveries": "10",
+        "new_correlations": "15",
+        "file": "journal/J-0003.md"
+      },
+      {
+        "id": "J-0004",
+        "date": "07/12/2026",
+        "period": "30/11/2026–07/12/2026 (+ rattrapage : Tsao et al., bioRxiv 15/10/2026 ; Mlodinow & Brun, PRD 10/2025)",
+        "new_discoveries": "6",
+        "new_correlations": "8",
+        "file": "journal/J-0004.md"
+      },
+      {
+        "id": "J-0005",
+        "date": "14/12/2026",
+        "period": "07/12/2026–14/12/2026 (+ rattrapage : Arndt et al., Nature 01/2026 ; JUNO, arXiv 09/2026 ; Radin & Cline, Physics Essays 09/2026 ; Guerrer et al., OSF 2026 ; Cao, Preskill et al., JHEP 11/2026)",
+        "new_discoveries": "14",
+        "new_correlations": "19",
+        "file": "journal/J-0005.md"
+      },
+      {
+        "id": "J-0006",
+        "date": "21/12/2026",
+        "period": "14/12/2026–21/12/2026 (+ rattrapage : Yuan & Brito, JHEP 10/2026 ; Maier et al., JAEX 10/2026 ; Farrell & Preskill, Nature Physics 09/2026 / communiqué Caltech 18/12/2026 ; Oxford PRA & Euclid DR1 début 12/2026)",
+        "new_discoveries": "12",
+        "new_correlations": "14",
+        "file": "journal/J-0006.md"
+      },
+      {
+        "id": "J-0007",
+        "date": "23/12/2026 (01:55 CET)",
+        "period": "19/12/2026–23/12/2026 (+ rattrapage 15–18/12 sur axes sous-couverts & relecture COM-0001..0005)",
+        "new_discoveries": "7",
+        "new_correlations": "11",
+        "file": "journal/J-0007.md"
+      },
+      {
+        "id": "J-0008",
+        "date": "23/12/2026 (soir, CET)",
+        "period": "Premier passage manuel Thelgaar : littérature 09–23/12/2026 + rattrapage 2022–2026 ; dossier Recherche, tous les fichiers visibles inventoriés à cette date.",
+        "new_discoveries": "11",
+        "new_correlations": "12",
+        "file": "journal/J-0008.md"
+      }
+    ],
+    "rfcs": [
+      {
+        "id": "RFC-0001",
+        "title": "Migration intégrale de la veille vers le dépôt autonome Rhizome",
+        "author": "Fabien Polly & Singularity",
+        "date": "2026-12-23",
+        "status": "Acceptée",
+        "related_ids": "J-0001..J-0008, H-0001..H-0017, COM-0001..COM-0014",
+        "file": "brainstorm/RFC-0001-migration-rhizome.md"
+      }
+    ],
+    "experiments": [],
+    "recap_archives": [
+      {
+        "id": "R-0002",
+        "title": "Récap mensuel — Décembre 2026 (V2)",
+        "period": "Décembre 2026 (jusqu'au 23/12/2026) + rattrapage fin novembre",
+        "file": "recaps/recap-mensuel-physique-conscience-2026-12.html",
+        "date": "2026-12-23"
+      },
+      {
+        "id": "R-0001-NOV",
+        "title": "Récap mensuel — Novembre 2026 (édition autonome)",
+        "period": "Novembre 2026",
+        "file": "recaps/recap-novembre-2026.html",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "R-0001",
+        "title": "Récap — Octobre & Novembre 2026",
+        "period": "Octobre–Novembre 2026",
+        "file": "recaps/recap-2026-10-11.html",
+        "date": "2026-11-23"
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "J-0001",
+    "date": "23/10/2026",
+    "period": "2023–2026",
+    "topics": "Recherche initiale complète : cosmologie (DESI, tension de Hubble, JWST, matière noire), physique des particules (g-2, masse du W, violation CP, neutrinos), ondes gravitationnelles et trous noirs, gravité quantique (Oppenheim, ER=EPR, sécurité asymptotique, LQG), temps (Page-Wootters, temps thermique, ordre causal indéfini, horloges nucléaires), fondements quantiques, conscience (COGITATE, IIT, microtubules), intention/psi, simulation, univers à un électron.",
+    "new_discoveries": "65",
+    "articles_processed": "0",
+    "new_correlations": "20",
+    "highlights": "Énergie noire peut-être dynamique (DESI DR2, ~3-4σ) ; tension de Hubble renforcée (Local Distance Network, 5-7σ) ; anomalies du modèle standard dissipées (muon g-2, masse du W) ; ordre causal indéfini mesuré (2026) ; phase quantique de la chute libre mesurée (2026) ; premières horloges nucléaires ; COGITATE : ni IIT ni GNWT validées ; aucun effet de l'intention avec protocoles pré-enregistrés.",
+    "notes": "4 phénomènes ajoutés (P-13 à P-16) ; Grandes Questions et Phénomènes enrichis. À suivre : Euclid, DESI DR3, Rubin/LSST, horloges nucléaires, tests d'intrication induite par la gravité, réplications microtubules."
+  },
+  {
+    "id": "J-0002",
+    "date": "23/11/2026",
+    "period": "23/10/2026–23/11/2026 (rattrapage : les recherches des 30/10, 09/11 et 16/11 n'avaient pas abouti)",
+    "topics": "Cosmologie (énergie noire, tension de Hubble : mégamasers, TDCOSMO ; JWST quasars), matière noire (LZ), physique des particules (LHCb B⁰→μμ), gravité quantique de table, fondements quantiques (contextualité, ami de Wigner), flèche du temps, horloges nucléaires, information des trous noirs, conscience (IIT/Φ, Orch-OR, méditation), psi/intention pré-enregistrée, hypothèse de simulation.",
+    "new_discoveries": "10",
+    "articles_processed": "0",
+    "new_correlations": "10",
+    "highlights": "Contextualité quantique vérifiée sur 105 qubits (Google, Science) ; violation de la Causal Friendliness >120σ (ami de Wigner) ; tension de Hubble : mégamasers (69,7) et TDCOSMO (71,1) entre les deux camps ; LZ : un événement inexpliqué (~2,6σ) ; LHCb : évidence de B⁰→μ⁺μ⁻ conforme au modèle standard ; plus ancienne paire de quasars (JWST) ; psi pré-enregistré majoritairement négatif. Aucun article de Fabien en attente.",
+    "notes": ""
+  },
+  {
+    "id": "J-0003",
+    "date": "30/11/2026",
+    "period": "23/11/2026–30/11/2026 (+ rattrapage : anesthésie multi-espèces, Nature Neuroscience 29/09/2026 ; paraparticules et causalité probabiliste, début novembre)",
+    "topics": "Physique des particules (ATLAS instantons QCD), fondements quantiques (paraparticules, ami de Wigner / Local Friendliness avec agents IA), gravité quantique (intrication induite par la gravité, causalité probabiliste, cônes de lumière, sécurité asymptotique / points fixes), cosmologie (tension de Hubble, énergie noire HSC-Y3, Euclid DR1, JWST petits points rouges), matière noire ultralégère, conscience (anesthésie, IIT/GNWT, Orch-OR/microtubules), psi/intention pré-enregistrée, hypothèse de simulation, constantes fondamentales.",
+    "new_discoveries": "10",
+    "articles_processed": "0",
+    "new_correlations": "15",
+    "highlights": "ATLAS : premier indice (3,5σ) d'effet tunnel du vide via des instantons QCD ; paraparticules (ni bosons ni fermions) émulées sur 16 qubits ; tension de Hubble : les solutions par l'Univers récent sont exclues (« mur de forme » + dualité des distances) ; anesthésie : isolation spatio-temporelle commune à six espèces ; gravité quantique : causalité probabiliste (CPT Marseille), réfutation du mécanisme Aziz-Howl, nouvelle quantification sur cônes de lumière ; aucun résultat robuste nouveau sur l'intention/psi ni sur Orch-OR.",
+    "notes": "P-01 mis à jour. Miniatures arXiv cassées de D-0068, D-0069, D-0071 corrigées (lien /html/). Non retenus faute de résultat scientifique propre ou par prudence : Euclid DR1-Foundation (12/11, cosmologie faible lentille attendue mi-2027), HSC-Y3 (préférence 2,4σ pour une énergie noire dynamique, arXiv 2611.34650), record de froid 9,7 pK en orbite (Science, 05/11). À suivre : confirmation ATLAS/CMS des instantons, spectre MIRI de CW-LRD-z10 (2027), BICEP/SPT, DESI DR3."
+  },
+  {
+    "id": "J-0004",
+    "date": "07/12/2026",
+    "period": "30/11/2026–07/12/2026 (+ rattrapage : Tsao et al., bioRxiv 15/10/2026 ; Mlodinow & Brun, PRD 10/2025)",
+    "topics": "Cosmologie (tension de Hubble : TRGB en aveugle ; énergie noire post-DESI), trous noirs (Gaia DR4, Gaia BH27), information quantique (code de surface USTC, qubit de Majorana QuTech), temps (réflexion temporelle optique, flèche du temps), gravité quantique de table (propositions uniquement), matière noire (LZ, XENONnT), horloges nucléaires / constantes, fondements (tests de Bell), conscience (rivalité binoculaire, COGITATE animal), psi pré-enregistré, hypothèse de simulation (automate cellulaire quantique).",
+    "new_discoveries": "6",
+    "articles_processed": "0",
+    "new_correlations": "8",
+    "highlights": "Tension de Hubble : H0 = 68,65 par supernovae + TRGB en aveugle, à 0,6σ du fond diffus ; réflexion temporelle de la lumière observée aux fréquences optiques (Science) ; Gaia DR4 : 23 trous noirs dormants, Gaia BH27 le plus proche à 420 al ; USTC : jeu complet de portes de Clifford sur qubits logiques en code de surface (Science) ; conscience : alternance à ~15 Hz entre images perçue et supprimée chez le macaque (prépublication). Rien de nouveau et robuste sur l'intention/psi ; aucune expérience de gravité quantique réalisée. Aucun article de Fabien en attente.",
+    "notes": ""
+  },
+  {
+    "id": "J-0005",
+    "date": "14/12/2026",
+    "period": "07/12/2026–14/12/2026 (+ rattrapage : Arndt et al., Nature 01/2026 ; JUNO, arXiv 09/2026 ; Radin & Cline, Physics Essays 09/2026 ; Guerrer et al., OSF 2026 ; Cao, Preskill et al., JHEP 11/2026)",
+    "topics": "Physique des particules (ATLAS H→μμ, JUNO ordre des masses, glueballs BESIII), cosmologie (tension de Hubble : sirènes GWTC-5.0 + TDCOSMO, énergie noire post-DESI, JWST z>13, CMB/r), fondements quantiques (macroscopicité, compression d'un levier, intrication électron-photon, tests d'effondrement), gravité quantique (propositions de tests, « magie » et géométrie émergente, information des trous noirs), mathématiques de la théorie des champs (Yang-Mills par IA), flèche du temps, horloges nucléaires, matière noire (LZ), conscience (vide mental, réveil d'anesthésie, sommeil, microtubules), intention/psi pré-enregistré, hypothèse de simulation, Top 10 Physics World 2026.",
+    "new_discoveries": "14",
+    "articles_processed": "0",
+    "new_correlations": "19",
+    "highlights": "ATLAS : couplage du Higgs aux muons à 4,3σ, conforme au modèle standard ; tension de Hubble : H0 = 74,0 par sirènes + lentilles, une semaine après 68,65 par TRGB en aveugle (rien n'est tranché) ; intrication électron libre-photon observée par deux équipes (Nature Physics) ; levier de 70 µm comprimé près de son état quantique (MIT) ; champ de Yang-Mills construit rigoureusement avec l'IA (sans écart de masse) ; conscience : plusieurs signatures du vide mental, réveil d'anesthésie par bascule critique ; intention/psi : un positif isolé et contesté (Radin) contre un négatif très contrôlé (Guerrer). Aucun article de Fabien en attente.",
+    "notes": "Q-01, Q-02, Q-04, Q-07, Q-08, Q-09, Q-10, Q-11, Q-12 et P-01, P-04, P-07, P-08, P-12, P-13 mis à jour. Non retenus : GWTC-5.0 seul (publié plus tôt, utilisé via D-0093), glueball X(2370) de BESIII (évidence contestée par des réanalyses), horloge nucléaire à rétroaction (Nature 10/2026, déjà couverte par D-0044), propositions de tests de gravité quantique (aucune expérience réalisée), prépublications « simulation » non relues (Zenodo, IPI Letters). URL vérifiées ; phys.org et le DOI Physics Essays renvoient 403 à curl (page Physics Essays confirmée via IONS). À suivre : Breakthrough of the Year Physics World (17/12), relecture des preuves Yang-Mills, CMS H→μμ, réplication indépendante Radin, DESI DR3, publication de Liu et al. (anesthésie)."
+  },
+  {
+    "id": "J-0006",
+    "date": "21/12/2026",
+    "period": "14/12/2026–21/12/2026 (+ rattrapage : Yuan & Brito, JHEP 10/2026 ; Maier et al., JAEX 10/2026 ; Farrell & Preskill, Nature Physics 09/2026 / communiqué Caltech 18/12/2026 ; Oxford PRA & Euclid DR1 début 12/2026)",
+    "topics": "Ondes gravitationnelles et trous noirs (GWTC-6.0, onde directe Cambridge PRL, tests de 11 métriques de gravité quantique et fardeau de mémoire sur GW250114, gravité répulsive quantique Oxford), cosmologie (énergie noire variable et H0 local Turner & Huterer PRR, Euclid DR1 halos de matière noire), physique quantique (simulation de collisions de particules sur 104 qubits Caltech/Preskill, intrication à température ambiante dans hBN), conscience (modélisation cérébrale personnalisée Inception Comms Medicine), intention/psi (échec de réplication pré-enregistré Maier et al. JAEX), horloges quantiques et thermodynamique du temps (Yunoki & Hasegawa).",
+    "new_discoveries": "12",
+    "articles_processed": "0",
+    "new_correlations": "14",
+    "highlights": "1) LIGO-Virgo-KAGRA publie GWTC-6.0 : 100 nouvelles détections (490 au total) dont 8 trous noirs intermédiaires (~100 M☉+). 2) GW250114 résiste aux alternatives quantiques : 11 métriques (LQG, sécurité asymptotique, trous noirs réguliers) compatibles avec Kerr, fardeau de mémoire contraint, et l'onde directe ne sonde pas l'horizon (Cambridge, PRL). 3) Turner & Huterer (PRR) montrent que l'énergie noire variable de DESI abaisse H0 local jusqu'à ~1,1 km/s/Mpc. 4) Caltech/Preskill simule des collisions inélastiques de particules sur 104 qubits IBM (Nature Physics) ; intrication à température ambiante dans hBN (Nature Materials). 5) Conscience & intention : modèles cérébraux personnalisés (Deco/Sitt, Comms Medicine) et nouvel échec de réplication pré-enregistré d'un effet d'observateur sur qRNG (Maier et al., JAEX).",
+    "notes": ""
+  },
+  {
+    "id": "J-0007",
+    "date": "23/12/2026 (01:55 CET)",
+    "period": "19/12/2026–23/12/2026 (+ rattrapage 15–18/12 sur axes sous-couverts & relecture COM-0001..0005)",
+    "topics": "Veille hebdo V2 complète : approfondissement des 2 axes sous-couverts — Thermodynamique & temps (Page-Wootters en microscopie électronique arXiv:2612.32291, horloge optique cristal temporel sans bruit blanc arXiv:2612.27351) et Fondements & philosophie (définition dynamique de l'observateur quantique arXiv:2612.24174, contextualité séquentielle tripartite arXiv:2612.32535) ; neurosciences/conscience (ondes corticales multi-secondes inter-espèces bioRxiv 2026.12.18.775145) ; cosmologie/particules (Roman 28 h microlentilles/PBH arXiv:2612.34368, neutrinos actifs/stériles DESI DR2 arXiv:2612.35388, GWTC-6.0 H0 arXiv:2612.23218). Traitement intégral de COM-0001 à COM-0005, audit des 5 pistes transversales V2 et première reprise du fonds Hypothèses (H-0001 à H-0006).",
+    "new_discoveries": "7",
+    "articles_processed": "0",
+    "new_correlations": "11",
+    "highlights": "1) 7 découvertes ajoutées (D-0118 à D-0124) et 8 révisées suite à COM-0001..0004 (D-0106, D-0107, D-0110 à D-0115). 2) 11 corrélations ajoutées (C-0087 à C-0097, couvrant les 5 pistes transversales V2) et 4 révisées (C-0074, C-0077, C-0079, C-0083). 3) Reprise du fonds Hypothèses : 6 hypothèses créées (H-0001 à H-0006 : 3 À tester, 1 En cours, 2 Étayée). 4) Commentaires des agents : 5/5 traités et acceptés (COM-0001 à COM-0005, Curiosity).",
+    "notes": "Articles à analyser : 0 en attente. Relecture externe (Acid / Muse, ChatGPT) : aucun avis externe reçu à date (COM-0001..0005 issus d'une session distincte Curiosity). À suivre : DESI DR3, analyse jointe IMR multi-événements sur GWTC-6.0 (GW250114 + GW250207), essai clinique Inception et test de la borne de Yunoki–Hasegawa sur hBN (H-0001)."
+  },
+  {
+    "id": "J-0008",
+    "date": "23/12/2026 (soir, CET)",
+    "period": "Premier passage manuel Thelgaar : littérature 09–23/12/2026 + rattrapage 2022–2026 ; dossier Recherche, tous les fichiers visibles inventoriés à cette date.",
+    "topics": "IA/robotique (EDIT, replay STAGE-WAM, génome artificiel, world-task factorization, CPG, world-model RL), neurosciences temps subjectif (fMRI, dopamine, données NEMAR), gravité (covariance des points fixes, topologie multipartite AdS), morphogenèse numérique, écrits Fabien (Corpus, UNIA/LSE, Fluid, LVS).",
+    "new_discoveries": "11",
+    "articles_processed": "0",
+    "new_correlations": "12",
+    "highlights": "11 découvertes D-0125–0135 ; 12 corrélations C-0098–0109 ; 8 hypothèses H-0010–0017 (Fabien ou Thelgaar explicitement attribuées), Q-13 et Q-14 ; 4 commentaires COM-0011–0014. Calcul Markov exact : H(A)=1,585 R(A)=0 ; H(B)=H(C)=0,161 bits/pas, R(B)=6,416 et R(C)=0. Distinguer surprise, irréversibilité et densité d'événements. Prochain test : SO-101 simulé ADN/Vie ; OSF 2zqfu modèle de durée, NEMAR labels à auditer. D-0131 répond au fond de COM-0009 (date corrigée) et D-0134 à COM-0010 sans changer leur statut.",
+    "notes": "Dossier Recherche : 27 fichiers Markdown récupérés, dont 6 copies exactes exclues, 12 écrits principaux analysés par sections pertinentes, 9 autres inventoriés / versions à comparer / gabarits ou hors périmètre. Relecture exhaustive non achevée ; ne pas compter les extraits comme lectures intégrales. Les articles à analyser : 0 en attente. Suivi de versions (chemin | ID | modifié | couverture) :\nsynthese-chat-gpt.md | 1eEYMT3U0r104oo6UTtLAyE6kH30sulTU | 2026-12-21T21:01:31.220Z | sections pertinentes analysées (relecture intégrale à poursuivre)\n_writtings/1drift.md | 1UWFw65_LDXaT0YUzhPEIo9-jiC4RFjLz | 2026-07-23T22:22:12.000Z | doublon exact lu, exclu\n_writtings/du-point-fixe-au-point-de-rupture.md | 1-9oTion9QVROgwDdDZcVk_NQRCno5nRR | 2026-07-23T22:21:18.000Z | doublon exact lu, exclu\n_writtings/et-si-lunivers-etait-en-pause.md | 1sq9X30glMsia6tjsjNSPhMhUqclWIWHJ | 2026-07-23T22:21:12.000Z | doublon exact lu, exclu\n_writtings/it-from-fix.md | 1q0STWtiJZIRdCb3wwFwMj-XfgFUUUtFo | 2026-07-23T22:21:08.000Z | doublon exact lu, exclu\n_writtings/latent-vacuum-stationarity-as-a-boundary-condition-at-the-planck-scale-a-conditi.md | 1PjhzFkijjhh5AugUJbHbc1Jvf62FjNtK | 2026-07-23T22:21:04.000Z | doublon exact lu, exclu\n_writtings/un-moins-deux-un.md | 1dR06itXegdgVycW97CwY1KaQNFzkPQqp | 2026-07-23T22:21:00.000Z | doublon exact lu, exclu\n_writtings/writeups/Du Point Fixe au Point de Rupture.md | 1E_hZgA84rg1z4QYwi8Cex-1yRaKgAzFN | 2026-04-03T19:58:20.000Z | inventorié et aperçu, analyse/comparaison de versions à poursuivre\n_writtings/writeups/Et_si_lunivers_etait_en_pause.md | 1iCwdSbcfj3uvngxserqzfToh_JoLo-ZA | 2026-04-03T19:45:50.000Z | inventorié et aperçu, analyse/comparaison de versions à poursuivre\n_writtings/writeups/it_from_fix.md | 1_BwcU-BXIGMjzrkYQ0wBJ8s4zQL730G6 | 2026-04-03T15:38:52.000Z | inventorié et aperçu, analyse/comparaison de versions à poursuivre\ndu-sim-to-real-embarque-aux-architectures-bio-inspirees-vers-une-synthese-entre-.md | 1PLt-LAuR7PtYG1SxnXVyib9o9mw4ujRI | 2026-12-17T22:50:37.557Z | sections pertinentes analysées (relecture intégrale à poursuivre)\nideas/général.md | 16sJDz1hYJDXq5bIUvYuD3NApEky3YwNZ | 2026-12-17T22:50:05.415Z | inventorié, hors-périmètre scientifique direct / modèle ou index\nun-animal-qui-fait-des-equations.md | 1r9dF6CiejpC__1_ECfWosSV-LUij0Z0T | 2026-07-31T19:59:36.000Z | sections pertinentes analysées (relecture intégrale à poursuivre)\ncorpus-infinition.md | 1cjTudqEjhwLE9WqOv2AfJ2CCgJKIb052 | 2026-07-31T19:11:20.000Z | sections pertinentes analysées (relecture intégrale à poursuivre)\nmanifeste-d-une-conversation.md | 1yVgNNMZDJ-tEEIfmv-YncnpGXl0l0TCW | 2026-07-26T15:00:02.000Z | sections pertinentes analysées (relecture intégrale à poursuivre)\nmanifest.md | 1_-E1RzOKU3aLB5lVR4rdt8CWG2oMNuRd | 2026-07-26T11:43:34.000Z | inventorié, hors-périmètre scientifique direct / modèle ou index\ndrift.md | 1Ga1R2eb9EsOMV2actVPIWQthdG1pSEc9 | 2026-07-23T22:22:12.000Z | sections pertinentes analysées (relecture intégrale à poursuivre)\ndu-point-fixe-au-point-de-rupture.md | 1-uKBL3Et8EnsqFRQWmVevYpbuUzq0GUv | 2026-07-23T22:21:18.000Z | sections pertinentes analysées (relecture intégrale à poursuivre)\net-si-lunivers-etait-en-pause.md | 1NcdJR1e9mS2yK2THUJ20SOIhWVN-_DeH | 2026-07-23T22:21:12.000Z | inventorié et aperçu, analyse/comparaison de versions à poursuivre\nit-from-fix.md | 1YV6ycpFa7e4Ij5RbXWaeiExj28DN1wF8 | 2026-07-23T22:21:08.000Z | inventorié et aperçu, analyse/comparaison de versions à poursuivre\nlatent-vacuum-stationarity-as-a-boundary-condition-at-the-planck-scale-a-conditi.md | 1fy1bb6HK30_mV9BjKM2dumxl81766FTA | 2026-07-23T22:21:04.000Z | sections pertinentes analysées (relecture intégrale à poursuivre)\nun-moins-deux-un.md | 1dQ6UxZSQxOMQaa8D6yZLBoURYJFUXDyf | 2026-07-23T22:21:00.000Z | sections pertinentes analysées (relecture intégrale à poursuivre)\nEssais/la-conscience-se-densifie-avec-le-temps-elle-ne-surgit-pas-d-un-bloc.md | 1QbuVNEAkyjpG_Umt1_BpKv2Ifja0LFrA | 2026-07-31T20:08:38.000Z | sections pertinentes analysées (relecture intégrale à poursuivre)\nEssais/vers-une-conscience-artificielle-paradigme-retroaction-et-naissance-d-une-ia-viv.md | 18q7H1GAuTyEvuijy3-XnqsgZCdzdO1Tf | 2026-07-23T22:06:12.000Z | sections pertinentes analysées (relecture intégrale à poursuivre)\nEssais/life-thoughts.md | 1BQkNn4MajaqyeMzOLXIZkw3_kjzLihP7 | 2026-07-23T22:06:06.000Z | sections pertinentes analysées (relecture intégrale à poursuivre)\nEssais/chroniques-d-un-monde-absurde.md | 11S9zDEiBhLKy1hUPgsW1HHkqFSJdOEA5 | 2026-07-23T22:05:56.000Z | inventorié, hors-périmètre scientifique direct / modèle ou index\npourquoi-votre-chaos-d-interets-est-en-realite-votre-plus-grand-atout.md | 1JWYDDuwP6s_ANSrAEYKCtqiiY8KCPTgY | 2026-07-23T22:05:38.000Z | inventorié, hors-périmètre scientifique direct / modèle ou index"
+  }
+]

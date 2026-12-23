@@ -1,0 +1,59 @@
+{
+  "headers": [
+    "Veille Physique, Temps & Conscience — Mode d'emploi"
+  ],
+  "rows": [
+    [
+      "Rubrique",
+      "Contenu"
+    ],
+    [
+      "But de la veille",
+      "Compiler, consolider et vulgariser les découvertes majeures et en cours en physique et en physique quantique, les relier entre elles et aux phénomènes inexpliqués, pour suivre où va la pensée scientifique sur les grandes questions : temps, conscience, intention et réel, simulation, électron unique, champ unifié, gravité, constantes cosmologiques, points fixes…"
+    ],
+    [
+      "Onglet « Découvertes »",
+      "Une ligne par découverte (ID D-0001…). Date, domaine, titre, résumé vulgarisé, statut, niveau de preuve, source, miniature (URL + aperçu), grandes questions touchées (Q-xx), phénomènes liés (P-xx), liens avec d'autres entrées, date d'ajout, origine."
+    ],
+    [
+      "Onglet « Grandes Questions »",
+      "Les 12 grandes questions (Q-01 à Q-12) : état du consensus, hypothèses, preuves pour et contre, indice de convergence. Les colonnes « nb » se calculent seules à partir des autres onglets."
+    ],
+    [
+      "Onglet « Phénomènes inexpliqués »",
+      "Les anomalies et énigmes de la physique (P-01…) : description, pistes d'explication, statut. Le nombre de découvertes liées se calcule seul."
+    ],
+    [
+      "Onglet « Corrélations »",
+      "Les rapprochements entre découvertes, phénomènes et questions (C-0001…) : type de lien, raisonnement vulgarisé, niveau de confiance."
+    ],
+    [
+      "Onglet « Articles à analyser »",
+      "Ta boîte de dépôt, Fabien : colle un lien en colonne C, ajoute la date en B et une note en D si tu veux, laisse le statut sur « À traiter ». À chaque recherche hebdomadaire, l'article est analysé, la synthèse et les entrées liées sont remplies, et le statut passe à « Traité » avec la date de traitement."
+    ],
+    [
+      "Onglet « Journal des recherches »",
+      "Une ligne par recherche hebdomadaire (J-0001…) : période couverte, thèmes, nombre de découvertes, d'articles traités et de corrélations ajoutés, faits marquants."
+    ],
+    [
+      "Onglet « Récaps mensuels »",
+      "Une ligne par e-mail récapitulatif mensuel (R-0001…) : mois couvert, date d'envoi, destinataire, objet, découvertes incluses, points clés, statut."
+    ],
+    [
+      "Rythme",
+      "Recherche approfondie : une fois par semaine. E-mail récapitulatif HTML (coloré, vulgarisé, avec miniatures et rapprochements) : une fois par mois."
+    ],
+    [
+      "Statuts d'une découverte",
+      "Confirmé = résultat établi et reproduit · En cours = travaux actifs, résultat pas encore tranché · Spéculatif = hypothèse ou idée théorique sans confirmation · Contesté = résultat remis en cause par d'autres travaux."
+    ],
+    [
+      "Niveaux de preuve",
+      "5 – Répliqué/consensus · 4 – Publié & vérifié · 3 – Publié (une étude) · 2 – Prépublication · 1 – Théorique/hypothèse"
+    ],
+    [
+      "Identifiants",
+      "D-0001 découverte · Q-01 grande question · P-01 phénomène · C-0001 corrélation · A-0001 article · J-0001 journal · R-0001 récap. Pour relier plusieurs entrées, séparer les ID par des virgules (ex. « Q-01, Q-04 »)."
+    ]
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "entries": [
+    {
+      "id": "R-0001",
+      "month": "Octobre–Novembre 2026",
+      "sent_date": "23/11/2026",
+      "recipient": "fabien-polly@hotmail.com",
+      "subject": "🌌 Récap — Physique, Temps & Conscience — octobre-novembre 2026",
+      "discoveries_included": "D-0001 à D-0075 (socle d’octobre D-0001–D-0065 ; ajouts de novembre D-0066–D-0075)",
+      "key_points": "1) Contextualité quantique vérifiée à 105 qubits (Google, Science) et violation de la Causal Friendliness >120σ (ami de Wigner, prépublication) : le réel n’est pas fixé à l’avance, le problème de la mesure reste ouvert. 2) Tension de Hubble : mégamasers H0 ≈ 69,7 ± 2,7 et TDCOSMO 71,1 tombent entre les deux camps, l’hypothèse d’une erreur systématique revient. 3) LZ : un événement inexpliqué (~2,6σ), pas une découverte ; confirmation attendue. 4) Intention/psi : revue des études pré-enregistrées surtout négative (28 % de résultats positifs). 5) Socle d’octobre : cosmologie fissurée (DESI, neutrinos « négatifs ») ; modèle standard plus robuste en particules (g-2, masse du W) ; COGITATE n’a validé ni IIT ni GNWT.",
+      "status": "Envoyé",
+      "html_file": "recaps/recap-2026-10-11.html"
+    },
+    {
+      "id": "R-0002",
+      "month": "Décembre 2026 (jusqu'au 23/12/2026) + rattrapage fin novembre 2026",
+      "sent_date": "23/12/2026 (01:58 CET)",
+      "recipient": "fabien-polly@hotmail.com",
+      "subject": "🌌 Récap mensuel — Physique, Temps & Conscience — Décembre 2026",
+      "discoveries_included": "D-0076 à D-0124 (49 nouvelles : 10 rattrapage fin nov. D-0076–D-0085 ; 39 déc. 2026 D-0086–D-0124 ; + 8 fiches révisées D-0106, D-0107, D-0110–D-0115)",
+      "key_points": "Récap V2 complet archivé sur Drive (recap-mensuel-physique-conscience-2026-12.html, ID 16cAYHuI0zBKC9pjBDzNDTJVQCk3uHYym). 1) Percée : GWTC-6.0 (D-0106, 490 fusions, 8 IMBH, H0 = 71,9 par sirènes sombres). 2) 67 nouvelles corrélations (C-0031 à C-0097 : 15 rattrapage, 52 déc.) + 4 révisées (C-0074, C-0077, C-0079, C-0083). 3) Hypothèses : 6 créées (H-0001 à H-0006 : 2 Étayée, 1 En cours, 3 À tester). 4) Commentaires des agents : 0 avis externe reçu (Acid/ChatGPT), 5 auto-relectures Curiosity traitées et acceptées (COM-0001 à COM-0005). 5) 12 Grandes Questions (Q-01 à Q-12) et 10 Phénomènes mis à jour (P-01..P-13) ; 0 article personnel en attente.",
+      "status": "Envoyé",
+      "html_file": "recaps/recap-mensuel-physique-conscience-2026-12.html"
+    }
+  ],
+  "archives": [
+    {
+      "id": "R-0002",
+      "title": "Récap mensuel — Décembre 2026 (V2)",
+      "period": "Décembre 2026 (jusqu'au 23/12/2026) + rattrapage fin novembre",
+      "file": "recaps/recap-mensuel-physique-conscience-2026-12.html",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "R-0001-NOV",
+      "title": "Récap mensuel — Novembre 2026 (édition autonome)",
+      "period": "Novembre 2026",
+      "file": "recaps/recap-novembre-2026.html",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "R-0001",
+      "title": "Récap — Octobre & Novembre 2026",
+      "period": "Octobre–Novembre 2026",
+      "file": "recaps/recap-2026-10-11.html",
+      "date": "2026-11-23"
+    }
+  ]
+}

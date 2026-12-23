@@ -1,14 +1,14 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-23T19:29:15Z",
+  "generated_at": "2026-12-23T19:48:02Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
-    "discoveries": 135,
+    "discoveries": 136,
     "correlations": 109,
     "hypotheses": 17,
-    "reviews": 14,
-    "open_reviews": 9,
+    "reviews": 16,
+    "open_reviews": 11,
     "questions": 14,
     "phenomena": 16,
     "journal": 8,
@@ -25,10 +25,10 @@
       "Physique quantique": 10,
       "Fondements & philosophie": 11,
       "Neurosciences & conscience": 18,
-      "Autre": 15
+      "Autre": 16
     },
     "by_status": {
-      "En cours": 63,
+      "En cours": 64,
       "Contesté": 13,
       "Confirmé": 32,
       "Spéculatif": 27
@@ -38,7 +38,7 @@
       "3 – Publié (une étude)": 37,
       "5 – Répliqué/consensus": 9,
       "1 – Théorique/hypothèse": 25,
-      "2 – Prépublication": 37
+      "2 – Prépublication": 38
     },
     "hypotheses_by_status": {
       "À tester": 12,
@@ -50,7 +50,7 @@
     "top_tags": {
       "Moyenne": 74,
       "Q-08": 67,
-      "En cours": 64,
+      "En cours": 65,
       "Q-07": 59,
       "Q-11": 59,
       "Q-02": 52,
@@ -58,8 +58,8 @@
       "Q-12": 49,
       "Q-01": 49,
       "Complète": 43,
+      "2 – Prépublication": 38,
       "3 – Publié (une étude)": 37,
-      "2 – Prépublication": 37,
       "Gravité & relativité": 33,
       "Q-03": 33,
       "Confirmé": 32,
@@ -70,21 +70,21 @@
       "Q-10": 23,
       "Faible": 22,
       "P-13": 20,
+      "Q-13": 20,
       "Neurosciences & conscience": 19,
-      "Q-13": 19,
       "Physique des particules": 18,
       "P-04": 18,
       "Q-04": 17,
+      "Autre": 16,
       "P-01": 15,
-      "Autre": 15,
       "Piste à explorer": 15
     }
   },
   "next_ids": {
-    "discovery": "D-0136",
+    "discovery": "D-0137",
     "correlation": "C-0110",
     "hypothesis": "H-0018",
-    "review": "COM-0015",
+    "review": "COM-0017",
     "journal": "J-0009",
     "question": "Q-15",
     "phenomenon": "P-17",
@@ -3294,6 +3294,28 @@
         "source_url": "https://arxiv.org/abs/2612.35592",
         "url": "discoveries/index.html#D-0135",
         "file": "research/discoveries/D-0135.md"
+      },
+      {
+        "id": "D-0136",
+        "date": "21/10/2026",
+        "domain": "Autre",
+        "title": "MiDAS : une démonstration puis apprentissage résiduel, défauts de généralisation explicités",
+        "description": "Kowshik et al., prépublication v3 (21/10/2026) : une démonstration initialise une politique π0.5 pré-entraînée par imitation, puis RL résiduel en ligne. Sur LIBERO-Long, tableau 1 (3 graines), 33,5 ± 1,8 % après imitati…",
+        "category": "Découverte",
+        "tags": [
+          "Autre",
+          "En cours",
+          "2 – Prépublication",
+          "Q-13"
+        ],
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-13",
+        "phenomena": "",
+        "related_ids": "H-0010, H-0011, H-0015, D-0125, D-0128, D-0135",
+        "source_url": "https://arxiv.org/html/2608.11363v3",
+        "url": "discoveries/index.html#D-0136",
+        "file": "research/discoveries/D-0136.md"
       }
     ],
     "correlations": [
@@ -6068,6 +6090,46 @@
         "status": "Nouveau",
         "url": "governance/index.html#COM-0014",
         "file": "reviews/COM-0014.md"
+      },
+      {
+        "id": "COM-0015",
+        "title": "Ajouter un contrôle de décodage d’information spécifique à l’épisode sous bruit de lecture, comparé à la similarité bru…",
+        "description": "Contre-exemple théorique nouveau (prolonge COM-0014, qui ne quantifiait pas le faux positif). Sur un anneau périodique de N=64 cellules, état initial x_i=1+b*0,1*φ_i avec b∈{-1,+1} équiprobable et φ_i=√2 cos(2π*16*i/64)…",
+        "category": "Revue",
+        "tags": [
+          "Nouveau",
+          "Haute",
+          "Thelgaar",
+          "Test mathématique / falsification"
+        ],
+        "date": "23/12/2026",
+        "author": "Thelgaar",
+        "review_type": "Test mathématique / falsification",
+        "target_ids": "H-0017, H-0015, D-0134, COM-0014, Q-10",
+        "priority": "Haute",
+        "status": "Nouveau",
+        "url": "governance/index.html#COM-0015",
+        "file": "reviews/COM-0015.md"
+      },
+      {
+        "id": "COM-0016",
+        "title": "Tester la compatibilité du prior par des sondes indépendantes avant d'activer la plasticité résiduelle : séparer variat…",
+        "description": "Un objectif n'est pas de supprimer tout apprentissage mais de réduire l'information nouvelle nécessaire pour agir. Le modèle jouet suivant donne une condition de succès et un contrôle négatif à H-0010. On a 16 contextes…",
+        "category": "Revue",
+        "tags": [
+          "Nouveau",
+          "Haute",
+          "Thelgaar",
+          "Test mathématique / falsification"
+        ],
+        "date": "23/12/2026",
+        "author": "Thelgaar",
+        "review_type": "Test mathématique / falsification",
+        "target_ids": "H-0010, H-0015, Q-13, D-0125, D-0128, D-0136",
+        "priority": "Haute",
+        "status": "Nouveau",
+        "url": "governance/index.html#COM-0016",
+        "file": "reviews/COM-0016.md"
       }
     ],
     "questions": [

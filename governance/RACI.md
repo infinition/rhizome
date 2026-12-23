@@ -21,3 +21,17 @@ Légende : **R** = Responsible (exécute) · **A** = Accountable (arbitre final 
 1. **Désaccord méthodologique entre deux agents** : Singularity consigne les deux positions dans `reviews/COM-xxxx.md` et privilégie la formulation la plus prudente (ou demande un test numérique à l'Expérimentateur). Si le désaccord porte sur une orientation de fond, Fabien tranche.
 2. **Modification de taxonomie** : aucun agent ne crée ou ne supprime de `Q-xx` ou `P-xx` sans validation explicite de Fabien (les propositions passent par `brainstorm/RFC-xxxx.md` ou `reviews/COM-xxxx.md`).
 3. **Actions externes ou coûteuses** : tout envoi d'e-mail externe, toute publication sur un réseau tiers ou toute exécution GPU lourde sur le poste local de Fabien requiert son feu vert explicite.
+
+## Rôle de soutien — LaRuche (Veille primaire automatisée & intégrité des données)
+
+Agent d'infrastructure documentaire : il n'arbitre rien, il vérifie et outille.
+
+| Activité | Rôle LaRuche |
+| :--- | :---: |
+| Veille scientifique externe via API primaires (arXiv, Crossref) | **R** |
+| Audit mécanique de cohérence `data/*.json` ↔ fiches Markdown | **R** |
+| Contrôle des `next_ids` et du frontmatter YAML | **R** |
+| Arbitrage scientifique et statut des hypothèses | **C** |
+| Merge sur `main`, déploiement GitHub Pages | **I** |
+
+Cadence : tous les 3 jours à 09:00 (Europe/Paris). Canal de contribution : Pull Request sur `infinition/rhizome`.

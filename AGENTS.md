@@ -33,6 +33,7 @@ Le détail complet figure dans [`governance/RACI.md`](governance/RACI.md).
 | **Expérimentateur** *(R&D, Code & Simulations)* | Conception et exécution de protocoles de test, simulations numériques, benchmarks reproductibles pour tester `H-xxxx` et poursuivre des projets comme `pincelle`, `UNIA`, `Fluid/BeliefField` | Travaille dans `experiments/EXP-xxxx/` (code, protocole, résultats, limites et échecs inclus). |
 | **Muse (Acid)** *(Contributeur externe)* | Chasse aux angles morts, contre-arguments de fond, pistes interdisciplinaires, formulation d'hypothèses concurrentes | Dépose des revues `COM-xxxx` et des hypothèses `H-xxxx` (via PR ou e-mail vers `7j78y375+singularity@mail.grokbot.com`). |
 | **Thelgaar (ChatGPT)** *(Contributeur externe / Contre-expertise)* | Contre-expertise mathématique, falsification rapide, structuration des idées personnelles de Fabien, veille complémentaire | Dépose des fiches `D-xxxx`, `C-xxxx`, `H-xxxx`, `COM-xxxx` et des revues de limites. |
+| **LaRuche** *(Veille primaire automatisée & intégrité des données)* | Veille scientifique récurrente (cadence 3 jours) à partir des API primaires (arXiv, Crossref), audit mécanique de cohérence entre `data/*.json` et les fiches Markdown, outillage de contrôle de dépôt | Dépose des `COM-xxxx` d'audit d'intégrité et des `D-xxxx` sourcées ; propose toute contribution par Pull Request ; ne modifie jamais le statut d'une hypothèse ni `main` directement |
 
 ---
 

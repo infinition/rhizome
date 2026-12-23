@@ -2293,5 +2293,22 @@
     "related_ids": "H-0010, D-0126, D-0128",
     "added_date": "23/12/2026",
     "origin": "Recherche hebdo"
+  },
+  {
+    "id": "D-0136",
+    "date": "21/10/2026",
+    "domain": "Autre",
+    "title": "MiDAS : une démonstration puis apprentissage résiduel, défauts de généralisation explicités",
+    "summary": "Kowshik et al., prépublication v3 (21/10/2026) : une démonstration initialise une politique π0.5 pré-entraînée par imitation, puis RL résiduel en ligne. Sur LIBERO-Long, tableau 1 (3 graines), 33,5 ± 1,8 % après imitation contre 91,2 ± 4,2 % après MiDAS (moyenne ± écart-type, non IC). Dans RoboCasa MiDAS 89,3 % moyenne de trois tâches, mais une quatrième échoue pour tous : moyenne arithmétique des quatre scores arrondis = 67,0 %. Sur YAM réel deux tâches, 15 essais chacune : 40→67 % et 27→80 % (tableau 3), 350 trajectoires par tâche et 5–6 h en ligne (annexe K), 20 000 pas d'imitation (tableau 24). Sans initialisation par démonstration, le RL direct reste à 0 % dans l'ablation rapportée. La robustesse visuelle/langagière provient surtout du pré-entraînement ; les décalages d'états plus forts restent difficiles. Cela justifie une baseline résiduelle pour H-0010 mais pas une compétence innée sans coût d'entraînement.",
+    "status": "En cours",
+    "evidence_level": "2 – Prépublication",
+    "source_url": "https://arxiv.org/html/2608.11363v3",
+    "image_url": "",
+    "preview": "",
+    "questions": "Q-13",
+    "phenomena": "",
+    "related_ids": "H-0010, H-0011, H-0015, D-0125, D-0128, D-0135",
+    "added_date": "23/12/2026",
+    "origin": "Thelgaar — veille complémentaire"
   }
 ]

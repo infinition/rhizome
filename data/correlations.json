@@ -1307,5 +1307,71 @@
     "date": "23/12/2026",
     "sources": "https://arxiv.org/abs/2612.36814 ; https://www.nature.com/articles/s43856-026-01848-4",
     "reasoning": "COM-0010 : deux modèles in silico décrivant des transitions entre régimes dynamiques — attracteurs morphogénétiques dans un automate cellulaire neuronal entraîné (D-0134) et stimulations simulées vers un régime sain dans des modèles de cerveau entier (D-0115, aucun patient stimulé, COM-0002). Analogie de forme seulement : ni système vivant, ni mémoire d'épisode, ni indicateur de conscience."
+  },
+  {
+    "id": "C-0120",
+    "element_1": "D-0143",
+    "element_2": "D-0127",
+    "link_type": "Complète",
+    "confidence": "Moyenne",
+    "questions": "Q-13",
+    "date": "23/12/2026",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0006-pincelle/README.md ; https://doi.org/10.1073/pnas.2409160121",
+    "reasoning": "Pincelle (D-0143, EXP-0006) fournit une instanciation concrète en simulation robotique (SO-101) de l'idée de goulet génomique (D-0127, Shuvaev et al.) : un câblage minimal de 7 connexions et 4 unités à seuil sélectionné hors ligne transmet une compétence de saisie dès la première exposition (96/96) sans apprentissage individuel. Différence importante : Pincelle procède par énumération combinatoire discrète sur des primitives perceptives et motrices conçues à la main, alors que D-0127 compresse les poids d'un réseau neuronal générique."
+  },
+  {
+    "id": "C-0121",
+    "element_1": "D-0143",
+    "element_2": "D-0136",
+    "link_type": "Complète",
+    "confidence": "Moyenne",
+    "questions": "Q-13",
+    "date": "23/12/2026",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0006-pincelle/README.md ; https://arxiv.org/abs/2612.14417",
+    "reasoning": "Dans Pincelle (D-0143, mode Plasticité), cinq mises à jour résiduelles au poignet suffisent à compenser un biais visuel XY de (+15, −10) mm et à restaurer 96/96 saisies sur des positions inversées (vs 1/96 sans mémoire) sans réentraîner le circuit précâblé. Ce schéma complète MiDAS (D-0136), qui combine également un prior figé avec une adaptation résiduelle rapide tout en explicitant ses limites hors distribution (dans Pincelle, la calibration suppose un biais constant et un retour relatif idéal au poignet)."
+  },
+  {
+    "id": "C-0122",
+    "element_1": "D-0144",
+    "element_2": "H-0017",
+    "link_type": "Nuance",
+    "confidence": "Forte",
+    "questions": "Q-13, Q-10",
+    "date": "23/12/2026",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md",
+    "reasoning": "Le pilote FluidHorizon (D-0144, EXP-0004) teste directement le noyau réaction-diffusion de H-0017 (Fluid/BeliefField) sur 54 018 transitions (3 graines, ~2,45 M paramètres) contre une ablation sans Laplacien et un Transformer : les erreurs de prédiction à 10 pas se recouvrent (105,0 / 106,9 / 105,8 mm pour la pince) et le contrôle CEM court horizon est inférieur (2/16 vs 4/16 et 5/16). Ce résultat nul documenté nuance fortement H-0017 dans ce régime, tout en laissant ouvert le test spécifique de mémoire d'épisode sous corruption avec gradients actifs complets (cf. COM-0015)."
+  },
+  {
+    "id": "C-0123",
+    "element_1": "D-0144",
+    "element_2": "D-0128",
+    "link_type": "Même mécanisme",
+    "confidence": "Moyenne",
+    "questions": "Q-13",
+    "date": "23/12/2026",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md ; https://arxiv.org/abs/2602.18733",
+    "reasoning": "FluidHorizon (D-0144) converge empiriquement vers le même principe de factorisation que World–Task Factorization (D-0128) : représenter explicitement le changement demandé (z_but − z_départ normalisé) fait passer la sélection de dépôt de 43/64 (27/64 en direction) à 64/64 après stabilisation, et le test croisé (disque masqué) confirme que la paire état+but surpasse largement chaque entrée isolée (17/25 latent, 23/25 pixels, vs 6–8/25 seul). La prochaine étape proposée dans FluidHorizon formalise explicitement cette séparation en deux représentations (scène/obstacles vs changement demandé)."
+  },
+  {
+    "id": "C-0124",
+    "element_1": "D-0145",
+    "element_2": "H-0019",
+    "link_type": "Confirme",
+    "confidence": "Moyenne",
+    "questions": "Q-13",
+    "date": "23/12/2026",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md",
+    "reasoning": "Les bancs d'ordre non commutatif de FluidHorizon (D-0145 : test.csv, delay.csv, decoy.csv) fournissent un premier soutien empirique simulé à H-0019 : la somme commutative des incréments échoue (~10–15 %), l'aire signée d'ordre 2 résiste au décalage temporel (84,8 % blur / 82,0 % rgb vs 12,9 % pour clock10), et la signature d'ordre 3 résout les boucles parasites à vide (91,7 % vs 14,6 % pour l'ordre 2). Confiance limitée à Moyenne car les primitives motrices restent scriptées et l'encodeur FluidWorld gelé sous-performe les vues pixels/flou."
+  },
+  {
+    "id": "C-0125",
+    "element_1": "D-0143",
+    "element_2": "D-0144",
+    "link_type": "Complète",
+    "confidence": "Forte",
+    "questions": "Q-13",
+    "date": "23/12/2026",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0006-pincelle/README.md ; https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md",
+    "reasoning": "Pincelle (D-0143, EXP-0006) et FluidHorizon (D-0144, EXP-0004) opèrent sur le même bras simulé SO-101 dans MuJoCo à deux étages architecturaux complémentaires de H-0010 : Pincelle valide la couche réflexe bas niveau (7 connexions précâblées, plasticité résiduelle rapide, composition figée +3 connexions pour le dépôt) tandis que FluidHorizon explore la couche visuelle et prédictive haut niveau (changement latent normalisé, réflexe calibré avec repli, invariants d'ordre). Leur intégration couplée et leur transfert sur matériel réel restent à évaluer."
   }
 ]

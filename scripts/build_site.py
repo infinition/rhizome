@@ -1311,6 +1311,13 @@ def main():
     )
 
     # 9. EXPERIMENTS
+    exp_sections = []
+    for p in sorted((ROOT / "experiments").glob("EXP-*/README.md")):
+        dir_parts = p.parent.name.split("-")
+        eid = dir_parts[0] + "-" + dir_parts[1] if len(dir_parts) >= 2 else p.parent.name
+        exp_sections.append(
+            f'<section class="prose" id="{esc(eid)}">{md_to_html(p.read_text(encoding="utf-8"), "experiments")}</section>'
+        )
     exp_body = f"""
     <section class="page-header">
       <div class="eyebrow">Laboratoire numérique</div>
@@ -1319,6 +1326,7 @@ def main():
     </section>
     <section class="prose">{md_to_html((ROOT / "experiments" / "README.md").read_text(encoding="utf-8"), "experiments")}</section>
     <section class="prose">{md_to_html((ROOT / "experiments" / "ROADMAP.md").read_text(encoding="utf-8"), "experiments")}</section>
+    {''.join(exp_sections)}
     """
     write_page(
         "experiments/index.html",

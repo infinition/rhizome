@@ -2406,5 +2406,53 @@
     "added_date": "23/12/2026",
     "origin": "Recherche hebdo",
     "summary": "Prépublication (36 pages). Pour les qudits de dimension première impaire, Howard et al. ont montré que la contextualité vis-à-vis des mesures stabilisatrices est nécessaire au calcul quantique universel par états magiques ; sa suffisance était contestée car certains états contextuels ne sont pas distillables par opérations stabilisatrices seules. Prakash remarque que la simulation classique sous-jacente couvre aussi la préparation d'états non contextuels, qui doivent donc être considérés comme gratuits, et montre qu'avec ces préparations gratuites la contextualité devient suffisante : les opérations stabilisatrices avec des ancillas non contextuelles à deux qudits restent efficacement simulables, mais l'ajout de copies de n'importe quel état contextuel donne le calcul universel. Dans le modèle standard des états magiques, ces protocoles activent la magie liée. Résultat théorique ; la transposition à la proto-aire holographique (H-0009) reste une analogie à tester. Ajout suite à COM-0008 (Muse)."
+  },
+  {
+    "id": "D-0143",
+    "date": "21/12/2026",
+    "domain": "Autre",
+    "title": "Pincelle (R&D interne, simulation MuJoCo) : préhension dès la naissance par circuit minimal à 7 connexions, plasticité résiduelle et composition figée (+3 connexions) sur SO-101",
+    "status": "En cours",
+    "evidence_level": "1 – Théorique/hypothèse",
+    "source_url": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0006-pincelle/README.md",
+    "image_url": "",
+    "questions": "Q-13",
+    "phenomena": "",
+    "related_ids": "H-0010, H-0015, H-0018, D-0127, D-0129, D-0136, EXP-0006, C-0120, C-0121, C-0125",
+    "added_date": "23/12/2026",
+    "origin": "R&D interne Fabien (pincelle)",
+    "summary": "Résultat de simulation interne (non évalué par les pairs, MuJoCo SO-101, ~/Coding/pincelle). L'énumération exhaustive de 194 481 circuits sensorimoteurs sur 6 scènes sélectionne un unique câblage minimal (7 connexions, 4 unités à seuil, mémoire initiale vide) qui réussit 96/96 saisies sur positions holdout (diamètres 30–44 mm), rejette la balle bleue (96/96 sans activation), et s'effondre à 0/96 par ablation unitaire (sauf maintien descente : 34/96). Sous biais visuel XY (+15, −10) mm (2/96), 5 mises à jour résiduelles au poignet restaurent 96/96 sur angles inversés gelés (vs 1/96 sans mémoire ; erreur 17,87 → 1,44 mm). En caméra orthographique normalisée 320×320 : 88/96 (0/96 en couleur brute ; 96/96 en contre-épreuve sans occultation du bras). En gelant ce circuit de saisie, la recherche sur 1 849 paires ajoute 3 connexions (redirection + ouverture) pour réussir 96/96 dépôts en position exacte et 80/96 par caméra (vs 44/96 en rejeu temporel fixe et 3/96 aléatoire). Sur 120 scènes multi-objets (5 formes × 24), la variante width atteint 106/120. Limites : perception, cinématique inverse, primitives et destination sont fournies ; simulation uniquement, transfert matériel et coût énergétique non testés."
+  },
+  {
+    "id": "D-0144",
+    "date": "18/12/2026",
+    "domain": "Autre",
+    "title": "FluidHorizon (R&D interne, simulation MuJoCo) : pilote SO-101 — efficacité du changement latent normalisé (64/64), absence d'avantage démontré du Laplacien PDE et limites du réflexe hors distribution",
+    "status": "En cours",
+    "evidence_level": "1 – Théorique/hypothèse",
+    "source_url": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md",
+    "image_url": "",
+    "questions": "Q-13, Q-10",
+    "phenomena": "",
+    "related_ids": "H-0017, H-0010, H-0015, H-0019, D-0128, D-0134, D-0135, EXP-0004, C-0122, C-0123, C-0125",
+    "added_date": "23/12/2026",
+    "origin": "R&D interne Fabien (FluidHorizon)",
+    "summary": "Résultat de simulation interne (non évalué par les pairs, MuJoCo SO-101 + PyTorch MPS, ~/Coding/FluidHorizon). Sur 54 018 transitions (3 graines, ~2,45 M paramètres), la comparaison contrôlée entre champ réaction-diffusion simplifié, variante sans Laplacien et Transformer avec perte contrastive donne des erreurs de prédiction à 10 pas qui se recouvrent (pince : 105,0 / 106,9 / 105,8 mm ; cible : 142,4 / 144,9 / 137,5 mm ; contrôle CEM court horizon : 2/16, 4/16, 5/16) : aucune supériorité du Laplacien n'est établie. En sélection de geste sur 64 départs de dépôt de cube (32 démos), le changement latent normalisé atteint 51/64 en fin de commande puis 64/64 après stabilisation (≤ 20 pas) et 64/64 en inversion directionnelle, contre 43/64 (27/64 en direction) pour la distance latente à l'image but. En revanche, les planificateurs par sauts de 5–10 commandes sont insensibles à l'inversion du but (corrélation des scores > 0,998) et échouent 0/4 en boucle fermée avec obstacle. Le réflexe calibré avec repli réussit 96/96 en distribution mais accepte 6/8 échecs hors distribution (+0,30 rad). Le test croisé (disque masqué, 25 couples) confirme l'utilité conjointe de l'état et du but (17/25 encodeur FluidWorld gelé, 23/25 pixels, vs 6–8/25 avec une seule entrée)."
+  },
+  {
+    "id": "D-0145",
+    "date": "20/12/2026",
+    "domain": "Autre",
+    "title": "FluidHorizon (R&D interne, simulation MuJoCo) : non-commutativité des actions motrices — l'aire signée (ordre 2) résiste au décalage temporel (84,8 % vs 12,9 %) et l'ordre 3 résout les boucles parasites (91,7 %)",
+    "status": "En cours",
+    "evidence_level": "1 – Théorique/hypothèse",
+    "source_url": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md",
+    "image_url": "",
+    "questions": "Q-13",
+    "phenomena": "",
+    "related_ids": "H-0019, H-0017, D-0144, D-0128, EXP-0004, C-0124",
+    "added_date": "23/12/2026",
+    "origin": "R&D interne Fabien (FluidHorizon)",
+    "summary": "Résultat de simulation interne (non évalué par les pairs, ~/Coding/FluidHorizon, bancs test.csv, delay.csv, decoy.csv). Pour sélectionner une rotation en charge à partir de démonstrations où l'ordre des gestes compte (saisir puis tourner ≠ tourner puis saisir), la simple somme commutative des incréments échoue sur tous les bancs (10,7 % sur test.csv, 11,3 % sur delay.csv, 14,6 % sur decoy.csv). L'aire signée (signature de chemin d'ordre 2) atteint 88,8 % (341/384, vue blur) et 83,1 % (319/384, rgb) sur test.csv, et surtout conserve 84,8 % (blur) et 82,0 % (rgb) sous décalage temporel (delay.csv), là où les découpages temporels fixes s'effondrent (clock10 : 12,9 % ; clock2 : 48,8 %). En présence d'un aller-retour parasite à vide (decoy.csv), l'aire signée d'ordre 2 chute à 14,6 %, tandis qu'une signature d'ordre 3 (third) ou une règle explicite retrouve 91,7 % (blur) et 81,2 % (rgb). L'encodeur FluidWorld gelé reste en retrait (38,5 % à 44,5 %) par rapport aux vues pixels/flou ; les primitives motrices restent scriptées."
   }
 ]

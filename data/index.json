@@ -1,12 +1,12 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-23T21:09:15Z",
+  "generated_at": "2026-12-23T21:32:29Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
-    "discoveries": 142,
-    "correlations": 119,
-    "hypotheses": 17,
+    "discoveries": 145,
+    "correlations": 125,
+    "hypotheses": 19,
     "reviews": 23,
     "open_reviews": 6,
     "questions": 14,
@@ -16,7 +16,7 @@
     "recap_archives": 3,
     "articles_pending": 0,
     "rfcs": 1,
-    "experiments": 0,
+    "experiments": 2,
     "by_domain": {
       "Cosmologie": 27,
       "Gravité & relativité": 30,
@@ -25,10 +25,10 @@
       "Physique quantique": 12,
       "Fondements & philosophie": 11,
       "Neurosciences & conscience": 22,
-      "Autre": 16
+      "Autre": 19
     },
     "by_status": {
-      "En cours": 70,
+      "En cours": 73,
       "Contesté": 13,
       "Confirmé": 32,
       "Spéculatif": 27
@@ -37,19 +37,19 @@
       "4 – Publié & vérifié": 27,
       "3 – Publié (une étude)": 38,
       "5 – Répliqué/consensus": 9,
-      "1 – Théorique/hypothèse": 25,
+      "1 – Théorique/hypothèse": 28,
       "2 – Prépublication": 43
     },
     "hypotheses_by_status": {
-      "À tester": 12,
-      "En cours": 1,
+      "À tester": 10,
+      "En cours": 5,
       "Étayée": 2,
       "Écartée dans le cadre testé": 1,
       "Fragilisée": 1
     },
     "top_tags": {
-      "Moyenne": 85,
-      "En cours": 71,
+      "Moyenne": 89,
+      "En cours": 80,
       "Q-08": 70,
       "Q-07": 64,
       "Q-11": 64,
@@ -57,39 +57,39 @@
       "Q-09": 51,
       "Q-01": 50,
       "Q-12": 49,
-      "Complète": 45,
+      "Complète": 48,
       "2 – Prépublication": 43,
       "Q-03": 42,
       "3 – Publié (une étude)": 38,
       "Gravité & relativité": 33,
       "Confirmé": 32,
       "Cosmologie": 31,
+      "Q-13": 31,
+      "1 – Théorique/hypothèse": 28,
       "4 – Publié & vérifié": 27,
       "Spéculatif": 27,
-      "1 – Théorique/hypothèse": 25,
+      "Q-10": 26,
       "Faible": 25,
-      "Q-10": 24,
       "P-13": 24,
       "Neurosciences & conscience": 23,
-      "Q-13": 20,
+      "Autre": 19,
       "Physique des particules": 18,
       "P-04": 18,
       "Q-04": 17,
       "Analogie": 17,
-      "Autre": 16,
       "Piste à explorer": 16
     }
   },
   "next_ids": {
-    "discovery": "D-0143",
-    "correlation": "C-0120",
-    "hypothesis": "H-0018",
+    "discovery": "D-0146",
+    "correlation": "C-0126",
+    "hypothesis": "H-0020",
     "review": "COM-0024",
     "journal": "J-0010",
     "question": "Q-15",
     "phenomenon": "P-17",
     "rfc": "RFC-0002",
-    "experiment": "EXP-0001",
+    "experiment": "EXP-0007",
     "article": "A-0001"
   },
   "entities": {
@@ -3460,6 +3460,73 @@
         "source_url": "https://arxiv.org/abs/2612.13818",
         "url": "discoveries/index.html#D-0142",
         "file": "research/discoveries/D-0142.md"
+      },
+      {
+        "id": "D-0143",
+        "date": "21/12/2026",
+        "domain": "Autre",
+        "title": "Pincelle (R&D interne, simulation MuJoCo) : préhension dès la naissance par circuit minimal à 7 connexions, plasticité résiduelle et composition figée (+3 connexions) sur SO-101",
+        "description": "Résultat de simulation interne (non évalué par les pairs, MuJoCo SO-101, ~/Coding/pincelle). L'énumération exhaustive de 194 481 circuits sensorimoteurs sur 6 scènes sélectionne un unique câblage minimal (7 connexions,…",
+        "category": "Découverte",
+        "tags": [
+          "Autre",
+          "En cours",
+          "1 – Théorique/hypothèse",
+          "Q-13"
+        ],
+        "status": "En cours",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-13",
+        "phenomena": "",
+        "related_ids": "H-0010, H-0015, H-0018, D-0127, D-0129, D-0136, EXP-0006, C-0120, C-0121, C-0125",
+        "source_url": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0006-pincelle/README.md",
+        "url": "discoveries/index.html#D-0143",
+        "file": "research/discoveries/D-0143.md"
+      },
+      {
+        "id": "D-0144",
+        "date": "18/12/2026",
+        "domain": "Autre",
+        "title": "FluidHorizon (R&D interne, simulation MuJoCo) : pilote SO-101 — efficacité du changement latent normalisé (64/64), absence d'avantage démontré du Laplacien PDE et limites du réflexe hors distribution",
+        "description": "Résultat de simulation interne (non évalué par les pairs, MuJoCo SO-101 + PyTorch MPS, ~/Coding/FluidHorizon). Sur 54 018 transitions (3 graines, ~2,45 M paramètres), la comparaison contrôlée entre champ réaction-diffus…",
+        "category": "Découverte",
+        "tags": [
+          "Autre",
+          "En cours",
+          "1 – Théorique/hypothèse",
+          "Q-13",
+          "Q-10"
+        ],
+        "status": "En cours",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-13, Q-10",
+        "phenomena": "",
+        "related_ids": "H-0017, H-0010, H-0015, H-0019, D-0128, D-0134, D-0135, EXP-0004, C-0122, C-0123, C-0125",
+        "source_url": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md",
+        "url": "discoveries/index.html#D-0144",
+        "file": "research/discoveries/D-0144.md"
+      },
+      {
+        "id": "D-0145",
+        "date": "20/12/2026",
+        "domain": "Autre",
+        "title": "FluidHorizon (R&D interne, simulation MuJoCo) : non-commutativité des actions motrices — l'aire signée (ordre 2) résiste au décalage temporel (84,8 % vs 12,9 %) et l'ordre 3 résout les boucles parasites (91,7 %)",
+        "description": "Résultat de simulation interne (non évalué par les pairs, ~/Coding/FluidHorizon, bancs test.csv, delay.csv, decoy.csv). Pour sélectionner une rotation en charge à partir de démonstrations où l'ordre des gestes compte (s…",
+        "category": "Découverte",
+        "tags": [
+          "Autre",
+          "En cours",
+          "1 – Théorique/hypothèse",
+          "Q-13"
+        ],
+        "status": "En cours",
+        "evidence_level": "1 – Théorique/hypothèse",
+        "questions": "Q-13",
+        "phenomena": "",
+        "related_ids": "H-0019, H-0017, D-0144, D-0128, EXP-0004, C-0124",
+        "source_url": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md",
+        "url": "discoveries/index.html#D-0145",
+        "file": "research/discoveries/D-0145.md"
       }
     ],
     "correlations": [
@@ -5817,6 +5884,121 @@
         "date": "23/12/2026",
         "url": "correlations/index.html#C-0119",
         "file": "research/correlations/C-0119.md"
+      },
+      {
+        "id": "C-0120",
+        "title": "D-0143 ↔ D-0127",
+        "description": "Pincelle (D-0143, EXP-0006) fournit une instanciation concrète en simulation robotique (SO-101) de l'idée de goulet génomique (D-0127, Shuvaev et al.) : un câblage minimal de 7 connexions et 4 unités à seuil sélectionné…",
+        "category": "Corrélation",
+        "tags": [
+          "Complète",
+          "Moyenne",
+          "Q-13"
+        ],
+        "element_1": "D-0143",
+        "element_2": "D-0127",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "questions": "Q-13",
+        "date": "23/12/2026",
+        "url": "correlations/index.html#C-0120",
+        "file": "research/correlations/C-0120.md"
+      },
+      {
+        "id": "C-0121",
+        "title": "D-0143 ↔ D-0136",
+        "description": "Dans Pincelle (D-0143, mode Plasticité), cinq mises à jour résiduelles au poignet suffisent à compenser un biais visuel XY de (+15, −10) mm et à restaurer 96/96 saisies sur des positions inversées (vs 1/96 sans mémoire)…",
+        "category": "Corrélation",
+        "tags": [
+          "Complète",
+          "Moyenne",
+          "Q-13"
+        ],
+        "element_1": "D-0143",
+        "element_2": "D-0136",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "questions": "Q-13",
+        "date": "23/12/2026",
+        "url": "correlations/index.html#C-0121",
+        "file": "research/correlations/C-0121.md"
+      },
+      {
+        "id": "C-0122",
+        "title": "D-0144 ↔ H-0017",
+        "description": "Le pilote FluidHorizon (D-0144, EXP-0004) teste directement le noyau réaction-diffusion de H-0017 (Fluid/BeliefField) sur 54 018 transitions (3 graines, ~2,45 M paramètres) contre une ablation sans Laplacien et un Trans…",
+        "category": "Corrélation",
+        "tags": [
+          "Nuance",
+          "Forte",
+          "Q-13",
+          "Q-10"
+        ],
+        "element_1": "D-0144",
+        "element_2": "H-0017",
+        "link_type": "Nuance",
+        "confidence": "Forte",
+        "questions": "Q-13, Q-10",
+        "date": "23/12/2026",
+        "url": "correlations/index.html#C-0122",
+        "file": "research/correlations/C-0122.md"
+      },
+      {
+        "id": "C-0123",
+        "title": "D-0144 ↔ D-0128",
+        "description": "FluidHorizon (D-0144) converge empiriquement vers le même principe de factorisation que World–Task Factorization (D-0128) : représenter explicitement le changement demandé (z_but − z_départ normalisé) fait passer la sél…",
+        "category": "Corrélation",
+        "tags": [
+          "Même mécanisme",
+          "Moyenne",
+          "Q-13"
+        ],
+        "element_1": "D-0144",
+        "element_2": "D-0128",
+        "link_type": "Même mécanisme",
+        "confidence": "Moyenne",
+        "questions": "Q-13",
+        "date": "23/12/2026",
+        "url": "correlations/index.html#C-0123",
+        "file": "research/correlations/C-0123.md"
+      },
+      {
+        "id": "C-0124",
+        "title": "D-0145 ↔ H-0019",
+        "description": "Les bancs d'ordre non commutatif de FluidHorizon (D-0145 : test.csv, delay.csv, decoy.csv) fournissent un premier soutien empirique simulé à H-0019 : la somme commutative des incréments échoue (~10–15 %), l'aire signée…",
+        "category": "Corrélation",
+        "tags": [
+          "Confirme",
+          "Moyenne",
+          "Q-13"
+        ],
+        "element_1": "D-0145",
+        "element_2": "H-0019",
+        "link_type": "Confirme",
+        "confidence": "Moyenne",
+        "questions": "Q-13",
+        "date": "23/12/2026",
+        "url": "correlations/index.html#C-0124",
+        "file": "research/correlations/C-0124.md"
+      },
+      {
+        "id": "C-0125",
+        "title": "D-0143 ↔ D-0144",
+        "description": "Pincelle (D-0143, EXP-0006) et FluidHorizon (D-0144, EXP-0004) opèrent sur le même bras simulé SO-101 dans MuJoCo à deux étages architecturaux complémentaires de H-0010 : Pincelle valide la couche réflexe bas niveau (7…",
+        "category": "Corrélation",
+        "tags": [
+          "Complète",
+          "Forte",
+          "Q-13"
+        ],
+        "element_1": "D-0143",
+        "element_2": "D-0144",
+        "link_type": "Complète",
+        "confidence": "Forte",
+        "questions": "Q-13",
+        "date": "23/12/2026",
+        "url": "correlations/index.html#C-0125",
+        "file": "research/correlations/C-0125.md"
       }
     ],
     "hypotheses": [
@@ -6006,15 +6188,15 @@
         "description": "ADN / Vie : une architecture robotique à invariants précâblés (morphologie, réflexes, géométrie) + adaptation plastique résiduelle et world model devrait transmettre une compétence initiale tout en réduisant coût d'adap…",
         "category": "Hypothèse",
         "tags": [
-          "À tester",
+          "En cours",
           "Fabien Polly",
           "Q-13"
         ],
         "author": "Fabien Polly",
-        "status": "À tester",
+        "status": "En cours",
         "created_at": "23/12/2026",
         "statement_preview": "ADN / Vie : une architecture robotique à invariants précâblés (morphologie, réflexes, géométrie) + adaptation plastique résiduelle et world model devrait transmettre une compétence",
-        "related_ids": "Q-13, D-0125, D-0126, D-0127, D-0128, D-0129, D-0135, H-0015, D-0136, COM-0016",
+        "related_ids": "Q-13, D-0125, D-0126, D-0127, D-0128, D-0129, D-0135, H-0015, D-0136, COM-0016, EXP-0006, EXP-0004, D-0143, D-0144, C-0120, C-0121, C-0125, H-0018",
         "url": "hypotheses/index.html#H-0010",
         "file": "hypotheses/H-0010.md"
       },
@@ -6112,7 +6294,7 @@
         "status": "À tester",
         "created_at": "23/12/2026",
         "statement_preview": "Génome développemental par réaction-diffusion : un petit ensemble de paramètres de règles locales permettrait de générer les circuits spécialisés, puis d'adapter les poids sur l'in",
-        "related_ids": "Q-10, Q-13, H-0010, D-0127, D-0134, D-0129, COM-0014, COM-0015, COM-0016",
+        "related_ids": "Q-10, Q-13, H-0010, D-0127, D-0134, D-0129, COM-0014, COM-0015, COM-0016, EXP-0006, EXP-0004, D-0143, D-0144",
         "url": "hypotheses/index.html#H-0015",
         "file": "hypotheses/H-0015.md"
       },
@@ -6142,18 +6324,54 @@
         "description": "Fluid/BeliefField : une dynamique locale réaction-diffusion du type du/dt = D∇²u + R(u) et correction prédictive peut fournir une mémoire latente robuste et économe, dont les perturbations sont amorties sans empêcher le…",
         "category": "Hypothèse",
         "tags": [
-          "À tester",
+          "En cours",
           "Fabien Polly",
           "Q-10",
           "Q-13"
         ],
         "author": "Fabien Polly",
-        "status": "À tester",
+        "status": "En cours",
         "created_at": "23/12/2026",
         "statement_preview": "Fluid/BeliefField : une dynamique locale réaction-diffusion du type du/dt = D∇²u + R(u) et correction prédictive peut fournir une mémoire latente robuste et économe, dont les pertu",
-        "related_ids": "Q-10, Q-13, H-0015, H-0011, D-0134, COM-0014, COM-0015",
+        "related_ids": "Q-10, Q-13, H-0015, H-0011, D-0134, COM-0014, COM-0015, EXP-0004, D-0144, D-0145, C-0122, C-0123, H-0019",
         "url": "hypotheses/index.html#H-0017",
         "file": "hypotheses/H-0017.md"
+      },
+      {
+        "id": "H-0018",
+        "title": "Composition modulaire sur circuits réflexes figés (Pincelle) : en gelant un circuit sensorimoteur minimal de base (ex.…",
+        "description": "Composition modulaire sur circuits réflexes figés (Pincelle) : en gelant un circuit sensorimoteur minimal de base (ex. saisie à 7 connexions) et en ajoutant uniquement un petit nombre de connexions sensorielles conditio…",
+        "category": "Hypothèse",
+        "tags": [
+          "En cours",
+          "Fabien Polly (formalisée par Singularity à partir de Pincelle)",
+          "Q-13"
+        ],
+        "author": "Fabien Polly (formalisée par Singularity à partir de Pincelle)",
+        "status": "En cours",
+        "created_at": "23/12/2026",
+        "statement_preview": "Composition modulaire sur circuits réflexes figés (Pincelle) : en gelant un circuit sensorimoteur minimal de base (ex. saisie à 7 connexions) et en ajoutant uniquement un petit nom",
+        "related_ids": "Q-13, H-0010, D-0143, EXP-0006, C-0120, C-0125",
+        "url": "hypotheses/index.html#H-0018",
+        "file": "hypotheses/H-0018.md"
+      },
+      {
+        "id": "H-0019",
+        "title": "Représentation explicite du changement et invariants d'ordre non commutatif (FluidHorizon) : en manipulation visuelle g…",
+        "description": "Représentation explicite du changement et invariants d'ordre non commutatif (FluidHorizon) : en manipulation visuelle guidée par image but, séparer explicitement la représentation de la scène (objet, cible, obstacle) du…",
+        "category": "Hypothèse",
+        "tags": [
+          "En cours",
+          "Fabien Polly (formalisée par Singularity à partir de FluidHorizon)",
+          "Q-13"
+        ],
+        "author": "Fabien Polly (formalisée par Singularity à partir de FluidHorizon)",
+        "status": "En cours",
+        "created_at": "23/12/2026",
+        "statement_preview": "Représentation explicite du changement et invariants d'ordre non commutatif (FluidHorizon) : en manipulation visuelle guidée par image but, séparer explicitement la représentation ",
+        "related_ids": "Q-13, H-0017, H-0010, D-0144, D-0145, D-0128, EXP-0004, C-0123, C-0124, C-0125",
+        "url": "hypotheses/index.html#H-0019",
+        "file": "hypotheses/H-0019.md"
       }
     ],
     "reviews": [
@@ -7243,7 +7461,56 @@
         "file": "brainstorm/RFC-0001-migration-rhizome.md"
       }
     ],
-    "experiments": [],
+    "experiments": [
+      {
+        "id": "EXP-0004",
+        "title": "FluidHorizon — Pilote SO-101 : réaction-diffusion (Fluid/BeliefField), changement latent normalisé, réflexe calibré et signatures d'ordre",
+        "description": "FluidHorizon — Pilote SO-101 : réaction-diffusion (Fluid/BeliefField), changement latent normalisé, réflexe calibré et signatures d'ordre",
+        "category": "Expérience",
+        "tags": [
+          "Expérience",
+          "En cours",
+          "Fabien Polly (documenté par Singularity)",
+          "Mac Apple M5 (24 Go) · CPU MuJoCo + PyTorch MPS",
+          "H-0017",
+          "H-0010",
+          "H-0015",
+          "H-0018",
+          "H-0019"
+        ],
+        "author": "Fabien Polly (documenté par Singularity)",
+        "date": "2026-12-18",
+        "status": "En cours",
+        "hypotheses": "H-0017, H-0010, H-0015, H-0018, H-0019",
+        "related_ids": "D-0144, D-0145, D-0128, D-0134, D-0135, C-0122, C-0123, C-0124, C-0125, Q-13, Q-10",
+        "compute_target": "Mac Apple M5 (24 Go) · CPU MuJoCo + PyTorch MPS",
+        "url": "experiments/index.html#EXP-0004",
+        "file": "experiments/EXP-0004-fluidhorizon/README.md"
+      },
+      {
+        "id": "EXP-0006",
+        "title": "Pincelle — Circuits sensorimoteurs minimaux précâblés, plasticité résiduelle et composition figée sur SO-101 (MuJoCo)",
+        "description": "Pincelle — Circuits sensorimoteurs minimaux précâblés, plasticité résiduelle et composition figée sur SO-101 (MuJoCo)",
+        "category": "Expérience",
+        "tags": [
+          "Expérience",
+          "En cours",
+          "Fabien Polly (documenté par Singularity)",
+          "CPU local Fabien (Python 3.12 + MuJoCo + OpenGL pour caméra)",
+          "H-0010",
+          "H-0015",
+          "H-0018"
+        ],
+        "author": "Fabien Polly (documenté par Singularity)",
+        "date": "2026-12-21",
+        "status": "En cours",
+        "hypotheses": "H-0010, H-0015, H-0018",
+        "related_ids": "D-0143, D-0125, D-0127, D-0129, D-0136, C-0120, C-0121, C-0125, Q-13",
+        "compute_target": "CPU local Fabien (Python 3.12 + MuJoCo + OpenGL pour caméra)",
+        "url": "experiments/index.html#EXP-0006",
+        "file": "experiments/EXP-0006-pincelle/README.md"
+      }
+    ],
     "recap_archives": [
       {
         "id": "R-0002",

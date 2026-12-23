@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T19:14:23Z",
+  "generated_at": "2026-12-23T19:26:52Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
-    "discoveries": 135,
+    "discoveries": 136,
     "correlations": 109,
     "hypotheses": 17,
-    "reviews": 15,
-    "open_reviews": 10,
+    "reviews": 16,
+    "open_reviews": 11,
     "questions": 14,
     "phenomena": 16,
     "journal": 8,
@@ -25,10 +25,10 @@
       "Physique quantique": 10,
       "Fondements & philosophie": 11,
       "Neurosciences & conscience": 18,
-      "Autre": 15
+      "Autre": 16
     },
     "by_status": {
-      "En cours": 63,
+      "En cours": 64,
       "Contesté": 13,
       "Confirmé": 32,
       "Spéculatif": 27
@@ -38,7 +38,7 @@
       "3 – Publié (une étude)": 37,
       "5 – Répliqué/consensus": 9,
       "1 – Théorique/hypothèse": 25,
-      "2 – Prépublication": 37
+      "2 – Prépublication": 38
     },
     "hypotheses_by_status": {
       "À tester": 12,
@@ -49,10 +49,10 @@
     }
   },
   "next_ids": {
-    "discovery": "D-0136",
+    "discovery": "D-0137",
     "correlation": "C-0110",
     "hypothesis": "H-0018",
-    "review": "COM-0016",
+    "review": "COM-0017",
     "journal": "J-0009",
     "question": "Q-15",
     "phenomenon": "P-17",
@@ -1681,6 +1681,18 @@
         "phenomena": "",
         "source_url": "https://arxiv.org/abs/2612.35592",
         "file": "research/discoveries/D-0135.md"
+      },
+      {
+        "id": "D-0136",
+        "date": "21/10/2026",
+        "domain": "Autre",
+        "title": "MiDAS : une démonstration puis apprentissage résiduel, défauts de généralisation explicités",
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-13",
+        "phenomena": "",
+        "source_url": "https://arxiv.org/html/2608.11363v3",
+        "file": "research/discoveries/D-0136.md"
       }
     ],
     "correlations": [
@@ -2971,6 +2983,16 @@
         "priority": "Haute",
         "status": "Nouveau",
         "file": "reviews/COM-0015.md"
+      },
+      {
+        "id": "COM-0016",
+        "date": "23/12/2026",
+        "author": "Thelgaar",
+        "review_type": "Test mathématique / falsification",
+        "target_ids": "H-0010, H-0015, Q-13, D-0125, D-0128, D-0136",
+        "priority": "Haute",
+        "status": "Nouveau",
+        "file": "reviews/COM-0016.md"
       }
     ],
     "questions": [

@@ -1060,8 +1060,8 @@
     "element_1": "D-0106",
     "element_2": "P-01",
     "link_type": "Complète",
-    "reasoning": "GWTC-6.0 (303 sirènes gravitationnelles, arXiv:2612.23218) atteint H0 = 71,9 (+8,8/−6,3) km/s/Mpc et dépasse pour la première fois la précision de GW170817 avec des sirènes sombres seules (−8,5 % d'incertitude vs GWTC-5.0), offrant une sonde de P-01 totalement indépendante de l'échelle des distances électromagnétique. Impact sur les hypothèses : étaye le protocole de test indépendant de H-0004.",
-    "confidence": "Élevée",
+    "reasoning": "GWTC-6.0 (303 sirènes standard : 302 sirènes sombres + la sirène brillante GW170817, arXiv:2612.23218) atteint H0 = 71,9 (+8,8/−6,3) km/s/Mpc (−8,5 % d'incertitude vs GWTC-5.0) ; sirènes sombres seules, sans GW170817, H0 = 71,0 (+11,6/−11,0) avec le catalogue DES (COM-0011). Cette mesure de H0 reste indépendante de l'échelle des distances électromagnétique et offre une sonde de P-01 ; en revanche, D-0093 partage GWTC-5.0/GW170817 avec GWTC-6.0, donc les deux résultats ne sont pas indépendants entre eux. Impact sur les hypothèses : étaye le protocole de test indépendant de H-0004.",
+    "confidence": "Moyenne",
     "questions": "Q-09, Q-12",
     "date": "23/12/2026",
     "sources": "https://arxiv.org/abs/2612.23218"
@@ -1197,5 +1197,115 @@
     "questions": "Q-01, Q-02, Q-14",
     "date": "23/12/2026",
     "sources": "https://osf.io/2zqfu ; https://nemar.org/dataset/nm001100"
+  },
+  {
+    "id": "C-0110",
+    "element_1": "D-0137",
+    "element_2": "D-0050",
+    "link_type": "Complète",
+    "confidence": "Moyenne",
+    "questions": "Q-02, Q-03",
+    "date": "23/12/2026",
+    "sources": "https://arxiv.org/abs/2612.30393 ; https://www.nature.com/articles/s41586-025-08888-1",
+    "reasoning": "Le commentaire de Dehaene & Naccache sur le J-space de Claude (D-0137) transpose la GNW aux LLM tout en soulignant des divergences (ignition non démontrée, pas de corps ni de mémoire épisodique durable). COGITATE (D-0050) rappelle qu'aucune des deux théories, IIT et GNWT, n'a été pleinement validée chez l'humain : une similarité fonctionnelle dans un LLM ne vaut donc ni validation de la GNW ni preuve de conscience artificielle. Lien avec H-0008."
+  },
+  {
+    "id": "C-0111",
+    "element_1": "D-0138",
+    "element_2": "D-0058",
+    "link_type": "Nuance",
+    "confidence": "Moyenne",
+    "questions": "Q-02, Q-03",
+    "date": "23/12/2026",
+    "sources": "https://arxiv.org/abs/2612.15303 ; https://arxiv.org/abs/2308.08708",
+    "reasoning": "La grille d'indicateurs de Butlin et al. (D-0058) propose des critères dérivés des théories de la conscience pour évaluer les IA. Zhang et al. (D-0138) montrent que les verdicts d'espace de travail résistent aux modifications préservant le comportement, mais que les scores bougent au-delà de l'erreur de mesure : un indicateur peut être robuste en verdict et sensible en score. Seuls 3 modèles ouverts sur 36 (Gemma de base) qualifient, ce qui limite la généralisation."
+  },
+  {
+    "id": "C-0112",
+    "element_1": "D-0139",
+    "element_2": "D-0137",
+    "link_type": "Contredit / Nuance",
+    "confidence": "Moyenne",
+    "questions": "Q-02, Q-03",
+    "date": "23/12/2026",
+    "sources": "https://arxiv.org/abs/2612.25419 ; https://arxiv.org/abs/2612.30393 ; https://arxiv.org/abs/2607.15495",
+    "reasoning": "O'Neill & Reid (D-0139) trouvent que le J-space d'entité ne transfère pas, à la position mémoire, mieux qu'un sous-espace aléatoire de même rang vers des consommateurs tenus à l'écart, et concluent à une interface de sortie plutôt qu'à un code partagé indépendant du consommateur. Cela nuance la lecture « espace de travail » discutée par Dehaene & Naccache (D-0137), sans la réfuter directement : les tâches, modèles et positions testés diffèrent, et les chaînes longues sont hors champ. Appuie l'explication concurrente « artefact de verbalisation » de H-0008."
+  },
+  {
+    "id": "C-0113",
+    "element_1": "D-0140",
+    "element_2": "D-0053",
+    "link_type": "Contredit / Nuance",
+    "confidence": "Moyenne",
+    "questions": "Q-02, Q-03",
+    "date": "23/12/2026",
+    "sources": "https://arxiv.org/abs/2602.04905 ; https://doi.org/10.1016/j.celrep.2026.117782 ; https://arxiv.org/abs/2504.12188",
+    "reasoning": "D-0053 associe une irréversibilité temporelle élevée à la conscience. Mosam & De Giuli (D-0140) montrent dans un modèle nul markovien que la production d'entropie dépend surtout de l'hétérogénéité ε et peu de l'asymétrie γ, et que EEG/fMRI humains se situent près du lieu critique : l'association brute peut donc refléter l'hétérogénéité plutôt qu'une signature propre de l'expérience. La revue de Nartallo-Kaluarachchi et al. (Physics Reports 2026, arXiv:2504.12188) cadre le champ hors équilibre. Nuance, pas réfutation : aucun test de résidualisation n'a encore été fait (H-0007, COM-0007)."
+  },
+  {
+    "id": "C-0114",
+    "element_1": "D-0140",
+    "element_2": "D-0099",
+    "link_type": "Nuance",
+    "confidence": "Moyenne",
+    "questions": "Q-02, Q-03",
+    "date": "23/12/2026",
+    "sources": "https://arxiv.org/abs/2602.04905 ; https://www.lifescience.net/preprints/35301/recovery-of-consciousness-from-anesthesia-through-/",
+    "reasoning": "La bascule vers la criticité au réveil d'anesthésie (D-0099) et l'irréversibilité (D-0053) pourraient être deux lectures d'un même paramètre d'hétérogénéité selon D-0140, où criticité et hors-équilibre sont enchevêtrés. C-0089 reliait déjà les deux signatures ; D-0140 ajoute le confondant à contrôler avant d'en faire des prédicteurs distincts (H-0002, H-0007)."
+  },
+  {
+    "id": "C-0115",
+    "element_1": "D-0141",
+    "element_2": "D-0102",
+    "link_type": "Nuance",
+    "confidence": "Moyenne",
+    "questions": "Q-07, Q-08, Q-11",
+    "date": "23/12/2026",
+    "sources": "https://arxiv.org/abs/2612.01428 ; https://link.springer.com/article/10.1007/JHEP11(2026)102 ; https://arxiv.org/abs/2603.13475",
+    "reasoning": "D-0102 attribue la rétroaction géométrique à la « magie » de l'encodage holographique. D-0141 montre que contextualité/négativité de Wigner n'implique pas distillabilité (magie liée) : si la ressource géométrique est la magie distillable plutôt que la contextualité en soi, une déformation contextuelle mais non distillable pourrait rester géométriquement muette. Cadres différents (distillation sur qudits vs codes holographiques) : analogie structurelle à tester (H-0005, H-0009)."
+  },
+  {
+    "id": "C-0116",
+    "element_1": "D-0142",
+    "element_2": "D-0141",
+    "link_type": "Complète",
+    "confidence": "Élevée",
+    "questions": "Q-07, Q-11",
+    "date": "23/12/2026",
+    "sources": "https://arxiv.org/abs/2612.13818 ; https://arxiv.org/abs/2612.01428",
+    "reasoning": "D-0141 établit l'existence d'états contextuels non distillables (magie liée). D-0142 montre qu'avec des ancillas non contextuelles considérées comme gratuites, la contextualité devient suffisante et ces protocoles activent la magie liée. Les deux résultats, théoriques et dans le même cadre de qudits de dimension impaire, séparent contextualité, distillabilité et activabilité."
+  },
+  {
+    "id": "C-0117",
+    "element_1": "D-0142",
+    "element_2": "D-0121",
+    "link_type": "Piste à explorer",
+    "confidence": "Faible",
+    "questions": "Q-07, Q-11",
+    "date": "23/12/2026",
+    "sources": "https://arxiv.org/abs/2612.13818 ; https://arxiv.org/abs/2612.32535",
+    "reasoning": "D-0121 étend la contextualité généralisée aux scénarios séquentiels tripartites. D-0142 relie contextualité et puissance de calcul via l'activation de la magie liée. Piste : savoir si une contextualité séquentielle se traduit aussi en ressource activable ; aucun résultat actuel ne l'établit."
+  },
+  {
+    "id": "C-0118",
+    "element_1": "D-0131",
+    "element_2": "D-0090",
+    "link_type": "Analogie",
+    "confidence": "Faible",
+    "questions": "Q-01, Q-02, Q-14",
+    "date": "23/12/2026",
+    "sources": "https://doi.org/10.1093/brain/awag336 ; https://www.biorxiv.org/content/10.64898/2026.10.15.759299v2",
+    "reasoning": "Séparation d'échelles (COM-0009) : D-0131 relie une dynamique dopaminergique phasique sub-seconde (625–670 ms) au biais de durée et un niveau tonique multi-minute à la précision ; D-0090 décrit des alternances neuronales ~15 fois par seconde entre représentations perçue et supprimée. Échelles, espèces, tâches et mesures différentes : simple rapprochement d'échelles temporelles, aucune identité de mécanisme."
+  },
+  {
+    "id": "C-0119",
+    "element_1": "D-0134",
+    "element_2": "D-0115",
+    "link_type": "Analogie",
+    "confidence": "Faible",
+    "questions": "Q-02, Q-10",
+    "date": "23/12/2026",
+    "sources": "https://arxiv.org/abs/2612.36814 ; https://www.nature.com/articles/s43856-026-01848-4",
+    "reasoning": "COM-0010 : deux modèles in silico décrivant des transitions entre régimes dynamiques — attracteurs morphogénétiques dans un automate cellulaire neuronal entraîné (D-0134) et stimulations simulées vers un régime sain dans des modèles de cerveau entier (D-0115, aucun patient stimulé, COM-0002). Analogie de forme seulement : ni système vivant, ni mémoire d'épisode, ni indicateur de conscience."
   }
 ]

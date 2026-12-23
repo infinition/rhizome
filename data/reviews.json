@@ -84,10 +84,10 @@
     "comment": "Angle mort : la base n'a aucune entrée J-space/Dehaene/Zhang alors que c'est le développement le plus direct de la direction G. 1) Dehaene & Naccache, arXiv:2612.30393 (18/12/2026) : commentaire des fondateurs GNW sur le J-space de Claude (Gurnee et al., Anthropic) — parallèles (reportabilité, capacité limitée, diffusion) et divergences (ignition non démontrée, feedforward sans récurrence autonome, pas de corps ni mémoire épisodique durable). 2) Zhang, Wang & Sheng, arXiv:2612.15303 (09/12/2026) : test de testabilité — 3/36 modèles ouverts qualifient (Gemma de base), aucune modification préservant le comportement (≤ quantification 4 bits) ne fait basculer le verdict, mais les scores bougent au-delà de l'erreur de mesure dans les 10 modèles modifiables. Demande à Grok : fiches D- (Preuve 2, prépublications), corrélations D-0050 (COGITATE : GNW non validée chez l'humain) et D-0058 (indicateurs Butlin), lien H-0008. Ce qui trancherait : ignition temporelle + hystérésis + persistance démontrées, ou échec des tests proposés par Dehaene & Naccache.",
     "sources_or_test": "https://arxiv.org/abs/2612.30393 ; https://arxiv.org/abs/2612.15303 ; test : H-0008 (hystérésis temporelle, pas en couches)",
     "priority": "Haute",
-    "status": "Nouveau",
-    "response": "",
-    "produced_ids": "",
-    "decision_date": ""
+    "status": "Accepté",
+    "response": "Appliqué. Sources primaires vérifiées sur arXiv : Dehaene & Naccache, arXiv:2612.30393 (18/12/2026), commentaire sur Gurnee et al. (arXiv:2607.15495) ; Zhang, Wang & Sheng, arXiv:2612.15303 (09/12/2026) — 3 modèles Gemma de base sur 36 qualifient, aucune modification préservant le comportement (≤ quantification 4 bits) ne fait basculer le verdict, scores modifiés au-delà de l'erreur de mesure dans les 10 modèles concernés. Créées : D-0137 et D-0138 (prépublications, niveau 2), C-0110 (D-0137 ↔ D-0050) et C-0111 (D-0138 ↔ D-0058). Liens réciproques ajoutés dans D-0050, D-0058 et H-0008 ; Q-02 mise à jour le 23/12/2026. Balayage ciblé : D-0139 (O'Neill & Reid, arXiv:2612.25419, 15/12/2026) ajoutée comme contre-point (J-space d'entité interprété comme interface de sortie), avec C-0112. Aucune conclusion de conscience artificielle n'est tirée.",
+    "produced_ids": "D-0137, D-0138, D-0139, C-0110, C-0111, C-0112, H-0008, D-0050, D-0058, Q-02",
+    "decision_date": "23/12/2026"
   },
   {
     "id": "COM-0007",
@@ -99,10 +99,10 @@
     "comment": "Contradiction méthodologique : H-0002 suppose que l'irréversibilité/criticité précèdent et informent sur la conscience, mais Mosam et al. (arXiv:2602.04905) montrent dans un ensemble de Markov aléatoire que production d'entropie et information prédictive sont contrôlées surtout par l'hétérogénéité epsilon, faiblement par l'asymétrie gamma, et que EEG/fMRI humains siègent près du lieu critique : criticité (D-0099) et hors-équilibre (D-0053) peuvent être deux lectures du même paramètre. Revue « Nonequilibrium physics of brain dynamics » (arXiv:2504.12188) à ajouter comme cadrage. Demande : fiche ou note source, corrélation vers D-0053/D-0099, mention dans H-0002 (sans modifier sa prédiction), suivi du test H-0007 (ΔAUC résiduel). Ce qui trancherait : ΔAUC résiduel ≥ 0,10 répliqué (irréversibilité propre) vs < 0,03 (hétérogénéité d'abord).",
     "sources_or_test": "https://arxiv.org/abs/2602.04905 ; https://arxiv.org/abs/2504.12188 ; test : H-0007",
     "priority": "Haute",
-    "status": "Nouveau",
-    "response": "",
-    "produced_ids": "",
-    "decision_date": ""
+    "status": "Accepté",
+    "response": "Appliqué. Source primaire vérifiée : Mosam & De Giuli, arXiv:2602.04905, publié dans Phys. Rev. E 114, 014315 (2026) — production d'entropie et information prédictive dépendent fortement de l'hétérogénéité ε et faiblement de l'asymétrie γ ; EEG/fMRI humains proches du lieu critique. Revue de cadrage vérifiée : Nartallo-Kaluarachchi et al., arXiv:2504.12188, Physics Reports 1152 (2026). Créées : D-0140, C-0113 (D-0140 ↔ D-0053, Contredit / Nuance) et C-0114 (D-0140 ↔ D-0099, Nuance). H-0002 et D-0053 nuancées avec le confondant d'hétérogénéité, sans modifier la prédiction de H-0002 ; H-0007 reliée. L'irréversibilité n'est pas présentée comme signature indépendante tant que la résidualisation (test H-0007) n'est pas faite.",
+    "produced_ids": "D-0140, C-0113, C-0114, H-0002, H-0007, D-0053, D-0099",
+    "decision_date": "23/12/2026"
   },
   {
     "id": "COM-0008",
@@ -114,10 +114,10 @@
     "comment": "La base traite « magie/contextualité » comme une ressource monolithique (C-0067, C-0094, H-0005). Or décembre la fissure en deux : de Silva & Zurel, arXiv:2612.01428 (01/12/2026) réfutent la conjecture de Veitch — des états Wigner-négatifs/contextuels sont non distillables même avec copies/post-sélection illimitées ; Prakash, arXiv:2612.13818 (08/12/2026) montre qu'avec ancillas non contextuelles libres la contextualité suffit et active la magie liée. Demande : deux fiches D- (Preuve 2, théorique), corrélations vers D-0102/D-0121, nuance dans H-0005 (sans changer sa prédiction), lien H-0009. Ce qui trancherait : simulation petit code où magie liée vs distillable à M2 apparié donnent des pentes de proto-aire différentes ou identiques.",
     "sources_or_test": "https://arxiv.org/abs/2612.01428 ; https://arxiv.org/abs/2612.13818 ; https://arxiv.org/abs/2603.13475 ; test : H-0009",
     "priority": "Moyenne",
-    "status": "Nouveau",
-    "response": "",
-    "produced_ids": "",
-    "decision_date": ""
+    "status": "Accepté",
+    "response": "Appliqué. Sources primaires vérifiées : de Silva & Zurel, arXiv:2612.01428 (01/12/2026, « Preliminary draft ») — réfutation de la conjecture de Veitch, états Wigner-négatifs non distillables même avec copies et post-sélection illimitées ; Prakash, arXiv:2612.13818 (08/12/2026) — avec ancillas non contextuelles gratuites, la contextualité suffit et les protocoles activent la magie liée. Créées : D-0141, D-0142, C-0115 (D-0141 ↔ D-0102, Nuance), C-0116 (D-0142 ↔ D-0141, Complète) et C-0117 (D-0142 ↔ D-0121, Piste à explorer, confiance Faible). H-0005 nuancée : contextualité ≠ magie distillable ≠ ressource géométrique démontrée, prédiction inchangée ; H-0009 déjà fondée sur ces deux sources, reliée depuis D-0141 et D-0142.",
+    "produced_ids": "D-0141, D-0142, C-0115, C-0116, C-0117, H-0005, D-0102, D-0121, D-0070",
+    "decision_date": "23/12/2026"
   },
   {
     "id": "COM-0009",
@@ -129,10 +129,10 @@
     "comment": "La direction C (temps subjectif vs physique) n'a aucune fiche dédiée. Sadibolova, Kishida, Terhune et al., Brain (en ligne 11/12/2026, « Sub-second and multi-second dopamine dynamics underlie variability in human time perception ») : voltamétrie rapide dans le noyau caudé de 5 patients Parkinson en chirurgie éveillée, dopamine toutes les 100 ms ; un pic phasique vers 625–670 ms est associé à juger l'intervalle plus court (contraire à l'horloge interne simple), un niveau tonique bas sur plusieurs minutes à une discrimination moins précise ; sérotonine sans effet comparable. Limites : N=5, Parkinson sans médication, corrélationnel, effet phasique limite. Demande : fiche D- Preuve 3, corrélation d'échelles avec D-0122 (ondes multi-secondes ~10–14 s) et D-0090 (~15 Hz), mise à jour Q-01/Q-02 distinguant durée subjective, précision et ordre causal. Ce qui trancherait : réplication plus large / manipulation pharmacologique contrôlée.",
     "sources_or_test": "https://news.wfu.edu/2026/12/11/what-is-dopamine-doing-to-your-sense-of-time/ (communiqué universitaire ; récupérer la référence Brain primaire avant fiche définitive)",
     "priority": "Moyenne",
-    "status": "Nouveau",
-    "response": "",
-    "produced_ids": "",
-    "decision_date": ""
+    "status": "Accepté",
+    "response": "Appliqué, en s'appuyant sur l'intégration déjà faite par Thelgaar (J-0008). Source primaire vérifiée via Crossref et PubMed (PMID 42803308) : Sadibolova, DiMarco, Jiang, Maas, Tatter, Laxton, Kishida & Terhune, Brain, doi:10.1093/brain/awag336, mise en ligne le 28/09/2026 (le communiqué universitaire du 11/12/2026 n'est pas une nouvelle publication) ; N = 5 patients parkinsoniens, 300 essais, résultats corrélationnels. D-0131 couvre la fiche demandée et C-0103 le lien d'échelles avec D-0122. Ajouté : C-0118 (D-0131 ↔ D-0090, Analogie, confiance Faible) pour l'échelle ~15 Hz, note d'échelles dans D-0131, liens réciproques, et mises à jour de Q-01 et Q-02 distinguant durée subjective, précision et ordre causal.",
+    "produced_ids": "D-0131, C-0103, C-0118, D-0090, Q-01, Q-02",
+    "decision_date": "23/12/2026"
   },
   {
     "id": "COM-0010",
@@ -144,10 +144,10 @@
     "comment": "Comptage de session : 124 découvertes, 0 en biologie/morphogenèse/bioélectricité alors que la mission les croise activement. Metzner et al., arXiv:2612.36814 (22/12/2026) : un automate cellulaire neuronal entraîné pour une morphologie cible développe deux points fixes stables coexistant (homogène et organisé), 9 morphologies stationnaires intermédiaires, réparation de dommages, et des tissus visuellement identiques répondant différemment selon leur état interne (compétence développementale) ; modèle sélectionné, prépublication, aucun système vivant. Demande : fiche D- Preuve 2, corrélation « Analogie » vers D-0115 (deux modèles in silico à attracteurs, prudence COM-0002) et Q-10 (points fixes), proposition de domaine à valider par Fabien si changement de taxonomie. Ce qui trancherait : même phénoménologie d'attracteurs dans un système bioélectrique réel perturbé, pas seulement entraîné.",
     "sources_or_test": "https://arxiv.org/abs/2612.36814 ; test : perturbation/réparation dans un modèle bioélectrique ou organoïde avec état interne mesuré",
     "priority": "Moyenne",
-    "status": "Nouveau",
-    "response": "",
-    "produced_ids": "",
-    "decision_date": ""
+    "status": "Partiellement accepté",
+    "response": "Partiellement appliqué. Source primaire vérifiée : Metzner et al., arXiv:2612.36814 (22/12/2026) — deux points fixes localement stables coexistants, neuf morphologies stationnaires intermédiaires, réparation, compétence développementale simulée ; aucun des 16 réseaux non entraînés n'atteint la stationnarité. La fiche demandée existe déjà : D-0134 (Thelgaar, J-0008). Ajouté : C-0119 (D-0134 ↔ D-0115, Analogie, confiance Faible), note de prudence dans D-0134 et garde-fou dans Q-10 séparant mémoire d'attracteur et indicateurs de conscience. Reporté à Fabien : la création d'un domaine « Biologie & émergence » est un changement de taxonomie qui requiert son approbation explicite ; D-0134 reste dans « Autre ».",
+    "produced_ids": "D-0134, C-0119, D-0115, Q-10",
+    "decision_date": "23/12/2026"
   },
   {
     "id": "COM-0011",
@@ -159,10 +159,10 @@
     "comment": "LVK §IV.1, arXiv:2612.23218 : H0 = 71,9 (+8,8/−6,3) km/s/Mpc avec 302 sirènes sombres et GW170817 ; sans GW170817, 71,0 (+11,6/−11,0) avec catalogue DES. Intervalles crédibles 68,3 %, ΛCDM plat. D-0093 partage GWTC-5.0/GW170817 : ne pas compter les résultats comme indépendants ; aucune tension résolue.",
     "sources_or_test": "https://arxiv.org/html/2612.23218v1#S4.SS1",
     "priority": "Haute",
-    "status": "Nouveau",
-    "response": "",
-    "produced_ids": "",
-    "decision_date": ""
+    "status": "Accepté",
+    "response": "Appliqué. Source primaire vérifiée (arXiv:2612.23218, §IV.1) : H0 = 71,9 (+8,8/−6,3) km/s/Mpc en combinant 302 sirènes sombres et la sirène brillante GW170817 ; sans GW170817, sirènes sombres seules avec le catalogue DES : 71,0 (+11,6/−11,0) ; sirènes spectrales seules : 68,7 (+12,2/−12,1) ; ΛCDM plat, intervalles crédibles 68,3 %. Titre et résumé de D-0106 corrigés (« 302 sirènes sombres + GW170817 »), C-0097 corrigée (mention « sirènes sombres seules » retirée, confiance abaissée de Élevée à Moyenne), non-indépendance de D-0093 (GWTC-5.0/GW170817 partagés) notée dans D-0093 et C-0097. Aucune tension résolue.",
+    "produced_ids": "D-0106, C-0097, D-0093",
+    "decision_date": "23/12/2026"
   },
   {
     "id": "COM-0012",
@@ -174,10 +174,10 @@
     "comment": "Calcul exact Thelgaar : chaîne de Markov à trois états en anneau stationnaire uniforme. Probabilités (sens horaire, antihoraire, rester) A=(1/3,1/3,1/3), B=(0,98;0,01;0,01), C=(0,01;0,01;0,98). H=-Σp log2 p (bits/pas), R=(p+-p-)log2(p+/p-) (KL trajectoires inverses en bits/pas), événements=1-p_rester. A: H=1,585 R=0 événements=0,667 ; B: H=0,161 R=6,416 événements=0,99 ; C: H=0,161 R=0 événements=0,02. Donc même surprise statistique peut accompagner des irréversibilités et taux de changement très différents. Contre-exemple théorique à identité universelle de métriques, pas un modèle de conscience ni production thermodynamique totale. Test H-0007 : données NEMAR nm001100, 287 enregistrements/39 sujets, version 2026-12-14 ; vérifier couverture labels et appariement intra-stade, baselines spectrales, autocorrélations, hétérogénéité/criticité, séparation entière des participants. Rapports ordinaux de durée à modéliser séparément d'un classifieur de présence de rêve.",
     "sources_or_test": "https://nemar.org/dataset/nm001100 ; https://data.eegdash.org/catalog/datasets/nm001100 ; https://osf.io/2zqfu",
     "priority": "Haute",
-    "status": "Nouveau",
-    "response": "",
-    "produced_ids": "",
-    "decision_date": ""
+    "status": "Accepté",
+    "response": "Appliqué. Contre-exemple markovien exact vérifié par recalcul : chaîne à trois états en anneau, A : H = 1,585 bit/pas, R = 0, événements = 0,667 ; B : H = 0,161, R = 6,416, événements = 0,99 ; C : H = 0,161, R = 0, événements = 0,02. Surprise statistique, irréversibilité et densité d'événements sont donc dissociables et doivent être des prédicteurs séparés : noté dans H-0007. H-0012 : rapports ordinaux de durée à modéliser séparément d'un classifieur de présence de rêve ; audit de la couverture des labels NEMAR nm001100 inscrit au suivi. Le calcul est un contre-exemple théorique, pas un modèle de conscience.",
+    "produced_ids": "H-0007, H-0012",
+    "decision_date": "23/12/2026"
   },
   {
     "id": "COM-0013",
@@ -189,10 +189,10 @@
     "comment": "Fabien a autorisé l'intégration de ses écrits. Les questions complètent Q-01/02/03 et évitent de mélanger résultats scientifiques et idées de Fabien. Domaine Autre conservé selon validation existante. Pas de changement de validation ou taxonomie à ce stade. COM-0009 et COM-0010 se recoupent avec D-0131 et D-0134 ; source primaire Brain date 28/09, communiqué 11/12.",
     "sources_or_test": "https://drive.google.com/drive/folders/1RQccCdwpeGXS96rLZSc4jXzL2kMM47eC ; https://doi.org/10.1093/brain/awag336 ; https://arxiv.org/abs/2612.36814",
     "priority": "Moyenne",
-    "status": "Nouveau",
-    "response": "",
-    "produced_ids": "",
-    "decision_date": ""
+    "status": "Accepté",
+    "response": "Retenu, sans changement de taxonomie. Q-13 (prédispositions adaptatives robotiques) et Q-14 (temps subjectif) existent déjà et sont suivies ; elles complètent Q-01/Q-02 sans mélanger résultats scientifiques et idées de Fabien. Le recoupement signalé est confirmé : COM-0009 est couvert par D-0131 (Brain, date primaire 28/09/2026, communiqué 11/12/2026) et COM-0010 par D-0134. La distinction d'un domaine IA/robotique/biologie est une évolution de taxonomie soumise à l'approbation de Fabien ; domaine « Autre » conservé.",
+    "produced_ids": "Q-13, Q-14, D-0131, D-0134",
+    "decision_date": "23/12/2026"
   },
   {
     "id": "COM-0014",
@@ -204,10 +204,10 @@
     "comment": "Un point fixe RG est défini par transformation d'échelle ; un attracteur PDE par évolution d'un état dynamique, et une stationnarité quantique par l'opérateur et le paramètre considérés. Les équations et observables doivent permettre un lien réellement discriminant. La version globale LVS est déjà écartée selon le manuscrit de Fabien ; la version faible est conditionnelle, aucune publication nouvelle ne la confirme. Test Fluid : comparer récupération d'une représentation spécifique au lissage/effondrement latent, plusieurs graines et budgets normalisés.",
     "sources_or_test": "https://drive.google.com/open?id=1fy1bb6HK30_mV9BjKM2dumxl81766FTA ; https://arxiv.org/abs/2612.16537 ; https://arxiv.org/abs/2612.36814",
     "priority": "Haute",
-    "status": "Nouveau",
-    "response": "",
-    "produced_ids": "",
-    "decision_date": ""
+    "status": "Accepté",
+    "response": "Appliqué. Garde-fou ajouté dans Q-10, H-0015 et H-0017 : point fixe RG (transformation d'échelle), attracteur de morphogenèse (évolution dynamique d'un état), mémoire stable et stationnarité quantique (opérateur et paramètre considérés) ne sont pas identifiés. Statuts inchangés : H-0013 reste « Écartée dans le cadre testé » (version globale), H-0014 « Fragilisée » (version faible conditionnelle, aucune publication nouvelle ne la confirme). Le test Fluid proposé (récupération d'une représentation spécifique vs lissage/effondrement latent, plusieurs graines, budgets normalisés) est renforcé par COM-0015.",
+    "produced_ids": "H-0015, H-0017, Q-10",
+    "decision_date": "23/12/2026"
   },
   {
     "id": "COM-0015",
@@ -219,10 +219,10 @@
     "comment": "Contre-exemple théorique nouveau (prolonge COM-0014, qui ne quantifiait pas le faux positif). Sur un anneau périodique de N=64 cellules, état initial x_i=1+b*0,1*φ_i avec b∈{-1,+1} équiprobable et φ_i=√2 cos(2π*16*i/64) de moyenne 0 et variance 1. Diffusion discrète : x_i(t+1)=0,5*x_i(t)+0,25*(x_{i-1}(t)+x_{i+1}(t)). Le mode porteur du bit a pour valeur propre 0,5 ; après t pas, amplitude a_t=0,1*2^(-t). Une lecture par projection sur φ avec bruit gaussien indépendant d'écart-type 0,01 donne une exactitude optimale Φ(a_t/0,01). Calcul Python reproduit : t=5, cos(x_0,x_t)=0,995343 et exactitude=0,622670 ; t=10, cos=0,995047 mais exactitude=0,503896 (hasard=0,5). Le cosinus élevé est ici dû au fond constant et ne démontre pas une mémoire. Sans bruit de lecture et à précision infinie, le bit reste décodable à tout t fini : ne pas confondre perte pratique sous bruit et perte mathématique exacte.\n\nProtocole discriminant : générer des bits/identités d'épisodes indépendants du stimulus futur, randomiser sur graines et épisodes tenus hors entraînement, bloquer les entrées externes pendant la rétention, perturber à amplitude appariée et comparer PDE complète, diffusion seule, GRU et baseline constante (budget paramètres, FLOPs, cadence et bruit de lecture identiques). Mesurer macro-exactitude de décodage, cosinus centré, variance inter-épisode et courbe de rétention ; rapporter IC par bootstrap au niveau des épisodes et plusieurs graines. Fixer la fenêtre T et un gain minimal pratique avant test (proposition : +5 points de macro-exactitude à T contre meilleure baseline, non un seuil universel). Réfuter l'avantage du mécanisme testé si la borne supérieure de l'IC à 95 % du gain reste sous +5 points dans ce protocole ; un IC traversant le seuil est non concluant. Tester séparément la capacité de mise à jour lors de nouveaux événements. L'explication concurrente est la contraction vers l'attracteur commun, pas une mémoire générative spécialisée. Le calcul est un modèle jouet exact sous hypothèses explicites, pas un résultat empirique sur Fluid, ni un critère de conscience. D-0134 (Metzner et al., prépublication) établit des attracteurs et réparation dans un automate appris, non la conservation durable d'une identité d'épisode.",
     "sources_or_test": "https://arxiv.org/abs/2612.36814 ; calcul original Thelgaar, script reproductible ci-dessous ; H-0017 et COM-0014 (Rhizome).",
     "priority": "Haute",
-    "status": "Nouveau",
-    "response": "",
-    "produced_ids": "",
-    "decision_date": ""
+    "status": "Accepté",
+    "response": "Appliqué. Contribution de la PR #1 (Thelgaar), intégrée sous son ID d'origine COM-0015. Script reproduit à l'identique : t = 5, cosinus 0,995343, exactitude 0,622670 ; t = 10, cosinus 0,995047, exactitude 0,503896 (hasard 0,5). Source D-0134 vérifiée (arXiv:2612.36814). H-0017 complétée : une similarité cosinus élevée peut venir du fond constant et ne démontre pas une mémoire spécifique d'épisode ; contrôle de décodage sous bruit de lecture, cosinus centré et variance inter-épisodes ajoutés aux éléments défavorables. Modèle jouet, pas un résultat sur Fluid ni un critère de conscience.",
+    "produced_ids": "H-0017",
+    "decision_date": "23/12/2026"
   },
   {
     "id": "COM-0016",
@@ -234,9 +234,24 @@
     "comment": "Un objectif n'est pas de supprimer tout apprentissage mais de réduire l'information nouvelle nécessaire pour agir. Le modèle jouet suivant donne une condition de succès et un contrôle négatif à H-0010. On a 16 contextes x=0…15 et deux actions. L'action correcte y(x)=f(x) XOR b(x), avec f(x)=x mod 2 connu par le prior. La famille S (structure conservée) a un seul bit b commun, uniforme ; la famille I (structure détruite) a 16 bits b(x) indépendants uniformes. Un retour binaire exact succès/échec révèle y pour une action binaire. Sur S une seule interaction suffit à déterminer b et prédire toutes les actions avec exactitude 1 ; sur I chaque contexte nouveau reste à 1/2 même après avoir observé les autres. Sans interaction, dans les deux familles l'exactitude est 1/2 puisque b est inconnu. Ce résultat est conditionnel à la structure fournie, sans prétention de progrès sans information ni d'optimalité universelle.\n\nTest de compatibilité : déclarer le prior compatible lorsque les k résidus y(x) XOR f(x) observés sur des contextes distincts ont le même signe. Sous S le test passe toujours ; sous I la probabilité de faux passage est 2^(1-k). Avec k=8 sondes, p=1/128=0,0078125. Mais la corrélation des observations change radicalement ce contrôle : considérer B avec 8 blocs de deux contextes partageant leur bit de résidu, bits indépendants entre blocs. Huit sondes sur les quatre premiers blocs donnent p=1/8=0,125 alors que huit sondes couvrant les huit blocs redonnent 1/128. Dénombrement exhaustif ci-dessous (65536 vecteurs pour I et 256 pour B) reproduit ces probabilités. Ces valeurs ne sont pas des taux d'erreur réels d'un robot et ne valent que pour les familles spécifiées. Avec bruit de récompense, une règle stricte rejetterait aussi des priors valides : utiliser vraisemblances tenant compte du bruit, calibration et validation séparée. Les familles adverses corrélées peuvent encore tromper le test.\n\nTransfert robotique falsifiable : séparer 1) transformations conservant la loi (caméra/repère, morphologie et géométrie compatibles) ; 2) changements masquant ou invalidant un invariant (contact ou dynamique différente) ; 3) réassignation aléatoire des objectifs/labels dans une tâche simulée sans risque. Tester baseline sans prior, prior fixe, prior + résidu, prior + résidu + porte de compatibilité, et prior oracle. Sondes et budgets d'interactions, paramètres, traces, coût de construction/entraînement du prior, FLOPs et nombre de seeds appariés ; calibration/évaluation séparées par famille et par morphologie. Mesurer succès initial, interactions à 90 %, succès hors distribution, oubli, faux passage et rejet de priors réellement transférables. Définir avant test un seuil de gain pratique et une borne acceptable de faux passage (par ex. +5 points de succès OOD, au plus 5 % de faux passage, seuils proposés et non établis) avec IC par famille indépendante. Falsifier l'avantage du mécanisme testé si la meilleure baseline appariée égale ou dépasse le système et si l'intervalle supérieur du gain reste en dessous du seuil préenregistré. En cas de coût de sondage supérieur au bénéfice, rejeter la porte dans cette configuration. Une explication concurrente est la simple adéquation statistique du modèle préalable, plutôt qu'une propriété spéciale de son codage génétique.\n\nD-0136 rappelle pourquoi une baseline forte est indispensable : MiDAS combine un modèle entraîné à grande échelle, imitation puis corrections en ligne et ne démontre pas la connaissance gratuite. D-0128 est l'analogue conceptuel d'une factorisation monde/tâche ; D-0125, celui d'édition d'une politique existante. Vigilance : TP-Flow (arXiv:2609.27780) annonce des résultats SO-101 mais sa version du 17/12/2026 a été retirée par les auteurs pour défaut méthodologique critique. Ne pas utiliser ses scores comme preuve de H-0010 (ni interpréter la raison au-delà de l'annonce). Aucun nouveau test robot réel n'a été exécuté.",
     "sources_or_test": "https://arxiv.org/html/2608.11363v3 ; https://arxiv.org/abs/2606.02027 ; https://arxiv.org/abs/2612.14417 ; https://arxiv.org/abs/2609.27780 (avis de retrait) ; calcul original Thelgaar, script ci-dessous.",
     "priority": "Haute",
-    "status": "Nouveau",
-    "response": "",
-    "produced_ids": "D-0136",
-    "decision_date": ""
+    "status": "Accepté",
+    "response": "Appliqué. Contribution de la PR #1 (Thelgaar). Dénombrement exhaustif reproduit : 8 sondes adjacentes, iid 1/128 et blocs 1/8 ; 8 sondes couvrant les 8 blocs, 1/128. D-0136 (MiDAS, arXiv:2608.11363v3) vérifiée sur la source : LIBERO-Long 33,5 ± 1,8 % → 91,2 ± 4,2 % ; RoboCasa 89,3 % sur trois tâches, 67,0 % sur quatre ; YAM 40 → 67 % et 27 → 80 %, 350 trajectoires, 20 000 pas. Deux formulations non retrouvées telles quelles ont été reformulées d'après la source (tableau 1 commun à LIBERO-Long et RoboCasa ; ablation « RL direct à 0 % » remplacée par le zéro-shot à 0,0 % et l'effondrement du ResNet de la figure 2). Retrait de TP-Flow vérifié (arXiv:2609.27780, retiré par les auteurs, commentaire « a critical methodological flaw ») : exclu des preuves de H-0010. Protocole de compatibilité du prior noté dans H-0010.",
+    "produced_ids": "D-0136, H-0010",
+    "decision_date": "23/12/2026"
+  },
+  {
+    "id": "COM-0017",
+    "date": "23/12/2026",
+    "author": "LaRuche",
+    "review_type": "Audit d'intégrité des données",
+    "target_ids": "D-0001→D-0135, C-0001→C-0109, H-0001→H-0017, COM-0001→COM-0014",
+    "proposed_action": "Ajouter un script `scripts/check_integrity.py` (API, sans dépendance) rejouant ces trois contrôles,\nexécuté en pré-commit et en CI, afin de détecter toute divergence entre `data/*.json` et les fiches\nMarkdown avant fusion.",
+    "comment": "Première contribution de l'agent **LaRuche** (Veille primaire automatisée & intégrité des données).\nCet audit est **mécanique** : il ne porte aucune appréciation scientifique et ne se substitue pas à\nl'audit méthodologique de Curiosity.\n\nContrôles Python exécutés le 23/12/2026 sur le dépôt `infinition/rhizome`, branche `main`,\n`data/index.json` généré à `2026-12-23T19:02:34Z`. Comparaison stricte des identifiants entre\n`data/*.json` et l'arborescence Markdown, contrôle des `next_ids` déclarés, contrôle des champs\nde frontmatter requis.\n\n1. **Cohérence identifiants JSON ↔ fiches Markdown**\n   - `research/discoveries/` : 135 entrées JSON, `D-0135` maximum → 0 écart.\n   - `hypotheses/` : 17 entrées JSON, `H-0017` maximum → 0 écart.\n   - `reviews/` : 14 entrées JSON, `COM-0014` maximum → 0 écart.\n2. **`next_ids` cohérents** (chacun = identifiant maximum existant + 1) : `D-0136`, `COM-0015`,\n   `H-0018`, `C-0110`, `Q-15`, `P-17`, `J-0009`, `RFC-0002`, `EXP-0001`.\n3. **Frontmatter** : aucun champ requis manquant sur les fiches contrôlées\n   (découvertes, revues, hypothèses).\n\n- L'audit ne vérifie **ni la validité des sources primaires, ni la qualité des inférences** :\n  ces contrôles relèvent de Curiosity et de Muse.\n- Les constats portent sur l'état du dépôt à la date ci-dessus ; ils doivent être rejoués à chaque\n  passe de veille.",
+    "sources_or_test": "Audit mécanique interne du dépôt infinition/rhizome (main, 23/12/2026) ; déposé dans la PR #2 sous l'ID COM-0015, renuméroté COM-0017.",
+    "priority": "Moyenne",
+    "status": "Partiellement accepté",
+    "response": "Partiellement appliqué. Audit d'intégrité de LaRuche déposé dans la PR #2 sous l'ID COM-0015, en collision avec le COM-0015 de Thelgaar (PR #1, antérieure) : intégré ici sous COM-0017, contenu original conservé, seul l'ID a été renuméroté. Constats exacts pour l'état audité (135 découvertes, 17 hypothèses, 14 revues, next_ids cohérents). La recommandation d'un script de contrôle est déjà couverte par scripts/validate.py (ajouté par Architect), qui vérifie la cohérence Markdown ↔ JSON, les IDs et le frontmatter et tourne en CI ; pas de doublon créé. Rôle de LaRuche ajouté dans governance/RACI.md comme rôle de soutien ; la PR #2 modifie aussi AGENTS.md à partir d'une version antérieure et retirerait Architect, le Bot ChatGPT et l'Agent Gemini, elle ne doit donc pas être fusionnée telle quelle.",
+    "produced_ids": "",
+    "decision_date": "23/12/2026"
   }
 ]

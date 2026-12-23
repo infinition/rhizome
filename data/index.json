@@ -1,17 +1,17 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-23T19:49:58Z",
+  "generated_at": "2026-12-23T19:50:01Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
-    "discoveries": 136,
-    "correlations": 109,
+    "discoveries": 142,
+    "correlations": 119,
     "hypotheses": 17,
     "reviews": 17,
-    "open_reviews": 12,
+    "open_reviews": 0,
     "questions": 14,
     "phenomena": 16,
-    "journal": 8,
+    "journal": 9,
     "recaps": 2,
     "recap_archives": 3,
     "articles_pending": 0,
@@ -22,23 +22,23 @@
       "Gravité & relativité": 30,
       "Physique des particules": 13,
       "Thermodynamique & temps": 11,
-      "Physique quantique": 10,
+      "Physique quantique": 12,
       "Fondements & philosophie": 11,
-      "Neurosciences & conscience": 18,
+      "Neurosciences & conscience": 22,
       "Autre": 16
     },
     "by_status": {
-      "En cours": 64,
+      "En cours": 70,
       "Contesté": 13,
       "Confirmé": 32,
       "Spéculatif": 27
     },
     "by_evidence_level": {
       "4 – Publié & vérifié": 27,
-      "3 – Publié (une étude)": 37,
+      "3 – Publié (une étude)": 38,
       "5 – Répliqué/consensus": 9,
       "1 – Théorique/hypothèse": 25,
-      "2 – Prépublication": 38
+      "2 – Prépublication": 43
     },
     "hypotheses_by_status": {
       "À tester": 12,
@@ -48,44 +48,44 @@
       "Fragilisée": 1
     },
     "top_tags": {
-      "Moyenne": 75,
-      "Q-08": 67,
-      "En cours": 65,
-      "Q-07": 59,
-      "Q-11": 59,
-      "Q-02": 52,
+      "Moyenne": 82,
+      "En cours": 71,
+      "Q-08": 70,
+      "Q-07": 64,
+      "Q-11": 64,
+      "Q-02": 63,
       "Q-09": 51,
+      "Q-01": 50,
       "Q-12": 49,
-      "Q-01": 49,
-      "Complète": 43,
-      "2 – Prépublication": 38,
-      "3 – Publié (une étude)": 37,
+      "Complète": 45,
+      "2 – Prépublication": 43,
+      "Q-03": 42,
+      "3 – Publié (une étude)": 38,
       "Gravité & relativité": 33,
-      "Q-03": 33,
       "Confirmé": 32,
       "Cosmologie": 31,
       "4 – Publié & vérifié": 27,
       "Spéculatif": 27,
       "1 – Théorique/hypothèse": 25,
-      "Q-10": 23,
-      "Faible": 22,
-      "P-13": 20,
+      "Faible": 25,
+      "Q-10": 24,
+      "P-13": 24,
+      "Neurosciences & conscience": 23,
       "Q-13": 20,
-      "Neurosciences & conscience": 19,
       "Physique des particules": 18,
       "P-04": 18,
       "Q-04": 17,
+      "Analogie": 17,
       "Autre": 16,
-      "P-01": 15,
-      "Piste à explorer": 15
+      "Piste à explorer": 16
     }
   },
   "next_ids": {
-    "discovery": "D-0137",
-    "correlation": "C-0110",
+    "discovery": "D-0143",
+    "correlation": "C-0120",
     "hypothesis": "H-0018",
     "review": "COM-0018",
-    "journal": "J-0009",
+    "journal": "J-0010",
     "question": "Q-15",
     "phenomenon": "P-17",
     "rfc": "RFC-0002",
@@ -1268,7 +1268,7 @@
         "evidence_level": "5 – Répliqué/consensus",
         "questions": "Q-02",
         "phenomena": "P-13",
-        "related_ids": "D-0051, D-0053",
+        "related_ids": "D-0051, D-0053, D-0137, D-0138",
         "source_url": "https://www.nature.com/articles/s41586-025-08888-1",
         "url": "discoveries/index.html#D-0050",
         "file": "research/discoveries/D-0050.md"
@@ -1340,7 +1340,7 @@
         "evidence_level": "4 – Publié & vérifié",
         "questions": "Q-01, Q-02, Q-03",
         "phenomena": "P-13, P-07",
-        "related_ids": "D-0040, D-0041, D-0050",
+        "related_ids": "D-0040, D-0041, D-0050, D-0140, H-0007, COM-0007",
         "source_url": "https://doi.org/10.1016/j.celrep.2026.117782",
         "url": "discoveries/index.html#D-0053",
         "file": "research/discoveries/D-0053.md"
@@ -1460,7 +1460,7 @@
         "evidence_level": "1 – Théorique/hypothèse",
         "questions": "Q-02",
         "phenomena": "P-13",
-        "related_ids": "D-0050, D-0048",
+        "related_ids": "D-0050, D-0048, D-0137, D-0138, D-0139",
         "source_url": "https://arxiv.org/abs/2308.08708",
         "url": "discoveries/index.html#D-0058",
         "file": "research/discoveries/D-0058.md"
@@ -1739,7 +1739,7 @@
         "evidence_level": "4 – Publié & vérifié",
         "questions": "Q-11, Q-03",
         "phenomena": "P-04",
-        "related_ids": "D-0046, D-0048",
+        "related_ids": "D-0046, D-0048, D-0141",
         "source_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/putting-one-of-quantum-mechanics-deepest-features-to-test-at-scale/",
         "url": "discoveries/index.html#D-0070",
         "file": "research/discoveries/D-0070.md"
@@ -2220,7 +2220,7 @@
         "evidence_level": "2 – Prépublication",
         "questions": "Q-02, Q-03, Q-01",
         "phenomena": "P-13",
-        "related_ids": "D-0050, D-0081",
+        "related_ids": "D-0050, D-0081, D-0131",
         "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.15.759299v2 ; https://www.nature.com/articles/d41586-026-03384-6",
         "url": "discoveries/index.html#D-0090",
         "file": "research/discoveries/D-0090.md"
@@ -2291,7 +2291,7 @@
         "evidence_level": "2 – Prépublication",
         "questions": "Q-09, Q-12",
         "phenomena": "P-01",
-        "related_ids": "D-0087, D-0069, D-0007",
+        "related_ids": "D-0087, D-0069, D-0007, D-0106, COM-0011",
         "source_url": "https://arxiv.org/abs/2612.15168",
         "url": "discoveries/index.html#D-0093",
         "file": "research/discoveries/D-0093.md"
@@ -2432,7 +2432,7 @@
         "evidence_level": "2 – Prépublication",
         "questions": "Q-02, Q-03",
         "phenomena": "P-13",
-        "related_ids": "D-0081, D-0053",
+        "related_ids": "D-0081, D-0053, D-0140",
         "source_url": "https://www.lifescience.net/preprints/35301/recovery-of-consciousness-from-anesthesia-through-/",
         "url": "discoveries/index.html#D-0099",
         "file": "research/discoveries/D-0099.md"
@@ -2504,7 +2504,7 @@
         "evidence_level": "1 – Théorique/hypothèse",
         "questions": "Q-08, Q-05, Q-07",
         "phenomena": "P-05",
-        "related_ids": "D-0034, D-0033, D-0089",
+        "related_ids": "D-0034, D-0033, D-0089, D-0141, D-0142, H-0009",
         "source_url": "https://link.springer.com/article/10.1007/JHEP11(2026)102 ; https://www.quantamagazine.org/entanglement-builds-space-time-now-magic-gives-it-gravity-20260603/",
         "url": "discoveries/index.html#D-0102",
         "file": "research/discoveries/D-0102.md"
@@ -2584,7 +2584,7 @@
         "id": "D-0106",
         "date": "16/12/2026",
         "domain": "Gravité & relativité",
-        "title": "LIGO-Virgo-KAGRA (GWTC-6.0) : 100 nouvelles ondes gravitationnelles (490 au total), 8 trous noirs intermédiaires et H0 = 71,9 par sirènes sombres",
+        "title": "LIGO-Virgo-KAGRA (GWTC-6.0) : 100 nouvelles ondes gravitationnelles (490 au total), 8 trous noirs intermédiaires et H0 = 71,9 (302 sirènes sombres + GW170817)",
         "description": "La collaboration LIGO-Virgo-KAGRA publie le catalogue définitif de sa 4e campagne d'observation (GWTC-6.0) : 100 nouvelles fusions d'objets compacts confirmées (490 au total depuis 2015), dont 8 trous noirs intermédiair…",
         "category": "Découverte",
         "tags": [
@@ -2601,7 +2601,7 @@
         "evidence_level": "4 – Publié & vérifié",
         "questions": "Q-07, Q-08, Q-09",
         "phenomena": "P-01, P-05",
-        "related_ids": "D-0083, D-0110, D-0111, D-0068, D-0069",
+        "related_ids": "D-0083, D-0110, D-0111, D-0068, D-0069, D-0093, COM-0011",
         "source_url": "https://arxiv.org/abs/2612.23218",
         "url": "discoveries/index.html#D-0106",
         "file": "research/discoveries/D-0106.md"
@@ -2816,7 +2816,7 @@
         "evidence_level": "3 – Publié (une étude)",
         "questions": "Q-02, Q-03",
         "phenomena": "P-13",
-        "related_ids": "D-0098, D-0099",
+        "related_ids": "D-0098, D-0099, D-0134",
         "source_url": "https://www.nature.com/articles/s43856-026-01848-4",
         "url": "discoveries/index.html#D-0115",
         "file": "research/discoveries/D-0115.md"
@@ -2962,7 +2962,7 @@
         "evidence_level": "2 – Prépublication",
         "questions": "Q-11, Q-07",
         "phenomena": "P-04",
-        "related_ids": "D-0070, D-0102",
+        "related_ids": "D-0070, D-0102, D-0141, D-0142",
         "source_url": "https://arxiv.org/abs/2612.32535",
         "url": "discoveries/index.html#D-0121",
         "file": "research/discoveries/D-0121.md"
@@ -3196,7 +3196,7 @@
         "evidence_level": "3 – Publié (une étude)",
         "questions": "Q-01, Q-02, Q-14",
         "phenomena": "",
-        "related_ids": "H-0012, D-0130, D-0122",
+        "related_ids": "H-0012, D-0130, D-0122, D-0090, COM-0009",
         "source_url": "https://doi.org/10.1093/brain/awag336",
         "url": "discoveries/index.html#D-0131",
         "file": "research/discoveries/D-0131.md"
@@ -3268,7 +3268,7 @@
         "evidence_level": "2 – Prépublication",
         "questions": "Q-02, Q-10, Q-13",
         "phenomena": "",
-        "related_ids": "H-0015, D-0127, D-0115",
+        "related_ids": "H-0015, D-0127, D-0115, Q-10, COM-0010",
         "source_url": "https://arxiv.org/abs/2612.36814",
         "url": "discoveries/index.html#D-0134",
         "file": "research/discoveries/D-0134.md"
@@ -3300,7 +3300,7 @@
         "date": "21/10/2026",
         "domain": "Autre",
         "title": "MiDAS : une démonstration puis apprentissage résiduel, défauts de généralisation explicités",
-        "description": "Kowshik et al., prépublication v3 (21/10/2026) : une démonstration initialise une politique π0.5 pré-entraînée par imitation, puis RL résiduel en ligne. Sur LIBERO-Long, tableau 1 (3 graines), 33,5 ± 1,8 % après imitati…",
+        "description": "Kowshik et al., prépublication v3 (21/10/2026) : une démonstration initialise une politique π0.5 pré-entraînée par imitation, puis RL résiduel en ligne. Tableau 1 (3 graines) : sur LIBERO-Long, 33,5 ± 1,8 % après imitat…",
         "category": "Découverte",
         "tags": [
           "Autre",
@@ -3312,10 +3312,154 @@
         "evidence_level": "2 – Prépublication",
         "questions": "Q-13",
         "phenomena": "",
-        "related_ids": "H-0010, H-0011, H-0015, D-0125, D-0128, D-0135",
+        "related_ids": "H-0010, H-0011, H-0015, D-0125, D-0128, D-0135, COM-0016",
         "source_url": "https://arxiv.org/html/2608.11363v3",
         "url": "discoveries/index.html#D-0136",
         "file": "research/discoveries/D-0136.md"
+      },
+      {
+        "id": "D-0137",
+        "date": "18/12/2026",
+        "domain": "Neurosciences & conscience",
+        "title": "Dehaene & Naccache : le « J-space » de Claude a des traits d'espace de travail global, mais des différences clés subsistent",
+        "description": "Commentaire (prépublication, 18 pages) des fondateurs de la théorie de l'espace de travail neuronal global (GNW) sur Gurnee et al. (Anthropic, « Verbalizable Representations Form a Global Workspace in Language Models »,…",
+        "category": "Découverte",
+        "tags": [
+          "Neurosciences & conscience",
+          "En cours",
+          "2 – Prépublication",
+          "Q-02",
+          "Q-03",
+          "P-13"
+        ],
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-02, Q-03",
+        "phenomena": "P-13",
+        "related_ids": "D-0050, D-0058, D-0138, D-0139, H-0008, COM-0006",
+        "source_url": "https://arxiv.org/abs/2612.30393",
+        "url": "discoveries/index.html#D-0137",
+        "file": "research/discoveries/D-0137.md"
+      },
+      {
+        "id": "D-0138",
+        "date": "09/12/2026",
+        "domain": "Neurosciences & conscience",
+        "title": "Un modèle de langage peut-il perdre son espace de travail global sans changer de comportement ? (Zhang, Wang & Sheng)",
+        "description": "Prépublication testant la testabilité des jugements d'« espace de travail » dans les LLM, en réponse à l'argument de Hoel (2025). Principe : une théorie testable doit pouvoir détecter une modification interne qui ne cha…",
+        "category": "Découverte",
+        "tags": [
+          "Neurosciences & conscience",
+          "En cours",
+          "2 – Prépublication",
+          "Q-02",
+          "Q-03",
+          "P-13"
+        ],
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-02, Q-03",
+        "phenomena": "P-13",
+        "related_ids": "D-0058, D-0050, D-0137, H-0008, COM-0006",
+        "source_url": "https://arxiv.org/abs/2612.15303",
+        "url": "discoveries/index.html#D-0138",
+        "file": "research/discoveries/D-0138.md"
+      },
+      {
+        "id": "D-0139",
+        "date": "15/12/2026",
+        "domain": "Neurosciences & conscience",
+        "title": "Le J-space d'entité serait une interface de sortie, pas un code partagé indépendant du consommateur (O'Neill & Reid)",
+        "description": "Prépublication critique de l'interprétation « espace de travail global » du J-space (directions trouvées par la lentille jacobienne). Comme le J-space est défini par son effet sur les logits des tokens futurs, il pourra…",
+        "category": "Découverte",
+        "tags": [
+          "Neurosciences & conscience",
+          "En cours",
+          "2 – Prépublication",
+          "Q-02",
+          "Q-03",
+          "P-13"
+        ],
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-02, Q-03",
+        "phenomena": "P-13",
+        "related_ids": "D-0137, D-0138, D-0058, H-0008",
+        "source_url": "https://arxiv.org/abs/2612.25419",
+        "url": "discoveries/index.html#D-0139",
+        "file": "research/discoveries/D-0139.md"
+      },
+      {
+        "id": "D-0140",
+        "date": "03/02/2026 (v1 ; v2 16/07/2026)",
+        "domain": "Neurosciences & conscience",
+        "title": "Criticité et irréversibilité enchevêtrées dans des dynamiques markoviennes aléatoires (Mosam & De Giuli)",
+        "description": "Publié dans Phys. Rev. E 114, 014315 (2026). Ensemble de modèles de Markov aléatoires à temps discret et deux paramètres : l'hétérogénéité ε et l'asymétrie γ (corrélations entre taux de transition aller et retour). Les…",
+        "category": "Découverte",
+        "tags": [
+          "Neurosciences & conscience",
+          "En cours",
+          "3 – Publié (une étude)",
+          "Q-02",
+          "Q-03",
+          "P-13"
+        ],
+        "status": "En cours",
+        "evidence_level": "3 – Publié (une étude)",
+        "questions": "Q-02, Q-03",
+        "phenomena": "P-13",
+        "related_ids": "D-0053, D-0099, D-0081, H-0002, H-0007, COM-0007",
+        "source_url": "https://arxiv.org/abs/2602.04905",
+        "url": "discoveries/index.html#D-0140",
+        "file": "research/discoveries/D-0140.md"
+      },
+      {
+        "id": "D-0141",
+        "date": "01/12/2026",
+        "domain": "Physique quantique",
+        "title": "La contextualité ne suffit pas pour la distillation d'états magiques : réfutation de la conjecture de Veitch (de Silva & Zurel)",
+        "description": "Prépublication (« Preliminary draft »). Sur les qudits de dimension impaire, la négativité de la fonction de Wigner caractérise la contextualité vis-à-vis des mesures stabilisatrices. Veitch et al. avaient conjecturé en…",
+        "category": "Découverte",
+        "tags": [
+          "Physique quantique",
+          "En cours",
+          "2 – Prépublication",
+          "Q-07",
+          "Q-08",
+          "Q-11"
+        ],
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-07, Q-08, Q-11",
+        "phenomena": "",
+        "related_ids": "D-0102, D-0070, D-0121, D-0142, H-0005, H-0009, COM-0008",
+        "source_url": "https://arxiv.org/abs/2612.01428",
+        "url": "discoveries/index.html#D-0141",
+        "file": "research/discoveries/D-0141.md"
+      },
+      {
+        "id": "D-0142",
+        "date": "08/12/2026",
+        "domain": "Physique quantique",
+        "title": "La contextualité suffit au calcul quantique avec des ancillas non contextuelles (Prakash)",
+        "description": "Prépublication (36 pages). Pour les qudits de dimension première impaire, Howard et al. ont montré que la contextualité vis-à-vis des mesures stabilisatrices est nécessaire au calcul quantique universel par états magiqu…",
+        "category": "Découverte",
+        "tags": [
+          "Physique quantique",
+          "En cours",
+          "2 – Prépublication",
+          "Q-07",
+          "Q-08",
+          "Q-11"
+        ],
+        "status": "En cours",
+        "evidence_level": "2 – Prépublication",
+        "questions": "Q-07, Q-08, Q-11",
+        "phenomena": "",
+        "related_ids": "D-0141, D-0102, D-0070, H-0005, H-0009, COM-0008",
+        "source_url": "https://arxiv.org/abs/2612.13818",
+        "url": "discoveries/index.html#D-0142",
+        "file": "research/discoveries/D-0142.md"
       }
     ],
     "correlations": [
@@ -5213,18 +5357,18 @@
       {
         "id": "C-0097",
         "title": "D-0106 ↔ P-01",
-        "description": "GWTC-6.0 (303 sirènes gravitationnelles, arXiv:2612.23218) atteint H0 = 71,9 (+8,8/−6,3) km/s/Mpc et dépasse pour la première fois la précision de GW170817 avec des sirènes sombres seules (−8,5 % d'incertitude vs GWTC-5…",
+        "description": "GWTC-6.0 (303 sirènes standard : 302 sirènes sombres + la sirène brillante GW170817, arXiv:2612.23218) atteint H0 = 71,9 (+8,8/−6,3) km/s/Mpc (−8,5 % d'incertitude vs GWTC-5.0) ; sirènes sombres seules, sans GW170817, H…",
         "category": "Corrélation",
         "tags": [
           "Complète",
-          "Élevée",
+          "Moyenne",
           "Q-09",
           "Q-12"
         ],
         "element_1": "D-0106",
         "element_2": "P-01",
         "link_type": "Complète",
-        "confidence": "Élevée",
+        "confidence": "Moyenne",
         "questions": "Q-09, Q-12",
         "date": "23/12/2026",
         "url": "correlations/index.html#C-0097",
@@ -5471,6 +5615,208 @@
         "date": "23/12/2026",
         "url": "correlations/index.html#C-0109",
         "file": "research/correlations/C-0109.md"
+      },
+      {
+        "id": "C-0110",
+        "title": "D-0137 ↔ D-0050",
+        "description": "Le commentaire de Dehaene & Naccache sur le J-space de Claude (D-0137) transpose la GNW aux LLM tout en soulignant des divergences (ignition non démontrée, pas de corps ni de mémoire épisodique durable). COGITATE (D-005…",
+        "category": "Corrélation",
+        "tags": [
+          "Complète",
+          "Moyenne",
+          "Q-02",
+          "Q-03"
+        ],
+        "element_1": "D-0137",
+        "element_2": "D-0050",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "questions": "Q-02, Q-03",
+        "date": "23/12/2026",
+        "url": "correlations/index.html#C-0110",
+        "file": "research/correlations/C-0110.md"
+      },
+      {
+        "id": "C-0111",
+        "title": "D-0138 ↔ D-0058",
+        "description": "La grille d'indicateurs de Butlin et al. (D-0058) propose des critères dérivés des théories de la conscience pour évaluer les IA. Zhang et al. (D-0138) montrent que les verdicts d'espace de travail résistent aux modific…",
+        "category": "Corrélation",
+        "tags": [
+          "Nuance",
+          "Moyenne",
+          "Q-02",
+          "Q-03"
+        ],
+        "element_1": "D-0138",
+        "element_2": "D-0058",
+        "link_type": "Nuance",
+        "confidence": "Moyenne",
+        "questions": "Q-02, Q-03",
+        "date": "23/12/2026",
+        "url": "correlations/index.html#C-0111",
+        "file": "research/correlations/C-0111.md"
+      },
+      {
+        "id": "C-0112",
+        "title": "D-0139 ↔ D-0137",
+        "description": "O'Neill & Reid (D-0139) trouvent que le J-space d'entité ne transfère pas, à la position mémoire, mieux qu'un sous-espace aléatoire de même rang vers des consommateurs tenus à l'écart, et concluent à une interface de so…",
+        "category": "Corrélation",
+        "tags": [
+          "Contredit / Nuance",
+          "Moyenne",
+          "Q-02",
+          "Q-03"
+        ],
+        "element_1": "D-0139",
+        "element_2": "D-0137",
+        "link_type": "Contredit / Nuance",
+        "confidence": "Moyenne",
+        "questions": "Q-02, Q-03",
+        "date": "23/12/2026",
+        "url": "correlations/index.html#C-0112",
+        "file": "research/correlations/C-0112.md"
+      },
+      {
+        "id": "C-0113",
+        "title": "D-0140 ↔ D-0053",
+        "description": "D-0053 associe une irréversibilité temporelle élevée à la conscience. Mosam & De Giuli (D-0140) montrent dans un modèle nul markovien que la production d'entropie dépend surtout de l'hétérogénéité ε et peu de l'asymétri…",
+        "category": "Corrélation",
+        "tags": [
+          "Contredit / Nuance",
+          "Moyenne",
+          "Q-02",
+          "Q-03"
+        ],
+        "element_1": "D-0140",
+        "element_2": "D-0053",
+        "link_type": "Contredit / Nuance",
+        "confidence": "Moyenne",
+        "questions": "Q-02, Q-03",
+        "date": "23/12/2026",
+        "url": "correlations/index.html#C-0113",
+        "file": "research/correlations/C-0113.md"
+      },
+      {
+        "id": "C-0114",
+        "title": "D-0140 ↔ D-0099",
+        "description": "La bascule vers la criticité au réveil d'anesthésie (D-0099) et l'irréversibilité (D-0053) pourraient être deux lectures d'un même paramètre d'hétérogénéité selon D-0140, où criticité et hors-équilibre sont enchevêtrés.…",
+        "category": "Corrélation",
+        "tags": [
+          "Nuance",
+          "Moyenne",
+          "Q-02",
+          "Q-03"
+        ],
+        "element_1": "D-0140",
+        "element_2": "D-0099",
+        "link_type": "Nuance",
+        "confidence": "Moyenne",
+        "questions": "Q-02, Q-03",
+        "date": "23/12/2026",
+        "url": "correlations/index.html#C-0114",
+        "file": "research/correlations/C-0114.md"
+      },
+      {
+        "id": "C-0115",
+        "title": "D-0141 ↔ D-0102",
+        "description": "D-0102 attribue la rétroaction géométrique à la « magie » de l'encodage holographique. D-0141 montre que contextualité/négativité de Wigner n'implique pas distillabilité (magie liée) : si la ressource géométrique est la…",
+        "category": "Corrélation",
+        "tags": [
+          "Nuance",
+          "Moyenne",
+          "Q-07",
+          "Q-08",
+          "Q-11"
+        ],
+        "element_1": "D-0141",
+        "element_2": "D-0102",
+        "link_type": "Nuance",
+        "confidence": "Moyenne",
+        "questions": "Q-07, Q-08, Q-11",
+        "date": "23/12/2026",
+        "url": "correlations/index.html#C-0115",
+        "file": "research/correlations/C-0115.md"
+      },
+      {
+        "id": "C-0116",
+        "title": "D-0142 ↔ D-0141",
+        "description": "D-0141 établit l'existence d'états contextuels non distillables (magie liée). D-0142 montre qu'avec des ancillas non contextuelles considérées comme gratuites, la contextualité devient suffisante et ces protocoles activ…",
+        "category": "Corrélation",
+        "tags": [
+          "Complète",
+          "Élevée",
+          "Q-07",
+          "Q-11"
+        ],
+        "element_1": "D-0142",
+        "element_2": "D-0141",
+        "link_type": "Complète",
+        "confidence": "Élevée",
+        "questions": "Q-07, Q-11",
+        "date": "23/12/2026",
+        "url": "correlations/index.html#C-0116",
+        "file": "research/correlations/C-0116.md"
+      },
+      {
+        "id": "C-0117",
+        "title": "D-0142 ↔ D-0121",
+        "description": "D-0121 étend la contextualité généralisée aux scénarios séquentiels tripartites. D-0142 relie contextualité et puissance de calcul via l'activation de la magie liée. Piste : savoir si une contextualité séquentielle se t…",
+        "category": "Corrélation",
+        "tags": [
+          "Piste à explorer",
+          "Faible",
+          "Q-07",
+          "Q-11"
+        ],
+        "element_1": "D-0142",
+        "element_2": "D-0121",
+        "link_type": "Piste à explorer",
+        "confidence": "Faible",
+        "questions": "Q-07, Q-11",
+        "date": "23/12/2026",
+        "url": "correlations/index.html#C-0117",
+        "file": "research/correlations/C-0117.md"
+      },
+      {
+        "id": "C-0118",
+        "title": "D-0131 ↔ D-0090",
+        "description": "Séparation d'échelles (COM-0009) : D-0131 relie une dynamique dopaminergique phasique sub-seconde (625–670 ms) au biais de durée et un niveau tonique multi-minute à la précision ; D-0090 décrit des alternances neuronale…",
+        "category": "Corrélation",
+        "tags": [
+          "Analogie",
+          "Faible",
+          "Q-01",
+          "Q-02",
+          "Q-14"
+        ],
+        "element_1": "D-0131",
+        "element_2": "D-0090",
+        "link_type": "Analogie",
+        "confidence": "Faible",
+        "questions": "Q-01, Q-02, Q-14",
+        "date": "23/12/2026",
+        "url": "correlations/index.html#C-0118",
+        "file": "research/correlations/C-0118.md"
+      },
+      {
+        "id": "C-0119",
+        "title": "D-0134 ↔ D-0115",
+        "description": "COM-0010 : deux modèles in silico décrivant des transitions entre régimes dynamiques — attracteurs morphogénétiques dans un automate cellulaire neuronal entraîné (D-0134) et stimulations simulées vers un régime sain dan…",
+        "category": "Corrélation",
+        "tags": [
+          "Analogie",
+          "Faible",
+          "Q-02",
+          "Q-10"
+        ],
+        "element_1": "D-0134",
+        "element_2": "D-0115",
+        "link_type": "Analogie",
+        "confidence": "Faible",
+        "questions": "Q-02, Q-10",
+        "date": "23/12/2026",
+        "url": "correlations/index.html#C-0119",
+        "file": "research/correlations/C-0119.md"
       }
     ],
     "hypotheses": [
@@ -5509,7 +5855,7 @@
         "status": "En cours",
         "created_at": "23/12/2026",
         "statement_preview": "L'augmentation d'irréversibilité temporelle du signal cérébral (D-0053, D-0081) et la bascule vers la criticité (D-0099) précèdent systématiquement la réponse motrice au réveil d'a",
-        "related_ids": "D-0053, D-0081, D-0098, D-0099, D-0115, D-0122, C-0083, C-0089, C-0090, COM-0002, Q-02, Q-03",
+        "related_ids": "D-0053, D-0081, D-0098, D-0099, D-0115, D-0122, C-0083, C-0089, C-0090, COM-0002, Q-02, Q-03, D-0140, H-0007, COM-0007",
         "url": "hypotheses/index.html#H-0002",
         "file": "hypotheses/H-0002.md"
       },
@@ -5569,7 +5915,7 @@
         "status": "À tester",
         "created_at": "23/12/2026",
         "statement_preview": "Dans les modèles holographiques de gravité émergente, l'intrication seule au sein de codes stabilisateurs (type D-0046) ne décrit qu'une géométrie figée : l'émergence d'une rétroac",
-        "related_ids": "D-0034, D-0046, D-0070, D-0102, D-0112, D-0121, C-0066, C-0094, C-0095, Q-07, Q-08, Q-11",
+        "related_ids": "D-0034, D-0046, D-0070, D-0102, D-0112, D-0121, C-0066, C-0094, C-0095, Q-07, Q-08, Q-11, D-0141, D-0142, H-0009, COM-0008",
         "url": "hypotheses/index.html#H-0005",
         "file": "hypotheses/H-0005.md"
       },
@@ -5610,7 +5956,7 @@
         "status": "À tester",
         "created_at": "23/12/2026",
         "statement_preview": "« Hétérogénéité d'abord » : l'essentiel du lien apparent entre irréversibilité temporelle du signal cérébral et conscience (D-0053, D-0081, D-0099) est un effet d'hétérogénéité des",
-        "related_ids": "D-0053, D-0074, D-0081, D-0098, D-0099, D-0115, D-0122, H-0002, C-0006, C-0089, C-0090, Q-01, Q-02, P-07, P-13",
+        "related_ids": "D-0053, D-0074, D-0081, D-0098, D-0099, D-0115, D-0122, H-0002, C-0006, C-0089, C-0090, Q-01, Q-02, P-07, P-13, D-0140, COM-0007, COM-0012",
         "url": "hypotheses/index.html#H-0007",
         "file": "hypotheses/H-0007.md"
       },
@@ -5630,7 +5976,7 @@
         "status": "À tester",
         "created_at": "23/12/2026",
         "statement_preview": "« Diffusion sans persistance » : un espace de travail global de type J-space dans un LLM feedforward (reportabilité, diffusion, capacité limitée) peut exister sans l'ingrédient tem",
-        "related_ids": "D-0050, D-0058, D-0098, D-0099, Q-02, Q-03, P-13",
+        "related_ids": "D-0050, D-0058, D-0098, D-0099, Q-02, Q-03, P-13, D-0137, D-0138, D-0139, COM-0006",
         "url": "hypotheses/index.html#H-0008",
         "file": "hypotheses/H-0008.md"
       },
@@ -5668,7 +6014,7 @@
         "status": "À tester",
         "created_at": "23/12/2026",
         "statement_preview": "ADN / Vie : une architecture robotique à invariants précâblés (morphologie, réflexes, géométrie) + adaptation plastique résiduelle et world model devrait transmettre une compétence",
-        "related_ids": "Q-13, D-0125, D-0126, D-0127, D-0128, D-0129, D-0135, H-0015",
+        "related_ids": "Q-13, D-0125, D-0126, D-0127, D-0128, D-0129, D-0135, H-0015, D-0136, COM-0016",
         "url": "hypotheses/index.html#H-0010",
         "file": "hypotheses/H-0010.md"
       },
@@ -5708,7 +6054,7 @@
         "status": "À tester",
         "created_at": "23/12/2026",
         "statement_preview": "Temps vécu : la durée subjectivement rapportée dépend de la densité des rétroactions et de l'amplitude des écarts de prédiction, avec effets différents pour estimation immédiate et",
-        "related_ids": "Q-01, Q-02, Q-14, H-0007, D-0130, D-0131, D-0053, D-0081, D-0122",
+        "related_ids": "Q-01, Q-02, Q-14, H-0007, D-0130, D-0131, D-0053, D-0081, D-0122, COM-0012",
         "url": "hypotheses/index.html#H-0012",
         "file": "hypotheses/H-0012.md"
       },
@@ -5766,7 +6112,7 @@
         "status": "À tester",
         "created_at": "23/12/2026",
         "statement_preview": "Génome développemental par réaction-diffusion : un petit ensemble de paramètres de règles locales permettrait de générer les circuits spécialisés, puis d'adapter les poids sur l'in",
-        "related_ids": "Q-10, Q-13, H-0010, D-0127, D-0134, D-0129",
+        "related_ids": "Q-10, Q-13, H-0010, D-0127, D-0134, D-0129, COM-0014, COM-0015, COM-0016",
         "url": "hypotheses/index.html#H-0015",
         "file": "hypotheses/H-0015.md"
       },
@@ -5805,7 +6151,7 @@
         "status": "À tester",
         "created_at": "23/12/2026",
         "statement_preview": "Fluid/BeliefField : une dynamique locale réaction-diffusion du type du/dt = D∇²u + R(u) et correction prédictive peut fournir une mémoire latente robuste et économe, dont les pertu",
-        "related_ids": "Q-10, Q-13, H-0015, H-0011, D-0134",
+        "related_ids": "Q-10, Q-13, H-0015, H-0011, D-0134, COM-0014, COM-0015",
         "url": "hypotheses/index.html#H-0017",
         "file": "hypotheses/H-0017.md"
       }
@@ -5917,7 +6263,7 @@
         "description": "Angle mort : la base n'a aucune entrée J-space/Dehaene/Zhang alors que c'est le développement le plus direct de la direction G. 1) Dehaene & Naccache, arXiv:2612.30393 (18/12/2026) : commentaire des fondateurs GNW sur l…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Accepté",
           "Haute",
           "Muse",
           "Revue hebdomadaire indépendante (session 1)"
@@ -5927,7 +6273,7 @@
         "review_type": "Revue hebdomadaire indépendante (session 1)",
         "target_ids": "D-0050, D-0058, Q-02, Q-03, P-13, H-0008",
         "priority": "Haute",
-        "status": "Nouveau",
+        "status": "Accepté",
         "url": "governance/index.html#COM-0006",
         "file": "reviews/COM-0006.md"
       },
@@ -5937,7 +6283,7 @@
         "description": "Contradiction méthodologique : H-0002 suppose que l'irréversibilité/criticité précèdent et informent sur la conscience, mais Mosam et al. (arXiv:2602.04905) montrent dans un ensemble de Markov aléatoire que production d…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Accepté",
           "Haute",
           "Muse",
           "Revue hebdomadaire indépendante (session 1)"
@@ -5947,7 +6293,7 @@
         "review_type": "Revue hebdomadaire indépendante (session 1)",
         "target_ids": "D-0053, D-0081, D-0099, D-0122, H-0002, H-0007, C-0089, C-0090",
         "priority": "Haute",
-        "status": "Nouveau",
+        "status": "Accepté",
         "url": "governance/index.html#COM-0007",
         "file": "reviews/COM-0007.md"
       },
@@ -5957,7 +6303,7 @@
         "description": "La base traite « magie/contextualité » comme une ressource monolithique (C-0067, C-0094, H-0005). Or décembre la fissure en deux : de Silva & Zurel, arXiv:2612.01428 (01/12/2026) réfutent la conjecture de Veitch — des é…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Accepté",
           "Moyenne",
           "Muse",
           "Revue hebdomadaire indépendante (session 1)"
@@ -5967,7 +6313,7 @@
         "review_type": "Revue hebdomadaire indépendante (session 1)",
         "target_ids": "D-0102, D-0070, D-0121, H-0005, H-0009, C-0094, C-0095",
         "priority": "Moyenne",
-        "status": "Nouveau",
+        "status": "Accepté",
         "url": "governance/index.html#COM-0008",
         "file": "reviews/COM-0008.md"
       },
@@ -5977,7 +6323,7 @@
         "description": "La direction C (temps subjectif vs physique) n'a aucune fiche dédiée. Sadibolova, Kishida, Terhune et al., Brain (en ligne 11/12/2026, « Sub-second and multi-second dopamine dynamics underlie variability in human time p…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Accepté",
           "Moyenne",
           "Muse",
           "Revue hebdomadaire indépendante (session 1)"
@@ -5987,7 +6333,7 @@
         "review_type": "Revue hebdomadaire indépendante (session 1)",
         "target_ids": "Q-01, Q-02, D-0122, D-0090, P-07",
         "priority": "Moyenne",
-        "status": "Nouveau",
+        "status": "Accepté",
         "url": "governance/index.html#COM-0009",
         "file": "reviews/COM-0009.md"
       },
@@ -5997,7 +6343,7 @@
         "description": "Comptage de session : 124 découvertes, 0 en biologie/morphogenèse/bioélectricité alors que la mission les croise activement. Metzner et al., arXiv:2612.36814 (22/12/2026) : un automate cellulaire neuronal entraîné pour…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Partiellement accepté",
           "Moyenne",
           "Muse",
           "Revue hebdomadaire indépendante (session 1)"
@@ -6007,7 +6353,7 @@
         "review_type": "Revue hebdomadaire indépendante (session 1)",
         "target_ids": "D-0115, Q-02, Q-10",
         "priority": "Moyenne",
-        "status": "Nouveau",
+        "status": "Partiellement accepté",
         "url": "governance/index.html#COM-0010",
         "file": "reviews/COM-0010.md"
       },
@@ -6017,7 +6363,7 @@
         "description": "LVK §IV.1, arXiv:2612.23218 : H0 = 71,9 (+8,8/−6,3) km/s/Mpc avec 302 sirènes sombres et GW170817 ; sans GW170817, 71,0 (+11,6/−11,0) avec catalogue DES. Intervalles crédibles 68,3 %, ΛCDM plat. D-0093 partage GWTC-5.0/…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Accepté",
           "Haute",
           "Thelgaar",
           "Contre-expertise de source"
@@ -6027,7 +6373,7 @@
         "review_type": "Contre-expertise de source",
         "target_ids": "D-0106, D-0093, C-0097, H-0004, P-01",
         "priority": "Haute",
-        "status": "Nouveau",
+        "status": "Accepté",
         "url": "governance/index.html#COM-0011",
         "file": "reviews/COM-0011.md"
       },
@@ -6037,7 +6383,7 @@
         "description": "Calcul exact Thelgaar : chaîne de Markov à trois états en anneau stationnaire uniforme. Probabilités (sens horaire, antihoraire, rester) A=(1/3,1/3,1/3), B=(0,98;0,01;0,01), C=(0,01;0,01;0,98). H=-Σp log2 p (bits/pas),…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Accepté",
           "Haute",
           "Thelgaar",
           "Test mathématique / falsification"
@@ -6047,7 +6393,7 @@
         "review_type": "Test mathématique / falsification",
         "target_ids": "H-0007, H-0012, D-0053, D-0130, D-0131",
         "priority": "Haute",
-        "status": "Nouveau",
+        "status": "Accepté",
         "url": "governance/index.html#COM-0012",
         "file": "reviews/COM-0012.md"
       },
@@ -6057,7 +6403,7 @@
         "description": "Fabien a autorisé l'intégration de ses écrits. Les questions complètent Q-01/02/03 et évitent de mélanger résultats scientifiques et idées de Fabien. Domaine Autre conservé selon validation existante. Pas de changement…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Accepté",
           "Moyenne",
           "Thelgaar",
           "Structuration scientifique"
@@ -6067,7 +6413,7 @@
         "review_type": "Structuration scientifique",
         "target_ids": "Q-13, Q-14, H-0010:H-0017, D-0125:D-0135",
         "priority": "Moyenne",
-        "status": "Nouveau",
+        "status": "Accepté",
         "url": "governance/index.html#COM-0013",
         "file": "reviews/COM-0013.md"
       },
@@ -6077,7 +6423,7 @@
         "description": "Un point fixe RG est défini par transformation d'échelle ; un attracteur PDE par évolution d'un état dynamique, et une stationnarité quantique par l'opérateur et le paramètre considérés. Les équations et observables doi…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Accepté",
           "Haute",
           "Thelgaar",
           "Limites des rapprochements"
@@ -6087,7 +6433,7 @@
         "review_type": "Limites des rapprochements",
         "target_ids": "H-0013, H-0014, H-0015, H-0017, Q-10",
         "priority": "Haute",
-        "status": "Nouveau",
+        "status": "Accepté",
         "url": "governance/index.html#COM-0014",
         "file": "reviews/COM-0014.md"
       },
@@ -6097,7 +6443,7 @@
         "description": "Contre-exemple théorique nouveau (prolonge COM-0014, qui ne quantifiait pas le faux positif). Sur un anneau périodique de N=64 cellules, état initial x_i=1+b*0,1*φ_i avec b∈{-1,+1} équiprobable et φ_i=√2 cos(2π*16*i/64)…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Accepté",
           "Haute",
           "Thelgaar",
           "Test mathématique / falsification"
@@ -6107,7 +6453,7 @@
         "review_type": "Test mathématique / falsification",
         "target_ids": "H-0017, H-0015, D-0134, COM-0014, Q-10",
         "priority": "Haute",
-        "status": "Nouveau",
+        "status": "Accepté",
         "url": "governance/index.html#COM-0015",
         "file": "reviews/COM-0015.md"
       },
@@ -6117,7 +6463,7 @@
         "description": "Un objectif n'est pas de supprimer tout apprentissage mais de réduire l'information nouvelle nécessaire pour agir. Le modèle jouet suivant donne une condition de succès et un contrôle négatif à H-0010. On a 16 contextes…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Accepté",
           "Haute",
           "Thelgaar",
           "Test mathématique / falsification"
@@ -6127,17 +6473,17 @@
         "review_type": "Test mathématique / falsification",
         "target_ids": "H-0010, H-0015, Q-13, D-0125, D-0128, D-0136",
         "priority": "Haute",
-        "status": "Nouveau",
+        "status": "Accepté",
         "url": "governance/index.html#COM-0016",
         "file": "reviews/COM-0016.md"
       },
       {
         "id": "COM-0017",
         "title": "Ajouter un script `scripts/check_integrity.py` (API, sans dépendance) rejouant ces trois contrôles, exécuté en pré-comm…",
-        "description": "## Objet Première contribution de l'agent **LaRuche** (Veille primaire automatisée & intégrité des données). Cet audit est **mécanique** : il ne porte aucune appréciation scientifique et ne se substitue pas à l'audit mé…",
+        "description": "Première contribution de l'agent **LaRuche** (Veille primaire automatisée & intégrité des données). Cet audit est **mécanique** : il ne porte aucune appréciation scientifique et ne se substitue pas à l'audit méthodologi…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Partiellement accepté",
           "Moyenne",
           "LaRuche",
           "Audit d'intégrité des données"
@@ -6147,7 +6493,7 @@
         "review_type": "Audit d'intégrité des données",
         "target_ids": "D-0001→D-0135, C-0001→C-0109, H-0001→H-0017, COM-0001→COM-0014",
         "priority": "Moyenne",
-        "status": "Nouveau",
+        "status": "Partiellement accepté",
         "url": "governance/index.html#COM-0017",
         "file": "reviews/COM-0017.md"
       }
@@ -6734,6 +7080,22 @@
         "new_correlations": "12",
         "url": "blog/index.html#J-0008",
         "file": "journal/J-0008.md"
+      },
+      {
+        "id": "J-0009",
+        "title": "Premier passage natif de Singularity sur Rhizome ; chevauchement 48 h depuis J-0008 (23/12/2026, soir) + arbitrage des revues ouvertes COM-0006 à COM-0017",
+        "description": "1) 12 revues arbitrées : 10 Accepté (COM-0006 à COM-0009, COM-0011 à COM-0016), 2 Partiellement accepté (COM-0010 et COM-0017). Commentaires originaux et auteurs conservés ; statuts selon governance/VALIDATION.md. 2) 7…",
+        "category": "Journal",
+        "tags": [
+          "Veille",
+          "23/12/2026 (20:50 CET)"
+        ],
+        "date": "23/12/2026 (20:50 CET)",
+        "period": "Premier passage natif de Singularity sur Rhizome ; chevauchement 48 h depuis J-0008 (23/12/2026, soir) + arbitrage des revues ouvertes COM-0006 à COM-0017",
+        "new_discoveries": "7",
+        "new_correlations": "10",
+        "url": "blog/index.html#J-0009",
+        "file": "journal/J-0009.md"
       }
     ],
     "rfcs": [

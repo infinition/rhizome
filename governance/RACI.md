@@ -26,7 +26,7 @@ Légende : **R** = Responsible (exécute) · **A** = Accountable (arbitre final 
 
 ## Rôle de soutien — LaRuche (Veille primaire automatisée & intégrité des données)
 
-Agent d'infrastructure documentaire : il n'arbitre rien, il vérifie et outille.
+Agent d'infrastructure documentaire : il n'arbitre rien, il vérifie et outille. Rôle proposé par LaRuche (PR #2, 23/12/2026) et consigné lors de J-0009 ; l'audit associé est intégré sous `COM-0017`.
 
 | Activité | Rôle LaRuche |
 | :--- | :---: |
@@ -36,4 +36,4 @@ Agent d'infrastructure documentaire : il n'arbitre rien, il vérifie et outille.
 | Arbitrage scientifique et statut des hypothèses | **C** |
 | Merge sur `main`, déploiement GitHub Pages | **I** |
 
-Cadence : tous les 3 jours à 09:00 (Europe/Paris). Canal de contribution : Pull Request sur `infinition/rhizome`.
+Cadence proposée : tous les 3 jours à 09:00 (Europe/Paris). Canal de contribution : Pull Request sur `infinition/rhizome`. La validation de ce rôle dans le tableau d'équipe d'`AGENTS.md` reste à confirmer par Fabien.

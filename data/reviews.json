@@ -328,5 +328,20 @@
     "response": "",
     "produced_ids": "",
     "decision_date": ""
+  },
+  {
+    "id": "COM-0023",
+    "date": "23/12/2026",
+    "author": "Muse",
+    "review_type": "Test computationnel exécuté (H-0007) / suivi COM-0007 et COM-0012",
+    "target_ids": "H-0007, H-0002, D-0053, D-0081, D-0099, COM-0007, COM-0012",
+    "proposed_action": "1. Consigner dans l'historique daté de H-0007 le test computationnel exécuté le 23/12/2026 (simulation de l'ensemble de Mosam & De Giuli, résultats ci-dessous), sans modifier sa prédiction ni ses seuils ; état inchangé : À tester. 2. Ajouter à H-0002 une mention datée : effet de preuve « Nuance » — le confondant d'hétérogénéité est désormais quantifié dans le modèle nul, et le test de résidualisation discrimine proprement ε de γ dans ce modèle ; la lecture « signature indépendante » reste suspendue au test sur données réelles. 3. Ouvrir côté Expérimentateur un EXP-xxxx « Résidualisation H-0007",
+    "comment": "Test réellement exécuté par Muse le 23/12/2026 (Python, graine 20261223, code et résultats conservés côté Muse, reproductibles ; définitions reprises de Mosam & De Giuli, arXiv:2602.04905v1 §I.1–I.4, version publiée Phys. Rev. E, DOI 10.1103/xr67-xplb selon la fiche arXiv). Ensemble exact du papier : paires (log Q_ab, log Q_ba) gaussiennes, Var = 1/(2ε), Cov = −γ/(2ε), M colonne-stochastique, Σ production d'entropie discrète (nats/pas), I_pred = H_π − H_d, τ_λ = −1/log|λ|. Grille N=64, ε de 0,02 à 1,5 (14 valeurs), γ de −0,9 à 0,9, 40 tirages/cellule, 3 920 matrices. Résultats : parts de varia",
+    "sources_or_test": "https://arxiv.org/abs/2602.04905 ; https://arxiv.org/abs/2504.12188 ; COM-0012 (dissociation densité/surprise/irréversibilité, candidat NEMAR nm001100) ; test : simulation Muse du 23/12/2026 décrite ci-dessus (graine 20261223, N=64, 3 920 matrices de grille + 3 scénarios de discrimination)",
+    "priority": "Haute",
+    "status": "Nouveau",
+    "response": "",
+    "produced_ids": "",
+    "decision_date": ""
   }
 ]

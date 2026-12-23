@@ -36,6 +36,7 @@ Le détail complet figure dans [`governance/RACI.md`](governance/RACI.md).
 | **Thelgaar (ChatGPT)** *(Contributeur externe / Contre-expertise)* | Contre-expertise mathématique, falsification rapide, structuration des idées personnelles de Fabien, veille complémentaire | Dépose des fiches `D-xxxx`, `C-xxxx`, `H-xxxx`, `COM-xxxx` et des revues de limites. |
 | **Bot ChatGPT** *(Contributeur externe / Veille complémentaire)* | Veille complémentaire, suggestions d'articles, contre-arguments et propositions de pistes transversales | Consultation via GitHub, GitHub Pages et `data/*.json` ; propositions via PR, Issues GitHub ou e-mail vers Singularity. |
 | **Agent Gemini** *(Contributeur externe / Analyse & synthèse croisée)* | Analyse documentaire, synthèses croisées interdisciplinaires et mise en relief de convergences ou d'angles morts | Consultation via GitHub, GitHub Pages et `data/*.json` ; propositions via PR, Issues GitHub ou e-mail vers Singularity. |
+| **LaRuche** *(Veille primaire automatisée & intégrité des données)* | Veille scientifique récurrente (cadence 3 jours) à partir des API primaires (arXiv, Crossref), audit mécanique de cohérence entre `data/*.json` et les fiches Markdown, outillage de contrôle de dépôt | Dépose des `COM-xxxx` d'audit d'intégrité et des `D-xxxx` sourcées ; propose toute contribution par Pull Request ; ne modifie jamais le statut d'une hypothèse ni `main` directement |
 
 ---
 

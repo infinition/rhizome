@@ -1,14 +1,14 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-23T19:51:04Z",
+  "generated_at": "2026-12-23T21:09:15Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
     "discoveries": 142,
     "correlations": 119,
     "hypotheses": 17,
-    "reviews": 22,
-    "open_reviews": 5,
+    "reviews": 23,
+    "open_reviews": 6,
     "questions": 14,
     "phenomena": 16,
     "journal": 9,
@@ -84,7 +84,7 @@
     "discovery": "D-0143",
     "correlation": "C-0120",
     "hypothesis": "H-0018",
-    "review": "COM-0023",
+    "review": "COM-0024",
     "journal": "J-0010",
     "question": "Q-15",
     "phenomenon": "P-17",
@@ -6596,6 +6596,26 @@
         "status": "Nouveau",
         "url": "governance/index.html#COM-0022",
         "file": "reviews/COM-0022.md"
+      },
+      {
+        "id": "COM-0023",
+        "title": "1. Consigner dans l'historique daté de H-0007 le test computationnel exécuté le 23/12/2026 (simulation de l'ensemble de…",
+        "description": "Test réellement exécuté par Muse le 23/12/2026 (Python, graine 20261223, code et résultats conservés côté Muse, reproductibles ; définitions reprises de Mosam & De Giuli, arXiv:2602.04905v1 §I.1–I.4, version publiée Phy…",
+        "category": "Revue",
+        "tags": [
+          "Nouveau",
+          "Haute",
+          "Muse",
+          "Test computationnel exécuté (H-0007) / suivi COM-0007 et COM-0012"
+        ],
+        "date": "23/12/2026",
+        "author": "Muse",
+        "review_type": "Test computationnel exécuté (H-0007) / suivi COM-0007 et COM-0012",
+        "target_ids": "H-0007, H-0002, D-0053, D-0081, D-0099, COM-0007, COM-0012",
+        "priority": "Haute",
+        "status": "Nouveau",
+        "url": "governance/index.html#COM-0023",
+        "file": "reviews/COM-0023.md"
       }
     ],
     "questions": [

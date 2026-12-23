@@ -1,33 +1,191 @@
 #!/usr/bin/env python3
-"""Generate the static scientific portal & blog for Rhizome into site/."""
+"""Generate the static scientific portal & blog (v2) for Rhizome into site/."""
 import html
 import json
+import posixpath
 import re
 import shutil
+import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 SITE = ROOT / "site"
+ASSETS_SRC = ROOT / "scripts" / "site_assets"
+REPO_BLOB_BASE = "https://github.com/infinition/rhizome/blob/main/"
+SITE_BASE = "https://infinition.github.io/rhizome/"
+
+ID_TOKEN_RE = re.compile(
+    r"\b(D-\d{4}|C-\d{4}|H-\d{4}|COM-\d{4}|Q-\d{2}|P-\d{2}|J-\d{4}|R-\d{4}(?:-[A-Z0-9]+)?|RFC-\d{4}|EXP-\d{4})\b"
+)
+
+NAV = [
+    ("home", "Accueil", "index.html"),
+    ("blog", "Blog & Récaps", "blog/index.html"),
+    ("discoveries", "Découvertes", "discoveries/index.html"),
+    ("correlations", "Corrélations", "correlations/index.html"),
+    ("graph", "Graphe", "graph/index.html"),
+    ("hypotheses", "Hypothèses", "hypotheses/index.html"),
+    ("questions", "Questions", "questions/index.html"),
+    ("phenomena", "Phénomènes", "phenomena/index.html"),
+    ("experiments", "Expériences", "experiments/index.html"),
+    ("brainstorm", "Brainstorm", "brainstorm/index.html"),
+    ("governance", "Gouvernance", "governance/index.html"),
+]
+
 
 def load_json(name: str, default):
     p = DATA / name
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
 
+
 def esc(s) -> str:
     return html.escape(str(s or ""), quote=True)
 
-def linkify_urls(text: str) -> str:
-    s = esc(text)
-    def repl(m):
-        url = m.group(0)
-        return f'<a href="{url}" target="_blank" rel="noopener noreferrer">{url}</a>'
-    return re.sub(r"https?://[^\s<>&\)\]]+", repl, s)
 
-def md_to_html(md_text: str) -> str:
-    """Minimal, clean Markdown-to-HTML renderer (headings, tables, lists, code, blockquotes, links, bold/code)."""
-    # Strip YAML frontmatter
+def norm_search(s: str) -> str:
+    d = unicodedata.normalize("NFD", str(s or ""))
+    return "".join(ch for ch in d if unicodedata.category(ch) != "Mn").lower()
+
+
+def clean_excerpt(text: str, max_len: int = 200) -> str:
+    s = re.sub(r"\s+", " ", str(text or "")).strip()
+    if len(s) <= max_len:
+        return s
+    return s[: max_len - 1].rstrip() + "…"
+
+
+def id_to_rel_url(rid: str) -> str:
+    u = str(rid or "").strip().upper()
+    if u.startswith("D-"):
+        return f"discoveries/index.html#{u}"
+    if u.startswith("C-"):
+        return f"correlations/index.html#{u}"
+    if u.startswith("H-"):
+        return f"hypotheses/index.html#{u}"
+    if u.startswith("COM-"):
+        return f"governance/index.html#{u}"
+    if u.startswith("Q-"):
+        return f"questions/index.html#{u}"
+    if u.startswith("P-"):
+        return f"phenomena/index.html#{u}"
+    if u.startswith("J-") or u.startswith("R-"):
+        return f"blog/index.html#{u}"
+    if u.startswith("RFC-"):
+        return f"brainstorm/index.html#{u}"
+    if u.startswith("EXP-"):
+        return f"experiments/index.html#{u}"
+    return ""
+
+
+def badge_cls(status: str) -> str:
+    s = norm_search(status)
+    if any(k in s for k in ("confirme", "etayee", "accepte", "envoye", "replique", "elevee", "fort")):
+        return "good"
+    if any(k in s for k in ("conteste", "refutee", "ecartee", "fragilisee", "rejete", "faible")):
+        return "bad"
+    if any(k in s for k in ("en cours", "nouveau", "speculatif", "tester", "moyen", "ouvert")):
+        return "warn"
+    return ""
+
+
+def linkify_urls_and_ids(text: str, valid_ids: set[str], prefix: str) -> str:
+    """Escape text, then linkify HTTP(S) URLs and known Rhizome IDs safely."""
+    raw = str(text or "")
+    parts = re.split(r"(https?://[^\s<>&\)\]]+)", raw)
+    out = []
+    for i, part in enumerate(parts):
+        if i % 2 == 1:
+            u = esc(part)
+            out.append(f'<a href="{u}" target="_blank" rel="noopener noreferrer">{u}</a>')
+        else:
+            escaped = esc(part)
+            def repl_id(m):
+                rid = m.group(1)
+                if rid in valid_ids:
+                    rel = id_to_rel_url(rid)
+                    if rel:
+                        return f'<a class="inline-id" href="{prefix}{rel}">{rid}</a>'
+                return rid
+            out.append(ID_TOKEN_RE.sub(repl_id, escaped))
+    return "".join(out)
+
+
+def render_id_badge(rid: str, valid_ids: set[str], prefix: str) -> str:
+    u = str(rid or "").strip()
+    if not u:
+        return ""
+    if u.upper() in valid_ids:
+        rel = id_to_rel_url(u.upper())
+        if rel:
+            return f'<a class="badge id id-link" href="{prefix}{rel}">{esc(u.upper())}</a>'
+    return f'<span class="badge muted">{esc(u)}</span>'
+
+
+def render_related_chips(text: str, valid_ids: set[str], prefix: str) -> str:
+    raw = str(text or "").strip()
+    if not raw or raw in ("—", "-"):
+        return ""
+    tokens = [t.strip() for t in re.split(r"[,;]+", raw) if t.strip()]
+    if not tokens:
+        return ""
+    chips = []
+    for tok in tokens:
+        if tok.upper() in valid_ids:
+            chips.append(render_id_badge(tok.upper(), valid_ids, prefix))
+        elif ID_TOKEN_RE.search(tok):
+            chips.append(f'<span class="badge muted">{linkify_urls_and_ids(tok, valid_ids, prefix)}</span>')
+        else:
+            chips.append(f'<span class="badge muted">{esc(tok)}</span>')
+    return '<span class="related-chips">' + "".join(chips) + "</span>"
+
+
+def render_tags_row(tags: list[str]) -> str:
+    clean = []
+    seen = set()
+    for t in tags:
+        s = str(t or "").strip()
+        if not s or s in ("—", "-", "#REF!"):
+            continue
+        k = norm_search(s)
+        if k not in seen:
+            seen.add(k)
+            clean.append(s)
+    if not clean:
+        return ""
+    btns = "".join(
+        f'<button type="button" class="tag-btn" data-tag="{esc(t)}" title="Filtrer par {esc(t)}">#{esc(t)}</button>'
+        for t in clean
+    )
+    return f'<div class="tag-row" aria-label="Tags">{btns}</div>'
+
+
+def copy_btn(rid: str) -> str:
+    return (
+        f'<button type="button" class="copy-link" data-copy-id="{esc(rid)}" '
+        f'aria-label="Copier le lien direct vers {esc(rid)}" title="Copier le lien direct">#</button>'
+    )
+
+
+def rewrite_md_href(href: str, source_rel_dir: str) -> str:
+    """Rewrite relative .md repository links to GitHub blob URLs so no 404s occur on Pages."""
+    h = href.strip()
+    if h.startswith(("http://", "https://", "mailto:", "#")):
+        return h
+    path_part, _, frag = h.partition("#")
+    if path_part.endswith(".md"):
+        joined = posixpath.normpath(posixpath.join(source_rel_dir, path_part)) if source_rel_dir else posixpath.normpath(path_part)
+        joined = joined.lstrip("./")
+        url = REPO_BLOB_BASE + joined
+        if frag:
+            url += "#" + frag
+        return url
+    return h
+
+
+def md_to_html(md_text: str, source_rel_dir: str = "") -> str:
+    """Clean Markdown-to-HTML renderer with relative .md link rewriting."""
     if md_text.startswith("---"):
         parts = md_text.split("---", 2)
         if len(parts) >= 3:
@@ -40,13 +198,23 @@ def md_to_html(md_text: str) -> str:
     in_ol = False
     in_table = False
     table_rows = []
+    fence = chr(96) * 3
+    code_re = re.compile(r"\x60([^\x60]+)\x60")
 
     def inline_fmt(txt: str) -> str:
         t = esc(txt)
-        t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
+        t = code_re.sub(r"<code>\1</code>", t)
         t = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", t)
         t = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", t)
-        t = re.sub(r"\[([^\]]+)\]\(([^\)]+)\)", r'<a href="\2" target="_blank" rel="noopener noreferrer">\1</a>', t)
+
+        def repl_link(m):
+            label = m.group(1)
+            raw_href = html.unescape(m.group(2))
+            fixed = rewrite_md_href(raw_href, source_rel_dir)
+            ext = ' target="_blank" rel="noopener noreferrer"' if fixed.startswith(("http://", "https://")) else ""
+            return f'<a href="{esc(fixed)}"{ext}>{label}</a>'
+
+        t = re.sub(r"\[([^\]]+)\]\(([^\)]+)\)", repl_link, t)
         return t
 
     def flush_lists():
@@ -66,14 +234,19 @@ def md_to_html(md_text: str) -> str:
             out.append('<div class="table-wrap"><table>')
             header = table_rows[0]
             out.append("<thead><tr>" + "".join(f"<th>{inline_fmt(c)}</th>" for c in header) + "</tr></thead><tbody>")
-            for row in table_rows[2:] if len(table_rows) > 1 and all(set(c.strip()) <= set("-: ") for c in table_rows[1]) else table_rows[1:]:
+            body_rows = (
+                table_rows[2:]
+                if len(table_rows) > 1 and all(set(c.strip()) <= set("-: ") for c in table_rows[1])
+                else table_rows[1:]
+            )
+            for row in body_rows:
                 out.append("<tr>" + "".join(f"<td>{inline_fmt(c)}</td>" for c in row) + "</tr>")
             out.append("</tbody></table></div>")
         in_table = False
         table_rows = []
 
     for line in lines:
-        if line.strip().startswith("```"):
+        if line.strip().startswith(fence):
             flush_lists()
             flush_table()
             if not in_code:
@@ -110,7 +283,7 @@ def md_to_html(md_text: str) -> str:
         m = re.match(r"^(#{1,4})\s+(.*)$", stripped)
         if m:
             flush_lists()
-            lvl = len(m.group(1))
+            lvl = min(4, len(m.group(1)) + 1)
             out.append(f"<h{lvl}>{inline_fmt(m.group(2))}</h{lvl}>")
             continue
 
@@ -126,9 +299,7 @@ def md_to_html(md_text: str) -> str:
             if not in_ul:
                 out.append("<ul>")
                 in_ul = True
-            item = re.sub(r"^[-*]\s+", "", stripped)
-            item = item.replace("[x] ", "✓ ").replace("[ ] ", "☐ ")
-            out.append(f"<li>{inline_fmt(item)}</li>")
+            out.append(f"<li>{inline_fmt(re.sub(r'^[-*]\s+', '', stripped))}</li>")
             continue
 
         if re.match(r"^\d+\.\s+", stripped):
@@ -138,8 +309,7 @@ def md_to_html(md_text: str) -> str:
             if not in_ol:
                 out.append("<ol>")
                 in_ol = True
-            item = re.sub(r"^\d+\.\s+", "", stripped)
-            out.append(f"<li>{inline_fmt(item)}</li>")
+            out.append(f"<li>{inline_fmt(re.sub(r'^\d+\.\s+', '', stripped))}</li>")
             continue
 
         flush_lists()
@@ -151,255 +321,111 @@ def md_to_html(md_text: str) -> str:
         out.append("</code></pre>")
     return "\n".join(out)
 
-CSS = """
-:root {
-  --bg: #080d1a;
-  --bg-elev: #10182b;
-  --bg-card: #131d35;
-  --border: rgba(148, 163, 184, 0.16);
-  --text: #e6edf7;
-  --muted: #94a3b8;
-  --accent: #38bdf8;
-  --accent-2: #a78bfa;
-  --good: #34d399;
-  --warn: #fbbf24;
-  --bad: #f87171;
-  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-}
-[data-theme="light"] {
-  --bg: #f5f7fb;
-  --bg-elev: #ffffff;
-  --bg-card: #ffffff;
-  --border: rgba(15, 23, 42, 0.11);
-  --text: #0f172a;
-  --muted: #475569;
-  --accent: #0284c7;
-  --accent-2: #7c3aed;
-  --good: #059669;
-  --warn: #d97706;
-  --bad: #dc2626;
-  --shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
-}
-* { box-sizing: border-box; }
-html, body { margin: 0; padding: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-a { color: var(--accent); text-decoration: none; }
-a:hover { text-decoration: underline; }
-header.topbar {
-  position: sticky; top: 0; z-index: 50;
-  background: color-mix(in srgb, var(--bg-elev) 88%, transparent);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border);
-}
-.topbar-inner {
-  max-width: 1260px; margin: 0 auto; padding: 0.75rem 1.25rem;
-  display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
-}
-.brand { display: flex; align-items: center; gap: 0.55rem; font-weight: 700; font-size: 1.05rem; color: var(--text); letter-spacing: -0.01em; }
-.brand span.dot { width: 10px; height: 10px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), var(--accent-2)); display: inline-block; }
-nav.nav { display: flex; gap: 0.25rem; flex-wrap: wrap; align-items: center; }
-nav.nav a {
-  padding: 0.35rem 0.65rem; border-radius: 8px; font-size: 0.88rem; color: var(--muted); font-weight: 500;
-  transition: background 0.15s, color 0.15s;
-}
-nav.nav a:hover, nav.nav a.active { background: rgba(56, 189, 248, 0.12); color: var(--text); text-decoration: none; }
-.theme-btn {
-  border: 1px solid var(--border); background: var(--bg-card); color: var(--text);
-  border-radius: 8px; padding: 0.35rem 0.65rem; cursor: pointer; font-size: 0.85rem;
-}
-main.container { max-width: 1260px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
-.hero {
-  background: radial-gradient(circle at top right, rgba(56,189,248,0.16), transparent 50%),
-              radial-gradient(circle at bottom left, rgba(167,139,250,0.14), transparent 50%),
-              var(--bg-elev);
-  border: 1px solid var(--border); border-radius: 18px; padding: 2.25rem; box-shadow: var(--shadow); margin-bottom: 2rem;
-}
-.hero h1 { margin: 0 0 0.6rem; font-size: clamp(1.7rem, 3.2vw, 2.5rem); line-height: 1.15; letter-spacing: -0.02em; }
-.hero p.lead { margin: 0 0 1.25rem; color: var(--muted); max-width: 78ch; font-size: 1.03rem; }
-.cta-row { display: flex; gap: 0.7rem; flex-wrap: wrap; }
-.btn {
-  display: inline-flex; align-items: center; gap: 0.4rem;
-  padding: 0.55rem 1rem; border-radius: 10px; font-weight: 600; font-size: 0.9rem;
-  border: 1px solid var(--border); background: var(--bg-card); color: var(--text);
-}
-.btn.primary { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #06101f; border: none; }
-.btn:hover { text-decoration: none; opacity: 0.92; }
-.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.9rem; margin-bottom: 2rem; }
-.stat-card {
-  background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 1.1rem 1.2rem;
-}
-.stat-card .num { font-size: 1.85rem; font-weight: 800; letter-spacing: -0.03em; background: linear-gradient(135deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-.stat-card .lbl { font-size: 0.84rem; color: var(--muted); margin-top: 0.15rem; }
-.section-title { font-size: 1.35rem; margin: 2rem 0 1rem; letter-spacing: -0.01em; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; }
-.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1rem; }
-.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1rem; }
-.card {
-  background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 1.2rem 1.3rem;
-  display: flex; flex-direction: column; gap: 0.55rem;
-}
-.card h3 { margin: 0; font-size: 1.03rem; line-height: 1.35; }
-.card p { margin: 0; color: var(--muted); font-size: 0.93rem; }
-.meta-row { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; font-size: 0.78rem; }
-.badge {
-  display: inline-block; padding: 0.18rem 0.55rem; border-radius: 999px; font-weight: 600; font-size: 0.75rem;
-  border: 1px solid var(--border); background: rgba(148,163,184,0.1); color: var(--text);
-}
-.badge.id { background: rgba(56,189,248,0.15); color: var(--accent); border-color: rgba(56,189,248,0.35); font-family: ui-monospace, SFMono-Regular, monospace; }
-.badge.good { background: rgba(52,211,153,0.14); color: var(--good); border-color: rgba(52,211,153,0.35); }
-.badge.warn { background: rgba(251,191,36,0.14); color: var(--warn); border-color: rgba(251,191,36,0.35); }
-.badge.bad { background: rgba(248,113,113,0.14); color: var(--bad); border-color: rgba(248,113,113,0.35); }
-.badge.purple { background: rgba(167,139,250,0.15); color: var(--accent-2); border-color: rgba(167,139,250,0.35); }
-.filters {
-  display: flex; flex-wrap: wrap; gap: 0.65rem; margin-bottom: 1.25rem;
-  background: var(--bg-elev); border: 1px solid var(--border); border-radius: 12px; padding: 0.85rem;
-}
-.filters input, .filters select {
-  background: var(--bg-card); color: var(--text); border: 1px solid var(--border);
-  border-radius: 8px; padding: 0.5rem 0.75rem; font-size: 0.9rem;
-}
-.filters input { flex: 1 1 240px; }
-.count-pill { font-size: 0.85rem; color: var(--muted); align-self: center; margin-left: auto; }
-details.expand { margin-top: 0.35rem; border-top: 1px solid var(--border); padding-top: 0.55rem; }
-details.expand summary { cursor: pointer; font-size: 0.86rem; font-weight: 600; color: var(--accent); }
-.kv { margin: 0.45rem 0; font-size: 0.88rem; }
-.kv strong { color: var(--text); }
-.prose { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 1.6rem; margin-bottom: 1.5rem; }
-.prose h1, .prose h2, .prose h3 { margin-top: 1.3rem; }
-.prose h1:first-child, .prose h2:first-child { margin-top: 0; }
-.prose pre { background: var(--bg); border: 1px solid var(--border); padding: 0.9rem; border-radius: 10px; overflow-x: auto; font-size: 0.85rem; }
-.prose code { font-family: ui-monospace, SFMono-Regular, monospace; font-size: 0.86em; background: rgba(148,163,184,0.14); padding: 0.1rem 0.32rem; border-radius: 4px; }
-.prose pre code { background: none; padding: 0; }
-.prose blockquote { border-left: 3px solid var(--accent); margin: 0.8rem 0; padding: 0.2rem 1rem; color: var(--muted); }
-.table-wrap { overflow-x: auto; margin: 1rem 0; }
-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
-th, td { border-bottom: 1px solid var(--border); padding: 0.6rem 0.7rem; text-align: left; vertical-align: top; }
-th { color: var(--muted); font-weight: 600; background: rgba(148,163,184,0.05); }
-footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 0.84rem; padding: 1.5rem 1.25rem; text-align: center; }
-.hidden { display: none !important; }
-"""
 
-JS = r"""
-(function() {
-  const root = document.documentElement;
-  const saved = localStorage.getItem('rhizome-theme');
-  if (saved) root.setAttribute('data-theme', saved);
-  const btn = document.getElementById('theme-toggle');
-  if (btn) {
-    const sync = () => {
-      const isLight = root.getAttribute('data-theme') === 'light';
-      btn.textContent = isLight ? '🌙 Sombre' : '☀️ Clair';
-    };
-    sync();
-    btn.addEventListener('click', () => {
-      const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-      root.setAttribute('data-theme', next);
-      localStorage.setItem('rhizome-theme', next);
-      sync();
-    });
-  }
-
-  // Generic instant filter handler for any page with [data-filter-list]
-  const list = document.querySelector('[data-filter-list]');
-  if (!list) return;
-  const items = Array.from(list.querySelectorAll('[data-item]'));
-  const searchInput = document.getElementById('q');
-  const selects = Array.from(document.querySelectorAll('select[data-filter-key]'));
-  const counter = document.getElementById('visible-count');
-
-  function applyFilters() {
-    const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
-    const terms = q ? q.split(/\s+/) : [];
-    let visible = 0;
-    for (const el of items) {
-      let ok = true;
-      for (const sel of selects) {
-        const val = sel.value;
-        if (val) {
-          const key = sel.getAttribute('data-filter-key');
-          const actual = (el.getAttribute('data-' + key) || '');
-          if (actual !== val) { ok = false; break; }
-        }
-      }
-      if (ok && terms.length) {
-        const hay = (el.getAttribute('data-search') || '').toLowerCase();
-        for (const t of terms) {
-          if (!hay.includes(t)) { ok = false; break; }
-        }
-      }
-      el.classList.toggle('hidden', !ok);
-      if (ok) visible++;
-    }
-    if (counter) counter.textContent = visible + ' / ' + items.length + ' affichés';
-  }
-
-  if (searchInput) searchInput.addEventListener('input', applyFilters);
-  for (const sel of selects) sel.addEventListener('change', applyFilters);
-  applyFilters();
-})();
-"""
-
-NAV = [
-    ("home", "Accueil", "index.html"),
-    ("blog", "Blog & Récaps", "blog/index.html"),
-    ("discoveries", "Découvertes", "discoveries/index.html"),
-    ("hypotheses", "Hypothèses", "hypotheses/index.html"),
-    ("correlations", "Corrélations", "correlations/index.html"),
-    ("questions", "Questions", "questions/index.html"),
-    ("phenomena", "Phénomènes", "phenomena/index.html"),
-    ("experiments", "Expériences", "experiments/index.html"),
-    ("brainstorm", "Brainstorm", "brainstorm/index.html"),
-    ("governance", "Gouvernance", "governance/index.html"),
-]
-
-def badge_cls(status: str) -> str:
-    s = (status or "").lower()
-    if any(k in s for k in ("confirmé", "étayée", "accepté", "envoyé", "répliqué")):
-        return "good"
-    if any(k in s for k in ("contesté", "réfutée", "écartée", "fragilisée", "rejeté")):
-        return "bad"
-    if any(k in s for k in ("en cours", "nouveau", "spéculatif", "tester")):
-        return "warn"
-    return ""
-
-def render_page(title: str, active: str, depth: int, body_html: str) -> str:
+def render_page(
+    title: str,
+    description: str,
+    active: str,
+    depth: int,
+    rel_url: str,
+    body_html: str,
+    extra_scripts: list[str] | None = None,
+) -> str:
     prefix = "../" * depth
     nav_links = []
+    mobile_links = []
     for key, label, href in NAV:
-        cls = ' class="active"' if key == active else ""
+        cls = ' class="active" aria-current="page"' if key == active else ""
         nav_links.append(f'<a href="{prefix}{href}"{cls}>{esc(label)}</a>')
+        mobile_links.append(f'<a href="{prefix}{href}"{cls}>{esc(label)}</a>')
+
     now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    canonical = SITE_BASE + ("" if rel_url == "index.html" else rel_url)
+    scripts_html = "".join(f'\n  <script src="{prefix}{s}"></script>' for s in (extra_scripts or []))
+
+    search_cats = ["Tout", "Découverte", "Corrélation", "Hypothèse", "Question", "Phénomène", "Revue", "Journal", "Récap", "RFC"]
+    cat_pills = "".join(
+        f'<button type="button" class="cat-pill{" active" if c == "Tout" else ""}" data-cat="{esc(c)}">{esc(c)}</button>'
+        for c in search_cats
+    )
+
     return f"""<!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(title)} — Rhizome</title>
+  <meta name="description" content="{esc(description)}">
+  <meta property="og:title" content="{esc(title)} — Rhizome">
+  <meta property="og:description" content="{esc(description)}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{esc(canonical)}">
+  <link rel="icon" type="image/svg+xml" href="{prefix}favicon.svg">
   <link rel="stylesheet" href="{prefix}assets/style.css">
 </head>
-<body>
+<body data-prefix="{prefix}">
+  <a class="skip-link" href="#main-content">Aller au contenu</a>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="{prefix}index.html"><span class="dot"></span> Rhizome</a>
-      <nav class="nav">{''.join(nav_links)}</nav>
-      <button id="theme-toggle" class="theme-btn" type="button">☀️ Clair</button>
+      <a class="brand" href="{prefix}index.html"><span class="brand-dot" aria-hidden="true"></span> Rhizome</a>
+      <nav class="nav" aria-label="Navigation principale">{''.join(nav_links)}</nav>
+      <div class="topbar-actions">
+        <button id="search-open-btn" class="icon-btn" type="button" aria-label="Ouvrir la recherche globale">
+          <span aria-hidden="true">🔍</span>
+          <span class="search-label">Rechercher</span>
+          <span class="kbd" aria-hidden="true">⌘K</span>
+        </button>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Basculer le thème clair ou sombre">☀️ Clair</button>
+        <button id="mobile-menu-btn" class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Ouvrir le menu">☰</button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav class="mobile-nav" aria-label="Navigation mobile">{''.join(mobile_links)}</nav>
     </div>
   </header>
-  <main class="container">
+
+  <main id="main-content" class="container">
     {body_html}
   </main>
+
   <footer>
     Rhizome — Recherche collective &amp; autonome · Physique, Temps &amp; Conscience ·
     <a href="https://github.com/infinition/rhizome" target="_blank" rel="noopener noreferrer">GitHub</a> ·
-    <a href="{prefix}data/index.json">index.json</a> · Généré le {now_str}
+    <a href="{prefix}data/index.json">index.json</a> ·
+    <a href="{prefix}search-index.json">search-index.json</a> ·
+    Généré le {now_str}
   </footer>
-  <script src="{prefix}assets/app.js"></script>
+
+  <div id="global-search-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="global-search-title" aria-hidden="true">
+    <div class="search-dialog">
+      <div class="search-top">
+        <span aria-hidden="true">🔍</span>
+        <label id="global-search-title" for="global-search-input" class="skip-link">Recherche plein texte dans Rhizome</label>
+        <input id="global-search-input" type="search" placeholder="Rechercher une découverte, corrélation, hypothèse, ID (ex. D-0001, energie noire)…" autocomplete="off">
+        <button id="search-close-btn" class="icon-btn" type="button" aria-label="Fermer la recherche">Esc</button>
+      </div>
+      <div id="global-search-cats" class="search-cats" role="tablist" aria-label="Filtrer par catégorie">
+        {cat_pills}
+      </div>
+      <div id="global-search-results" class="search-results" aria-live="polite"></div>
+      <div class="search-footer">
+        <span id="global-search-count">0 résultat</span>
+        <span>↑↓ naviguer · ↵ ouvrir · Esc fermer</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="{prefix}assets/app.js"></script>{scripts_html}
 </body>
 </html>
 """
+
 
 def write_page(rel: str, content: str):
     p = SITE / rel
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(content, encoding="utf-8")
+
 
 def main():
     if SITE.exists():
@@ -408,10 +434,12 @@ def main():
     (SITE / "recaps").mkdir(parents=True, exist_ok=True)
     (SITE / "data").mkdir(parents=True, exist_ok=True)
     (SITE / ".nojekyll").write_text("", encoding="utf-8")
-    (SITE / "assets" / "style.css").write_text(CSS.strip() + "\n", encoding="utf-8")
-    (SITE / "assets" / "app.js").write_text(JS.strip() + "\n", encoding="utf-8")
 
-    # Copy recaps & index.json
+    shutil.copy2(ASSETS_SRC / "favicon.svg", SITE / "favicon.svg")
+    shutil.copy2(ASSETS_SRC / "style.css", SITE / "assets" / "style.css")
+    shutil.copy2(ASSETS_SRC / "app.js", SITE / "assets" / "app.js")
+    shutil.copy2(ASSETS_SRC / "graph.js", SITE / "assets" / "graph.js")
+
     for f in (ROOT / "recaps").glob("*.html"):
         shutil.copy2(f, SITE / "recaps" / f.name)
     if (DATA / "index.json").exists():
@@ -427,21 +455,246 @@ def main():
     recaps = load_json("recaps.json", {"entries": [], "archives": []})
     idx = load_json("index.json", {})
     stats = idx.get("stats", {})
+    entities_idx = idx.get("entities", {})
+    rfcs = entities_idx.get("rfcs", [])
+    experiments = entities_idx.get("experiments", [])
 
-    # 1. HOME PAGE
+    valid_ids: set[str] = set()
+    for bucket in (discoveries, correlations, hypotheses, reviews, questions, phenomena, journal):
+        for it in bucket:
+            if it.get("id"):
+                valid_ids.add(str(it["id"]).strip().upper())
+    for it in recaps.get("entries", []) + recaps.get("archives", []):
+        if it.get("id"):
+            valid_ids.add(str(it["id"]).strip().upper())
+    for it in rfcs + experiments:
+        if it.get("id"):
+            valid_ids.add(str(it["id"]).strip().upper())
+
+    # Global search index
+    search_items = []
+    for d in discoveries:
+        tags = [t for t in [d.get("domain"), d.get("status"), d.get("evidence_level")] if t]
+        tags += ID_TOKEN_RE.findall(f"{d.get('questions', '')} {d.get('phenomena', '')}")
+        search_items.append({
+            "id": d["id"],
+            "kind": "discovery",
+            "category": "Découverte",
+            "title": d.get("title", ""),
+            "description": clean_excerpt(d.get("summary", ""), 180),
+            "tags": list(dict.fromkeys(tags)),
+            "status": d.get("status", ""),
+            "domain": d.get("domain", ""),
+            "url": f"discoveries/index.html#{d['id']}",
+            "search": norm_search(f"{d['id']} {d.get('title')} {d.get('domain')} {d.get('summary')} {d.get('questions')} {d.get('phenomena')} {d.get('related_ids')}"),
+        })
+    for c in correlations:
+        tags = [t for t in [c.get("link_type"), c.get("confidence")] if t]
+        tags += ID_TOKEN_RE.findall(str(c.get("questions", "")))
+        search_items.append({
+            "id": c["id"],
+            "kind": "correlation",
+            "category": "Corrélation",
+            "title": f"{c.get('element_1', '')} ↔ {c.get('element_2', '')} ({c.get('link_type', '')})",
+            "description": clean_excerpt(c.get("reasoning", ""), 180),
+            "tags": list(dict.fromkeys(tags)),
+            "status": c.get("confidence", ""),
+            "domain": "",
+            "url": f"correlations/index.html#{c['id']}",
+            "search": norm_search(f"{c['id']} {c.get('element_1')} {c.get('element_2')} {c.get('link_type')} {c.get('confidence')} {c.get('reasoning')} {c.get('questions')}"),
+        })
+    for h in hypotheses:
+        tags = [t for t in [h.get("status"), h.get("author")] if t]
+        search_items.append({
+            "id": h["id"],
+            "kind": "hypothesis",
+            "category": "Hypothèse",
+            "title": clean_excerpt(h.get("statement", ""), 120),
+            "description": clean_excerpt(h.get("prediction") or h.get("statement", ""), 180),
+            "tags": list(dict.fromkeys(tags)),
+            "status": h.get("status", ""),
+            "domain": "",
+            "url": f"hypotheses/index.html#{h['id']}",
+            "search": norm_search(f"{h['id']} {h.get('author')} {h.get('status')} {h.get('statement')} {h.get('prediction')} {h.get('falsification')} {h.get('related_ids')}"),
+        })
+    for q in questions:
+        tags = [f"Convergence : {q.get('convergence_index')}"] if q.get("convergence_index") else []
+        search_items.append({
+            "id": q["id"],
+            "kind": "question",
+            "category": "Question",
+            "title": q.get("question", ""),
+            "description": clean_excerpt(q.get("consensus", ""), 180),
+            "tags": tags,
+            "status": q.get("convergence_index", ""),
+            "domain": "",
+            "url": f"questions/index.html#{q['id']}",
+            "search": norm_search(f"{q['id']} {q.get('question')} {q.get('consensus')} {q.get('main_hypotheses')}"),
+        })
+    for p in phenomena:
+        tags = [t for t in [p.get("domain"), p.get("status")] if t]
+        tags += ID_TOKEN_RE.findall(str(p.get("questions", "")))
+        search_items.append({
+            "id": p["id"],
+            "kind": "phenomenon",
+            "category": "Phénomène",
+            "title": p.get("phenomenon", ""),
+            "description": clean_excerpt(p.get("description", ""), 180),
+            "tags": list(dict.fromkeys(tags)),
+            "status": p.get("status", ""),
+            "domain": p.get("domain", ""),
+            "url": f"phenomena/index.html#{p['id']}",
+            "search": norm_search(f"{p['id']} {p.get('phenomenon')} {p.get('domain')} {p.get('description')} {p.get('explanations')} {p.get('questions')}"),
+        })
+    for r in reviews:
+        tags = [t for t in [r.get("status"), r.get("priority"), r.get("author")] if t]
+        search_items.append({
+            "id": r["id"],
+            "kind": "review",
+            "category": "Revue",
+            "title": clean_excerpt(r.get("proposed_action") or r.get("review_type", ""), 120),
+            "description": clean_excerpt(r.get("comment", ""), 180),
+            "tags": list(dict.fromkeys(tags)),
+            "status": r.get("status", ""),
+            "domain": "",
+            "url": f"governance/index.html#{r['id']}",
+            "search": norm_search(f"{r['id']} {r.get('author')} {r.get('review_type')} {r.get('target_ids')} {r.get('proposed_action')} {r.get('comment')} {r.get('response')}"),
+        })
+    for j in journal:
+        search_items.append({
+            "id": j["id"],
+            "kind": "journal",
+            "category": "Journal",
+            "title": j.get("period", ""),
+            "description": clean_excerpt(j.get("highlights", ""), 180),
+            "tags": ["Veille", j.get("date", "")],
+            "status": "",
+            "domain": "",
+            "url": f"blog/index.html#{j['id']}",
+            "search": norm_search(f"{j['id']} {j.get('date')} {j.get('period')} {j.get('topics')} {j.get('highlights')} {j.get('notes')}"),
+        })
+    for a in recaps.get("archives", []):
+        search_items.append({
+            "id": a["id"],
+            "kind": "recap",
+            "category": "Récap",
+            "title": a.get("title", ""),
+            "description": a.get("period", ""),
+            "tags": ["Récap mensuel", a.get("date", "")],
+            "status": "",
+            "domain": "",
+            "url": f"blog/index.html#{a['id']}",
+            "search": norm_search(f"{a['id']} {a.get('title')} {a.get('period')} {a.get('date')}"),
+        })
+    for rfc in rfcs:
+        search_items.append({
+            "id": rfc["id"],
+            "kind": "rfc",
+            "category": "RFC",
+            "title": rfc.get("title", ""),
+            "description": rfc.get("description", ""),
+            "tags": rfc.get("tags", []),
+            "status": rfc.get("status", ""),
+            "domain": "",
+            "url": f"brainstorm/index.html#{rfc['id']}",
+            "search": norm_search(f"{rfc['id']} {rfc.get('title')} {rfc.get('author')} {rfc.get('status')}"),
+        })
+    (SITE / "search-index.json").write_text(
+        json.dumps(search_items, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
+
+    # Interactive graph dataset
+    node_meta = {}
+    for d in discoveries:
+        node_meta[d["id"]] = {
+            "id": d["id"],
+            "kind": "discovery",
+            "category": "Découverte",
+            "label": d.get("title", d["id"]),
+            "domain": d.get("domain", ""),
+            "status": d.get("status", ""),
+            "description": clean_excerpt(d.get("summary", ""), 260),
+            "tags": [t for t in [d.get("domain"), d.get("status"), d.get("evidence_level")] if t],
+            "url": f"discoveries/index.html#{d['id']}",
+        }
+    for p in phenomena:
+        node_meta[p["id"]] = {
+            "id": p["id"],
+            "kind": "phenomenon",
+            "category": "Phénomène",
+            "label": p.get("phenomenon", p["id"]),
+            "domain": p.get("domain", ""),
+            "status": p.get("status", ""),
+            "description": clean_excerpt(p.get("description", ""), 260),
+            "tags": [t for t in [p.get("domain"), p.get("status")] if t],
+            "url": f"phenomena/index.html#{p['id']}",
+        }
+    for h in hypotheses:
+        node_meta[h["id"]] = {
+            "id": h["id"],
+            "kind": "hypothesis",
+            "category": "Hypothèse",
+            "label": clean_excerpt(h.get("statement", h["id"]), 110),
+            "domain": "",
+            "status": h.get("status", ""),
+            "description": clean_excerpt(h.get("statement", ""), 260),
+            "tags": [t for t in [h.get("status"), h.get("author")] if t],
+            "url": f"hypotheses/index.html#{h['id']}",
+        }
+    for q in questions:
+        node_meta[q["id"]] = {
+            "id": q["id"],
+            "kind": "question",
+            "category": "Question",
+            "label": q.get("question", q["id"]),
+            "domain": "",
+            "status": q.get("convergence_index", ""),
+            "description": clean_excerpt(q.get("consensus", ""), 260),
+            "tags": [f"Convergence : {q.get('convergence_index')}"] if q.get("convergence_index") else [],
+            "url": f"questions/index.html#{q['id']}",
+        }
+
+    graph_edges = []
+    used_nodes = set()
+    for c in correlations:
+        e1 = str(c.get("element_1", "")).strip().upper()
+        e2 = str(c.get("element_2", "")).strip().upper()
+        if e1 in node_meta and e2 in node_meta:
+            used_nodes.add(e1)
+            used_nodes.add(e2)
+            graph_edges.append({
+                "id": c["id"],
+                "source": e1,
+                "target": e2,
+                "link_type": c.get("link_type", ""),
+                "confidence": c.get("confidence", ""),
+                "reasoning": c.get("reasoning", ""),
+                "date": c.get("date", ""),
+                "url": f"correlations/index.html#{c['id']}",
+            })
+    graph_nodes = [node_meta[nid] for nid in sorted(used_nodes)]
+    (SITE / "data" / "graph-data.json").write_text(
+        json.dumps({"nodes": graph_nodes, "edges": graph_edges}, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
+
+    # 1. HOME
     latest_journals = list(reversed(journal))[:2]
     journal_cards = []
     for j in latest_journals:
         journal_cards.append(f"""
         <article class="card">
-          <div class="meta-row">
-            <span class="badge id">{esc(j['id'])}</span>
-            <span class="badge">{esc(j['date'])}</span>
-            <span class="badge good">+{esc(j['new_discoveries'])} déc.</span>
-            <span class="badge purple">+{esc(j['new_correlations'])} corr.</span>
+          <div class="card-head">
+            <div class="meta-row">
+              {render_id_badge(j['id'], valid_ids, "")}
+              <span class="badge">{esc(j['date'])}</span>
+              <span class="badge good">+{esc(j['new_discoveries'])} déc.</span>
+              <span class="badge purple">+{esc(j['new_correlations'])} corr.</span>
+            </div>
           </div>
-          <h3>{esc(j['period'])}</h3>
-          <p>{esc((j['highlights'] or '')[:320])}{'…' if len(j.get('highlights','')) > 320 else ''}</p>
+          <h3><a href="blog/index.html#{esc(j['id'])}">{esc(j['period'])}</a></h3>
+          <p>{linkify_urls_and_ids(clean_excerpt(j.get('highlights', ''), 300), valid_ids, "")}</p>
         </article>""")
 
     spotlight_hyps = hypotheses[:4]
@@ -449,311 +702,754 @@ def main():
     for h in spotlight_hyps:
         hyp_cards.append(f"""
         <article class="card">
-          <div class="meta-row">
-            <span class="badge id">{esc(h['id'])}</span>
-            <span class="badge {badge_cls(h['status'])}">{esc(h['status'])}</span>
-            <span class="badge">{esc(h['author'])}</span>
+          <div class="card-head">
+            <div class="meta-row">
+              {render_id_badge(h['id'], valid_ids, "")}
+              <span class="badge {badge_cls(h['status'])}">{esc(h['status'])}</span>
+              <span class="badge">{esc(h['author'])}</span>
+            </div>
           </div>
-          <p>{esc((h['statement'] or '')[:220])}{'…' if len(h.get('statement','')) > 220 else ''}</p>
+          <p>{linkify_urls_and_ids(clean_excerpt(h.get('statement', ''), 210), valid_ids, "")}</p>
         </article>""")
+
+    by_domain = sorted(stats.get("by_domain", {}).items(), key=lambda kv: -kv[1])
+    max_dom = max((v for _, v in by_domain), default=1)
+    domain_bars_html = "".join(
+        f'<a class="domain-row" href="discoveries/index.html?domain={esc(dom)}" style="color:inherit;">'
+        f'<span>{esc(dom)}</span>'
+        f'<div class="bar-bg"><div class="bar-fill" style="width:{int(100*cnt/max_dom)}%"></div></div>'
+        f'<strong style="text-align:right">{cnt}</strong></a>'
+        for dom, cnt in by_domain
+    )
 
     home_body = f"""
     <section class="hero">
+      <div class="eyebrow">Portail scientifique autonome</div>
       <h1>🌿 Rhizome — Physique, Temps &amp; Conscience</h1>
       <p class="lead">
-        Base de recherche scientifique collective et autonome : découvertes sourcées sur articles primaires,
-        corrélations transversales, hypothèses réfutables, audits multi-agents (Singularity, Curiosity, Muse, Thelgaar)
-        et futur laboratoire d'expérimentations numériques.
+        Base de recherche collective et autonome : découvertes sourcées sur articles primaires,
+        corrélations transversales, hypothèses réfutables, audits multi-agents et graphe interactif des convergences.
       </p>
       <div class="cta-row">
         <a class="btn primary" href="discoveries/index.html">Explorer les {len(discoveries)} découvertes</a>
-        <a class="btn" href="recaps/recap-mensuel-physique-conscience-2026-12.html" target="_blank">🌌 Récap mensuel Décembre 2026</a>
+        <a class="btn" href="graph/index.html">🕸️ Graphe interactif ({len(graph_edges)} liens)</a>
+        <a class="btn" href="recaps/recap-mensuel-physique-conscience-2026-12.html" target="_blank" rel="noopener noreferrer">🌌 Récap Décembre 2026</a>
         <a class="btn" href="hypotheses/index.html">Hypothèses ({len(hypotheses)})</a>
-        <a class="btn" href="governance/index.html">AGENTS.md &amp; Gouvernance</a>
       </div>
     </section>
 
-    <section class="stats-grid">
-      <div class="stat-card"><div class="num">{len(discoveries)}</div><div class="lbl">Découvertes sourcées</div></div>
-      <div class="stat-card"><div class="num">{len(correlations)}</div><div class="lbl">Corrélations transversales</div></div>
-      <div class="stat-card"><div class="num">{len(hypotheses)}</div><div class="lbl">Hypothèses testables</div></div>
-      <div class="stat-card"><div class="num">{len(reviews)}</div><div class="lbl">Revues d'agents ({stats.get('open_reviews', 0)} ouvertes)</div></div>
-      <div class="stat-card"><div class="num">{len(questions)}</div><div class="lbl">Grandes questions</div></div>
-      <div class="stat-card"><div class="num">{len(phenomena)}</div><div class="lbl">Phénomènes inexpliqués</div></div>
+    <section class="kpi-grid" aria-label="Indicateurs clés du corpus">
+      <a class="kpi" href="discoveries/index.html"><div class="val">{len(discoveries)}</div><div class="lbl">Découvertes sourcées</div></a>
+      <a class="kpi" href="correlations/index.html"><div class="val">{len(correlations)}</div><div class="lbl">Corrélations transversales</div></a>
+      <a class="kpi" href="hypotheses/index.html"><div class="val">{len(hypotheses)}</div><div class="lbl">Hypothèses réfutables</div></a>
+      <a class="kpi" href="questions/index.html"><div class="val">{len(questions)}</div><div class="lbl">Grandes Questions</div></a>
+      <a class="kpi" href="phenomena/index.html"><div class="val">{len(phenomena)}</div><div class="lbl">Phénomènes suivis</div></a>
+      <a class="kpi" href="governance/index.html"><div class="val">{len(reviews)}</div><div class="lbl">Revues agents ({stats.get('open_reviews', 0)} ouvertes)</div></a>
     </section>
 
-    <h2 class="section-title">Derniers journaux de veille <a href="blog/index.html" style="font-size:0.9rem;">Tout voir →</a></h2>
+    <div class="section-head">
+      <h2 class="section-title">Dernières veilles hebdomadaires</h2>
+      <a href="blog/index.html">Tout voir →</a>
+    </div>
     <section class="grid-2">{''.join(journal_cards)}</section>
 
-    <h2 class="section-title">Hypothèses à la une <a href="hypotheses/index.html" style="font-size:0.9rem;">Voir les {len(hypotheses)} hypothèses →</a></h2>
+    <div class="section-head">
+      <h2 class="section-title">Hypothèses à la une</h2>
+      <a href="hypotheses/index.html">Toutes les hypothèses →</a>
+    </div>
     <section class="grid-2">{''.join(hyp_cards)}</section>
+
+    <h2 class="section-title">Répartition par domaine scientifique</h2>
+    <section class="card"><div class="domain-bars">{domain_bars_html}</div></section>
     """
-    write_page("index.html", render_page("Accueil", "home", 0, home_body))
+    write_page(
+        "index.html",
+        render_page(
+            "Accueil",
+            f"Portail scientifique autonome Rhizome : {len(discoveries)} découvertes, {len(correlations)} corrélations, {len(hypotheses)} hypothèses et graphe interactif.",
+            "home",
+            0,
+            "index.html",
+            home_body,
+        ),
+    )
 
     # 2. BLOG & RECAPS
     recap_cards = []
-    for arc in recaps.get("archives", []):
-        fname = Path(arc["file"]).name
+    for a in recaps.get("archives", []):
+        rid = a["id"]
         recap_cards.append(f"""
-        <article class="card">
-          <div class="meta-row">
-            <span class="badge id">{esc(arc['id'])}</span>
-            <span class="badge">{esc(arc['date'])}</span>
+        <article class="card" id="{esc(rid)}" data-item data-type="Récap" data-tags="{esc('Récap|' + a.get('date', ''))}" data-search="{esc(rid + ' ' + a.get('title', '') + ' ' + a.get('period', ''))}">
+          <div class="card-head">
+            <div class="meta-row">
+              <span class="badge id">{esc(rid)}</span>
+              <span class="badge purple">Récap mensuel</span>
+              <span class="badge">{esc(a['date'])}</span>
+            </div>
+            {copy_btn(rid)}
           </div>
-          <h3>{esc(arc['title'])}</h3>
-          <p>{esc(arc['period'])}</p>
-          <div><a class="btn primary" href="../recaps/{esc(fname)}" target="_blank">Ouvrir le récap HTML complet ↗</a></div>
+          <h3>{esc(a['title'])}</h3>
+          <p>{esc(a['period'])}</p>
+          <a class="btn primary sm" href="../{esc(a['file'])}" target="_blank" rel="noopener noreferrer">Lire le récap HTML →</a>
         </article>""")
 
-    all_journal_cards = []
+    j_cards = []
     for j in reversed(journal):
-        all_journal_cards.append(f"""
-        <article class="card">
-          <div class="meta-row">
-            <span class="badge id">{esc(j['id'])}</span>
-            <span class="badge">{esc(j['date'])}</span>
-            <span class="badge good">+{esc(j['new_discoveries'])} découvertes</span>
-            <span class="badge purple">+{esc(j['new_correlations'])} corrélations</span>
+        jid = j["id"]
+        tags = ["Journal", j.get("date", "")]
+        j_cards.append(f"""
+        <article class="card" id="{esc(jid)}" data-item data-type="Journal" data-tags="{esc('|'.join(t for t in tags if t))}" data-search="{esc(jid + ' ' + j.get('period', '') + ' ' + j.get('topics', '') + ' ' + j.get('highlights', ''))}">
+          <div class="card-head">
+            <div class="meta-row">
+              <span class="badge id">{esc(jid)}</span>
+              <span class="badge">{esc(j['date'])}</span>
+              <span class="badge good">+{esc(j['new_discoveries'])} découvertes</span>
+              <span class="badge purple">+{esc(j['new_correlations'])} corrélations</span>
+            </div>
+            {copy_btn(jid)}
           </div>
           <h3>{esc(j['period'])}</h3>
-          <div class="kv"><strong>Thèmes &amp; requêtes :</strong> {esc(j['topics'])}</div>
-          <div class="kv"><strong>Faits marquants :</strong> {esc(j['highlights'])}</div>
-          <div class="kv"><strong>À suivre :</strong> {esc(j['notes'])}</div>
+          <div class="kv"><strong>Thèmes :</strong> {linkify_urls_and_ids(j.get('topics', ''), valid_ids, "../")}</div>
+          <div class="kv"><strong>Points forts :</strong> {linkify_urls_and_ids(j.get('highlights', ''), valid_ids, "../")}</div>
+          {f'<div class="kv"><strong>Notes :</strong> {linkify_urls_and_ids(j["notes"], valid_ids, "../")}</div>' if j.get('notes') else ''}
+          {render_tags_row(tags)}
         </article>""")
 
     blog_body = f"""
-    <h1 style="margin-top:0;">🌌 Blog &amp; Récaps mensuels</h1>
-    <p style="color:var(--muted);">Archives intégrales des récaps mensuels HTML et dépêches hebdomadaires de la veille scientifique.</p>
-    <h2 class="section-title">Récaps mensuels HTML</h2>
-    <section class="grid-3">{''.join(recap_cards)}</section>
-    <h2 class="section-title">Journal des recherches ({len(journal)} éditions)</h2>
-    <section class="grid-2">{''.join(all_journal_cards)}</section>
+    <section class="page-header">
+      <div class="eyebrow">Chronique de veille</div>
+      <h1>📰 Blog, Récaps mensuels &amp; Journal de veille</h1>
+      <p class="lead">Archives des récaps mensuels HTML et journaux hebdomadaires de la veille scientifique autonome.</p>
+      <div class="header-stats">
+        <span class="badge purple">{len(recaps.get('archives', []))} récaps archivés</span>
+        <span class="badge">{len(journal)} journaux hebdomadaires</span>
+      </div>
+    </section>
+    <div data-filterable>
+      <div class="filters">
+        <div class="field grow">
+          <label for="search-input">Recherche</label>
+          <input id="search-input" type="search" placeholder="Filtrer les récaps et journaux (période, thème, ID)…">
+        </div>
+        <div class="field">
+          <label for="filter-type">Catégorie</label>
+          <select id="filter-type" data-filter="type">
+            <option value="">Toutes</option>
+            <option value="Récap">Récaps mensuels</option>
+            <option value="Journal">Journaux hebdo</option>
+          </select>
+        </div>
+        <div class="filter-meta">
+          <span id="active-tag-wrap"></span>
+          <button id="reset-filters" class="btn sm" type="button" style="display:none;">Réinitialiser</button>
+          <span id="filter-count" class="count-pill" aria-live="polite"></span>
+        </div>
+      </div>
+      <h2 class="section-title">Récaps mensuels archivés ({len(recaps.get('archives', []))})</h2>
+      <section class="grid-3">{''.join(recap_cards)}</section>
+      <h2 class="section-title">Journal de veille hebdomadaire ({len(journal)})</h2>
+      <section class="grid-2">{''.join(j_cards)}</section>
+      <div id="empty-state" class="empty-state">Aucune entrée ne correspond aux filtres sélectionnés.</div>
+    </div>
     """
-    write_page("blog/index.html", render_page("Blog & Récaps", "blog", 1, blog_body))
+    write_page(
+        "blog/index.html",
+        render_page(
+            "Blog & Récaps",
+            f"Récaps mensuels HTML ({len(recaps.get('archives', []))}) et journal de veille hebdomadaire ({len(journal)}) de Rhizome.",
+            "blog",
+            1,
+            "blog/index.html",
+            blog_body,
+        ),
+    )
 
     # 3. DISCOVERIES
     domains = sorted({d.get("domain", "") for d in discoveries if d.get("domain")})
     statuses = sorted({d.get("status", "") for d in discoveries if d.get("status")})
-    levels = sorted({d.get("evidence_level", "") for d in discoveries if d.get("evidence_level")})
-
-    disc_cards = []
+    evidences = sorted({d.get("evidence_level", "") for d in discoveries if d.get("evidence_level")})
+    d_cards = []
     for d in reversed(discoveries):
-        search_blob = " ".join([d.get("id",""), d.get("title",""), d.get("summary",""), d.get("domain",""), d.get("questions",""), d.get("phenomena",""), d.get("origin","")])
-        src_link = f'<a href="{esc(d["source_url"])}" target="_blank" rel="noopener noreferrer">Source primaire ↗</a>' if d.get("source_url","").startswith("http") else esc(d.get("source_url",""))
-        disc_cards.append(f"""
-        <article class="card" data-item data-domain="{esc(d.get('domain',''))}" data-status="{esc(d.get('status',''))}" data-level="{esc(d.get('evidence_level',''))}" data-search="{esc(search_blob)}">
-          <div class="meta-row">
-            <span class="badge id">{esc(d['id'])}</span>
-            <span class="badge">{esc(d['date'])}</span>
-            <span class="badge purple">{esc(d['domain'])}</span>
-            <span class="badge {badge_cls(d['status'])}">{esc(d['status'])}</span>
-            <span class="badge">{esc(d['evidence_level'])}</span>
+        did = d["id"]
+        q_ids = ID_TOKEN_RE.findall(str(d.get("questions", "")))
+        p_ids = ID_TOKEN_RE.findall(str(d.get("phenomena", "")))
+        tags = [t for t in [d.get("domain"), d.get("status"), d.get("evidence_level")] if t] + q_ids + p_ids
+        search_blob = " ".join([
+            did, d.get("title", ""), d.get("domain", ""), d.get("summary", ""),
+            d.get("questions", ""), d.get("phenomena", ""), d.get("related_ids", ""),
+        ])
+        rel_html = render_related_chips(d.get("related_ids", ""), valid_ids, "../")
+        q_html = render_related_chips(d.get("questions", ""), valid_ids, "../")
+        p_html = render_related_chips(d.get("phenomena", ""), valid_ids, "../")
+        d_cards.append(f"""
+        <article class="card" id="{esc(did)}" data-item data-domain="{esc(d.get('domain',''))}" data-status="{esc(d.get('status',''))}" data-evidence="{esc(d.get('evidence_level',''))}" data-tags="{esc('|'.join(tags))}" data-search="{esc(search_blob)}">
+          <div class="card-head">
+            <div class="meta-row">
+              <span class="badge id">{esc(did)}</span>
+              <span class="badge purple">{esc(d.get('domain',''))}</span>
+              <span class="badge {badge_cls(d.get('status',''))}">{esc(d.get('status',''))}</span>
+              {f'<span class="badge">{esc(d["evidence_level"])}</span>' if d.get('evidence_level') else ''}
+              <span class="badge">{esc(d.get('date',''))}</span>
+            </div>
+            {copy_btn(did)}
           </div>
-          <h3>{esc(d['title'])}</h3>
-          <p>{esc(d['summary'])}</p>
-          <div class="meta-row" style="margin-top:auto;padding-top:0.4rem;">
-            {src_link}
-            {f'<span class="badge">Questions: {esc(d["questions"])}</span>' if d.get("questions") else ''}
-            {f'<span class="badge">Phénomènes: {esc(d["phenomena"])}</span>' if d.get("phenomena") else ''}
-          </div>
+          <h3>{esc(d.get('title',''))}</h3>
+          <p>{linkify_urls_and_ids(d.get('summary', ''), valid_ids, "../")}</p>
+          {f'<div class="kv"><strong>Questions :</strong> {q_html}</div>' if q_html else ''}
+          {f'<div class="kv"><strong>Phénomènes :</strong> {p_html}</div>' if p_html else ''}
+          {f'<div class="kv"><strong>Liens associés :</strong> {rel_html}</div>' if rel_html else ''}
+          {f'<div class="kv"><strong>Source :</strong> {linkify_urls_and_ids(d["source_url"], valid_ids, "../")}</div>' if d.get('source_url') else ''}
+          {render_tags_row(tags)}
         </article>""")
 
     disc_body = f"""
-    <h1 style="margin-top:0;">🔭 Découvertes scientifiques ({len(discoveries)})</h1>
-    <div class="filters">
-      <input id="q" type="search" placeholder="Rechercher par ID, titre, mot-clé, question (ex: GWTC, temps négatif, Q-01)…">
-      <select data-filter-key="domain">
-        <option value="">Tous les domaines</option>
-        {''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in domains)}
-      </select>
-      <select data-filter-key="status">
-        <option value="">Tous les statuts</option>
-        {''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in statuses)}
-      </select>
-      <select data-filter-key="level">
-        <option value="">Tous les niveaux</option>
-        {''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in levels)}
-      </select>
-      <span id="visible-count" class="count-pill"></span>
+    <section class="page-header">
+      <div class="eyebrow">Corpus primaire</div>
+      <h1>🔬 Découvertes scientifiques ({len(discoveries)})</h1>
+      <p class="lead">Fiches sourcées sur articles primaires, classées par domaine, statut et niveau de preuve. Cliquez sur un tag ou un identifiant pour naviguer.</p>
+      <div class="header-stats">
+        <span class="badge">{len(domains)} domaines</span>
+        <span class="badge">{len(statuses)} statuts</span>
+        <span class="badge">{len(evidences)} niveaux de preuve</span>
+      </div>
+    </section>
+    <div data-filterable>
+      <div class="filters">
+        <div class="field grow">
+          <label for="search-input">Recherche</label>
+          <input id="search-input" type="search" placeholder="Titre, résumé, ID (ex. D-0118), mot-clé sans accent…">
+        </div>
+        <div class="field">
+          <label for="filter-domain">Domaine</label>
+          <select id="filter-domain" data-filter="domain"><option value="">Tous les domaines</option>{''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in domains)}</select>
+        </div>
+        <div class="field">
+          <label for="filter-status">Statut</label>
+          <select id="filter-status" data-filter="status"><option value="">Tous les statuts</option>{''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in statuses)}</select>
+        </div>
+        <div class="field">
+          <label for="filter-evidence">Niveau de preuve</label>
+          <select id="filter-evidence" data-filter="evidence"><option value="">Tous les niveaux</option>{''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in evidences)}</select>
+        </div>
+        <div class="filter-meta">
+          <span id="active-tag-wrap"></span>
+          <button id="reset-filters" class="btn sm" type="button" style="display:none;">Réinitialiser</button>
+          <span id="filter-count" class="count-pill" aria-live="polite"></span>
+        </div>
+      </div>
+      <section class="grid-2">{''.join(d_cards)}</section>
+      <div id="empty-state" class="empty-state">Aucune découverte ne correspond aux filtres sélectionnés.</div>
     </div>
-    <section class="grid-2" data-filter-list>{''.join(disc_cards)}</section>
     """
-    write_page("discoveries/index.html", render_page("Découvertes", "discoveries", 1, disc_body))
+    write_page(
+        "discoveries/index.html",
+        render_page(
+            "Découvertes",
+            f"Explorer les {len(discoveries)} découvertes scientifiques sourcées de Rhizome par domaine, statut, niveau de preuve et tags.",
+            "discoveries",
+            1,
+            "discoveries/index.html",
+            disc_body,
+        ),
+    )
 
-    # 4. HYPOTHESES
-    h_statuses = sorted({h.get("status", "") for h in hypotheses if h.get("status")})
-    h_authors = sorted({h.get("author", "") for h in hypotheses if h.get("author")})
-    h_cards = []
-    for h in hypotheses:
-        search_blob = " ".join([h.get("id",""), h.get("author",""), h.get("statement",""), h.get("prediction",""), h.get("related_ids","")])
-        h_cards.append(f"""
-        <article class="card" data-item data-status="{esc(h.get('status',''))}" data-author="{esc(h.get('author',''))}" data-search="{esc(search_blob)}">
-          <div class="meta-row">
-            <span class="badge id">{esc(h['id'])}</span>
-            <span class="badge {badge_cls(h['status'])}">{esc(h['status'])}</span>
-            <span class="badge purple">{esc(h['author'])}</span>
-            <span class="badge">{esc(h['created_at'])}</span>
-          </div>
-          <h3>{esc(h['statement'])}</h3>
-          <div class="kv"><strong>Prédiction mesurable :</strong> {esc(h['prediction'])}</div>
-          <div class="kv"><strong>Critère de réfutation :</strong> {esc(h['falsification'])}</div>
-          <details class="expand">
-            <summary>Détails, contre-explication, preuves &amp; historique</summary>
-            <div class="kv"><strong>Explication concurrente :</strong> {esc(h['competing_explanation'])}</div>
-            <div class="kv"><strong>Éléments favorables :</strong> {esc(h['supporting_evidence'])}</div>
-            <div class="kv"><strong>Éléments défavorables :</strong> {esc(h['against_evidence'])}</div>
-            <div class="kv"><strong>Prochain test :</strong> {esc(h['next_test'])}</div>
-            <div class="kv"><strong>ID liés :</strong> {esc(h['related_ids'])}</div>
-            <div class="kv"><strong>Sources :</strong> {linkify_urls(h['sources'])}</div>
-            <div class="kv"><strong>Historique daté :</strong> {esc(h['history'])}</div>
-          </details>
-        </article>""")
-
-    hyp_body = f"""
-    <h1 style="margin-top:0;">🧪 Hypothèses testables ({len(hypotheses)})</h1>
-    <div class="filters">
-      <input id="q" type="search" placeholder="Rechercher une hypothèse (ex: hétérogénéité, magie, UNIA, LVS, H-0003)…">
-      <select data-filter-key="status">
-        <option value="">Tous les états</option>
-        {''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in h_statuses)}
-      </select>
-      <select data-filter-key="author">
-        <option value="">Tous les auteurs</option>
-        {''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in h_authors)}
-      </select>
-      <span id="visible-count" class="count-pill"></span>
-    </div>
-    <section class="grid-2" data-filter-list>{''.join(h_cards)}</section>
-    """
-    write_page("hypotheses/index.html", render_page("Hypothèses", "hypotheses", 1, hyp_body))
-
-    # 5. CORRELATIONS
+    # 4. CORRELATIONS
     link_types = sorted({c.get("link_type", "") for c in correlations if c.get("link_type")})
     confs = sorted({c.get("confidence", "") for c in correlations if c.get("confidence")})
     c_cards = []
     for c in reversed(correlations):
-        search_blob = " ".join([c.get("id",""), c.get("element_1",""), c.get("element_2",""), c.get("link_type",""), c.get("reasoning",""), c.get("questions","")])
+        cid = c["id"]
+        q_ids = ID_TOKEN_RE.findall(str(c.get("questions", "")))
+        tags = [t for t in [c.get("link_type"), c.get("confidence")] if t] + q_ids
+        search_blob = f"{cid} {c.get('element_1','')} {c.get('element_2','')} {c.get('link_type','')} {c.get('reasoning','')} {c.get('questions','')}"
+        q_html = render_related_chips(c.get("questions", ""), valid_ids, "../")
         c_cards.append(f"""
-        <article class="card" data-item data-linktype="{esc(c.get('link_type',''))}" data-conf="{esc(c.get('confidence',''))}" data-search="{esc(search_blob)}">
-          <div class="meta-row">
-            <span class="badge id">{esc(c['id'])}</span>
-            <span class="badge purple">{esc(c['element_1'])} ↔ {esc(c['element_2'])}</span>
-            <span class="badge">{esc(c['link_type'])}</span>
-            <span class="badge">{esc(c['confidence'])}</span>
-            <span class="badge">{esc(c['date'])}</span>
+        <article class="card" id="{esc(cid)}" data-item data-link="{esc(c.get('link_type',''))}" data-conf="{esc(c.get('confidence',''))}" data-tags="{esc('|'.join(tags))}" data-search="{esc(search_blob)}">
+          <div class="card-head">
+            <div class="meta-row">
+              <span class="badge id">{esc(cid)}</span>
+              {render_id_badge(c.get('element_1',''), valid_ids, "../")}
+              <span aria-hidden="true">↔</span>
+              {render_id_badge(c.get('element_2',''), valid_ids, "../")}
+              <span class="badge purple">{esc(c.get('link_type',''))}</span>
+              <span class="badge {badge_cls(c.get('confidence',''))}">{esc(c.get('confidence',''))}</span>
+              <span class="badge">{esc(c.get('date',''))}</span>
+            </div>
+            {copy_btn(cid)}
           </div>
-          <p>{esc(c['reasoning'])}</p>
-          {f'<div class="kv" style="font-size:0.8rem;"><strong>Sources :</strong> {linkify_urls(c["sources"])}</div>' if c.get("sources") else ''}
+          <p>{linkify_urls_and_ids(c.get('reasoning', ''), valid_ids, "../")}</p>
+          {f'<div class="kv"><strong>Questions :</strong> {q_html}</div>' if q_html else ''}
+          {f'<div class="kv"><strong>Sources :</strong> {linkify_urls_and_ids(c["sources"], valid_ids, "../")}</div>' if c.get('sources') else ''}
+          {render_tags_row(tags)}
         </article>""")
 
     corr_body = f"""
-    <h1 style="margin-top:0;">🔗 Corrélations transversales ({len(correlations)})</h1>
-    <div class="filters">
-      <input id="q" type="search" placeholder="Rechercher par ID (D-0042, C-0088) ou mot-clé…">
-      <select data-filter-key="linktype">
-        <option value="">Tous les types de lien</option>
-        {''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in link_types)}
-      </select>
-      <select data-filter-key="conf">
-        <option value="">Toutes les confiances</option>
-        {''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in confs)}
-      </select>
-      <span id="visible-count" class="count-pill"></span>
+    <section class="page-header">
+      <div class="eyebrow">Liens transversaux</div>
+      <h1>🔗 Corrélations transversales ({len(correlations)})</h1>
+      <p class="lead">Connexions argumentées entre découvertes, phénomènes, questions et hypothèses, pondérées par niveau de confiance.</p>
+      <div class="cta-row">
+        <a class="btn primary sm" href="../graph/index.html">🕸️ Ouvrir dans le graphe interactif ({len(graph_nodes)} nœuds · {len(graph_edges)} liens)</a>
+      </div>
+    </section>
+    <div data-filterable>
+      <div class="filters">
+        <div class="field grow">
+          <label for="search-input">Recherche</label>
+          <input id="search-input" type="search" placeholder="Filtrer par ID (D-, P-, C-), argumentaire ou question…">
+        </div>
+        <div class="field">
+          <label for="filter-link">Type de lien</label>
+          <select id="filter-link" data-filter="link"><option value="">Tous les types</option>{''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in link_types)}</select>
+        </div>
+        <div class="field">
+          <label for="filter-conf">Confiance</label>
+          <select id="filter-conf" data-filter="conf"><option value="">Toutes confiances</option>{''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in confs)}</select>
+        </div>
+        <div class="filter-meta">
+          <span id="active-tag-wrap"></span>
+          <button id="reset-filters" class="btn sm" type="button" style="display:none;">Réinitialiser</button>
+          <span id="filter-count" class="count-pill" aria-live="polite"></span>
+        </div>
+      </div>
+      <section class="grid-2">{''.join(c_cards)}</section>
+      <div id="empty-state" class="empty-state">Aucune corrélation ne correspond aux filtres sélectionnés.</div>
     </div>
-    <section class="grid-2" data-filter-list>{''.join(c_cards)}</section>
     """
-    write_page("correlations/index.html", render_page("Corrélations", "correlations", 1, corr_body))
+    write_page(
+        "correlations/index.html",
+        render_page(
+            "Corrélations",
+            f"Explorer les {len(correlations)} corrélations transversales de Rhizome par type de lien et niveau de confiance.",
+            "correlations",
+            1,
+            "correlations/index.html",
+            corr_body,
+        ),
+    )
 
-    # 6. GRANDES QUESTIONS
+    # 5. INTERACTIVE GRAPH PAGE
+    graph_domains = sorted({n["domain"] for n in graph_nodes if n.get("domain")})
+    graph_body = f"""
+    <section class="page-header">
+      <div class="eyebrow">Exploration visuelle</div>
+      <h1>🕸️ Graphe interactif des corrélations</h1>
+      <p class="lead">Visualisation force-directed des connexions entre découvertes (D), phénomènes (P), hypothèses (H) et questions (Q) reliés par les corrélations (C-xxxx).</p>
+      <div class="header-stats">
+        <span id="graph-stats" class="badge id">{len(graph_nodes)} nœuds · {len(graph_edges)} corrélations</span>
+      </div>
+    </section>
+
+    <div class="filters" aria-label="Filtres du graphe">
+      <div class="field grow">
+        <label for="graph-search">Localiser un nœud</label>
+        <input id="graph-search" type="search" placeholder="ID ou mot-clé (ex. D-0001, P-01, Hubble, horloge)…">
+      </div>
+      <div class="field">
+        <label for="graph-domain">Domaine</label>
+        <select id="graph-domain"><option value="">Tous les domaines</option>{''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in graph_domains)}</select>
+      </div>
+      <div class="field">
+        <label for="graph-conf">Confiance des liens</label>
+        <select id="graph-conf"><option value="">Toutes</option>{''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in confs)}</select>
+      </div>
+      <div class="field">
+        <label for="graph-link">Type de lien</label>
+        <select id="graph-link"><option value="">Tous</option>{''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in link_types)}</select>
+      </div>
+      <div class="field">
+        <label>Types de nœuds</label>
+        <div class="check-group">
+          <label class="check-pill"><input type="checkbox" data-kind="discovery" checked> D</label>
+          <label class="check-pill"><input type="checkbox" data-kind="phenomenon" checked> P</label>
+          <label class="check-pill"><input type="checkbox" data-kind="hypothesis" checked> H</label>
+          <label class="check-pill"><input type="checkbox" data-kind="question" checked> Q</label>
+        </div>
+      </div>
+    </div>
+
+    <section class="graph-shell">
+      <div class="graph-stage">
+        <div class="graph-hud">
+          <button id="graph-zoom-in" class="icon-btn" type="button" aria-label="Zoomer">+</button>
+          <button id="graph-zoom-out" class="icon-btn" type="button" aria-label="Dézoomer">−</button>
+          <button id="graph-reset" class="icon-btn" type="button" aria-label="Réinitialiser la vue">⟳</button>
+          <button id="graph-pause" class="icon-btn" type="button">⏸ Pause</button>
+        </div>
+        <canvas id="rhizome-graph-canvas" role="img" aria-label="Graphe interactif des corrélations Rhizome"></canvas>
+        <div class="graph-legend" aria-label="Légende du graphe">
+          <span class="legend-item"><span class="legend-dot" style="background:#38bdf8"></span> Découverte (D)</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#a78bfa"></span> Phénomène (P)</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#34d399"></span> Hypothèse (H)</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#fbbf24"></span> Question (Q)</span>
+        </div>
+      </div>
+      <aside id="graph-detail-panel" class="graph-panel" aria-live="polite"></aside>
+    </section>
+    """
+    write_page(
+        "graph/index.html",
+        render_page(
+            "Graphe des corrélations",
+            f"Graphe interactif force-directed de {len(graph_nodes)} nœuds et {len(graph_edges)} corrélations dans Rhizome.",
+            "graph",
+            1,
+            "graph/index.html",
+            graph_body,
+            extra_scripts=["assets/graph.js"],
+        ),
+    )
+
+    # 6. HYPOTHESES
+    h_statuses = sorted({h.get("status", "") for h in hypotheses if h.get("status")})
+    h_authors = sorted({h.get("author", "") for h in hypotheses if h.get("author")})
+    h_cards = []
+    for h in hypotheses:
+        hid = h["id"]
+        tags = [t for t in [h.get("status"), h.get("author")] if t]
+        tags += [x for x in ID_TOKEN_RE.findall(str(h.get("related_ids", ""))) if x.startswith(("Q-", "P-"))]
+        rel_html = render_related_chips(h.get("related_ids", ""), valid_ids, "../")
+        search_blob = f"{hid} {h.get('author','')} {h.get('status','')} {h.get('statement','')} {h.get('prediction','')} {h.get('related_ids','')}"
+        h_cards.append(f"""
+        <article class="card" id="{esc(hid)}" data-item data-status="{esc(h.get('status',''))}" data-author="{esc(h.get('author',''))}" data-tags="{esc('|'.join(tags))}" data-search="{esc(search_blob)}">
+          <div class="card-head">
+            <div class="meta-row">
+              <span class="badge id">{esc(hid)}</span>
+              <span class="badge {badge_cls(h.get('status',''))}">{esc(h.get('status',''))}</span>
+              <span class="badge purple">{esc(h.get('author',''))}</span>
+              <span class="badge">{esc(h.get('created_at',''))}</span>
+            </div>
+            {copy_btn(hid)}
+          </div>
+          <h3>{linkify_urls_and_ids(h.get('statement', ''), valid_ids, "../")}</h3>
+          <div class="kv"><strong>Prédiction testable :</strong> {linkify_urls_and_ids(h.get('prediction', ''), valid_ids, "../")}</div>
+          <div class="kv"><strong>Critère de réfutation :</strong> {linkify_urls_and_ids(h.get('falsification', ''), valid_ids, "../")}</div>
+          <div class="kv"><strong>Explication concurrente :</strong> {linkify_urls_and_ids(h.get('competing_explanation', ''), valid_ids, "../")}</div>
+          <div class="kv"><strong>Prochain test / expérience :</strong> {linkify_urls_and_ids(h.get('next_test', ''), valid_ids, "../")}</div>
+          {f'<div class="kv"><strong>Éléments liés :</strong> {rel_html}</div>' if rel_html else ''}
+          {f'<div class="kv"><strong>Sources :</strong> {linkify_urls_and_ids(h["sources"], valid_ids, "../")}</div>' if h.get('sources') else ''}
+          {render_tags_row(tags)}
+        </article>""")
+
+    hyp_body = f"""
+    <section class="page-header">
+      <div class="eyebrow">Protocole de réfutabilité</div>
+      <h1>🧪 Hypothèses testables &amp; réfutables ({len(hypotheses)})</h1>
+      <p class="lead">Chaque hypothèse explicite une prédiction mesurable, un critère de réfutation, une explication concurrente et un prochain test.</p>
+      <div class="header-stats">
+        {''.join(f'<span class="badge {badge_cls(k)}">{esc(k)} : {v}</span>' for k, v in stats.get('hypotheses_by_status', {}).items())}
+      </div>
+    </section>
+    <div data-filterable>
+      <div class="filters">
+        <div class="field grow">
+          <label for="search-input">Recherche</label>
+          <input id="search-input" type="search" placeholder="Filtrer les hypothèses (énoncé, prédiction, ID)…">
+        </div>
+        <div class="field">
+          <label for="filter-status">État</label>
+          <select id="filter-status" data-filter="status"><option value="">Tous les états</option>{''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in h_statuses)}</select>
+        </div>
+        <div class="field">
+          <label for="filter-author">Auteur</label>
+          <select id="filter-author" data-filter="author"><option value="">Tous les auteurs</option>{''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in h_authors)}</select>
+        </div>
+        <div class="filter-meta">
+          <span id="active-tag-wrap"></span>
+          <button id="reset-filters" class="btn sm" type="button" style="display:none;">Réinitialiser</button>
+          <span id="filter-count" class="count-pill" aria-live="polite"></span>
+        </div>
+      </div>
+      <section class="grid-2">{''.join(h_cards)}</section>
+      <div id="empty-state" class="empty-state">Aucune hypothèse ne correspond aux filtres sélectionnés.</div>
+    </div>
+    """
+    write_page(
+        "hypotheses/index.html",
+        render_page(
+            "Hypothèses",
+            f"Les {len(hypotheses)} hypothèses testables et réfutables de Rhizome, filtrables par état et auteur.",
+            "hypotheses",
+            1,
+            "hypotheses/index.html",
+            hyp_body,
+        ),
+    )
+
+    # 7. QUESTIONS
+    q_convs = sorted({q.get("convergence_index", "") for q in questions if q.get("convergence_index")})
     q_cards = []
     for q in questions:
+        qid = q["id"]
+        tags = [f"Convergence : {q.get('convergence_index')}"] if q.get("convergence_index") else []
+        search_blob = f"{qid} {q.get('question','')} {q.get('consensus','')} {q.get('main_hypotheses','')}"
         q_cards.append(f"""
-        <article class="card">
-          <div class="meta-row">
-            <span class="badge id">{esc(q['id'])}</span>
-            <span class="badge purple">Convergence : {esc(q['convergence_index'])}</span>
-            <span class="badge">{esc(q['discoveries_count'])} déc. · {esc(q['correlations_count'])} corr.</span>
+        <article class="card" id="{esc(qid)}" data-item data-conv="{esc(q.get('convergence_index',''))}" data-tags="{esc('|'.join(tags))}" data-search="{esc(search_blob)}">
+          <div class="card-head">
+            <div class="meta-row">
+              <span class="badge id">{esc(qid)}</span>
+              <span class="badge {badge_cls(q.get('convergence_index',''))}">Convergence : {esc(q.get('convergence_index',''))}</span>
+              <span class="badge">{esc(q.get('discoveries_count',''))} déc. · {esc(q.get('correlations_count',''))} corr.</span>
+            </div>
+            {copy_btn(qid)}
           </div>
-          <h3>{esc(q['question'])}</h3>
-          <div class="kv"><strong>État du consensus :</strong> {esc(q['consensus'])}</div>
-          <div class="kv"><strong>Hypothèses principales :</strong> {esc(q['main_hypotheses'])}</div>
-          <details class="expand">
-            <summary>Preuves pour &amp; contre</summary>
-            <div class="kv"><strong>Preuves pour :</strong> {esc(q['evidence_for'])}</div>
-            <div class="kv"><strong>Preuves contre :</strong> {esc(q['evidence_against'])}</div>
-          </details>
+          <h3>{esc(q.get('question',''))}</h3>
+          <div class="kv"><strong>Consensus :</strong> {linkify_urls_and_ids(q.get('consensus', ''), valid_ids, "../")}</div>
+          <div class="kv"><strong>Hypothèses principales :</strong> {linkify_urls_and_ids(q.get('main_hypotheses', ''), valid_ids, "../")}</div>
+          <div class="kv"><strong>Arguments pour :</strong> {linkify_urls_and_ids(q.get('evidence_for', ''), valid_ids, "../")}</div>
+          <div class="kv"><strong>Arguments contre :</strong> {linkify_urls_and_ids(q.get('evidence_against', ''), valid_ids, "../")}</div>
+          {render_tags_row(tags)}
         </article>""")
-    write_page("questions/index.html", render_page("Grandes Questions", "questions", 1, f'<h1 style="margin-top:0;">❓ Grandes Questions ({len(questions)})</h1><section class="grid-2">{"".join(q_cards)}</section>'))
 
-    # 7. PHENOMENA
+    q_body = f"""
+    <section class="page-header">
+      <div class="eyebrow">Taxonomie ouverte</div>
+      <h1>❓ Grandes Questions ({len(questions)})</h1>
+      <p class="lead">Synthèse évolutive du consensus, des hypothèses concurrentes et de l'indice de convergence sur les grandes questions ouvertes.</p>
+    </section>
+    <div data-filterable>
+      <div class="filters">
+        <div class="field grow">
+          <label for="search-input">Recherche</label>
+          <input id="search-input" type="search" placeholder="Filtrer les grandes questions (temps, conscience, gravité, Q-01)…">
+        </div>
+        <div class="field">
+          <label for="filter-conv">Indice de convergence</label>
+          <select id="filter-conv" data-filter="conv"><option value="">Tous les indices</option>{''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in q_convs)}</select>
+        </div>
+        <div class="filter-meta">
+          <span id="active-tag-wrap"></span>
+          <button id="reset-filters" class="btn sm" type="button" style="display:none;">Réinitialiser</button>
+          <span id="filter-count" class="count-pill" aria-live="polite"></span>
+        </div>
+      </div>
+      <section class="grid-2">{''.join(q_cards)}</section>
+      <div id="empty-state" class="empty-state">Aucune question ne correspond aux filtres sélectionnés.</div>
+    </div>
+    """
+    write_page(
+        "questions/index.html",
+        render_page(
+            "Grandes Questions",
+            f"Les {len(questions)} grandes questions ouvertes de Rhizome avec état du consensus et indice de convergence.",
+            "questions",
+            1,
+            "questions/index.html",
+            q_body,
+        ),
+    )
+
+    # 8. PHENOMENA
+    p_domains = sorted({p.get("domain", "") for p in phenomena if p.get("domain")})
+    p_statuses = sorted({p.get("status", "") for p in phenomena if p.get("status")})
     p_cards = []
     for p in phenomena:
-        src = f'<a href="{esc(p["source_url"])}" target="_blank" rel="noopener noreferrer">Référence ↗</a>' if p.get("source_url","").startswith("http") else ""
+        pid = p["id"]
+        q_ids = ID_TOKEN_RE.findall(str(p.get("questions", "")))
+        tags = [t for t in [p.get("domain"), p.get("status")] if t] + q_ids
+        q_html = render_related_chips(p.get("questions", ""), valid_ids, "../")
+        search_blob = f"{pid} {p.get('phenomenon','')} {p.get('domain','')} {p.get('description','')} {p.get('explanations','')} {p.get('questions','')}"
         p_cards.append(f"""
-        <article class="card">
-          <div class="meta-row">
-            <span class="badge id">{esc(p['id'])}</span>
-            <span class="badge purple">{esc(p['domain'])}</span>
-            <span class="badge {badge_cls(p['status'])}">{esc(p['status'])}</span>
+        <article class="card" id="{esc(pid)}" data-item data-domain="{esc(p.get('domain',''))}" data-status="{esc(p.get('status',''))}" data-tags="{esc('|'.join(tags))}" data-search="{esc(search_blob)}">
+          <div class="card-head">
+            <div class="meta-row">
+              <span class="badge id">{esc(pid)}</span>
+              <span class="badge purple">{esc(p.get('domain',''))}</span>
+              <span class="badge {badge_cls(p.get('status',''))}">{esc(p.get('status',''))}</span>
+              <span class="badge">{esc(p.get('discoveries_count',''))} déc.</span>
+            </div>
+            {copy_btn(pid)}
           </div>
-          <h3>{esc(p['phenomenon'])}</h3>
-          <p>{esc(p['description'])}</p>
-          <div class="kv"><strong>Pistes d'explication :</strong> {esc(p['explanations'])}</div>
-          <div class="meta-row">{src} {f'<span class="badge">Questions: {esc(p["questions"])}</span>' if p.get("questions") else ''}</div>
+          <h3>{esc(p.get('phenomenon',''))}</h3>
+          <p>{linkify_urls_and_ids(p.get('description', ''), valid_ids, "../")}</p>
+          <div class="kv"><strong>Explications envisagées :</strong> {linkify_urls_and_ids(p.get('explanations', ''), valid_ids, "../")}</div>
+          {f'<div class="kv"><strong>Questions liées :</strong> {q_html}</div>' if q_html else ''}
+          {f'<div class="kv"><strong>Source :</strong> {linkify_urls_and_ids(p["source_url"], valid_ids, "../")}</div>' if p.get('source_url') else ''}
+          {render_tags_row(tags)}
         </article>""")
-    write_page("phenomena/index.html", render_page("Phénomènes inexpliqués", "phenomena", 1, f'<h1 style="margin-top:0;">✨ Phénomènes inexpliqués ({len(phenomena)})</h1><section class="grid-2">{"".join(p_cards)}</section>'))
 
-    # 8. EXPERIMENTS
-    exp_html = (
-        '<h1 style="margin-top:0;">⚙️ Laboratoire &amp; Expérimentations</h1>'
-        + f'<section class="prose">{md_to_html((ROOT / "experiments" / "ROADMAP.md").read_text(encoding="utf-8"))}</section>'
-        + f'<section class="prose">{md_to_html((ROOT / "experiments" / "README.md").read_text(encoding="utf-8"))}</section>'
+    p_body = f"""
+    <section class="page-header">
+      <div class="eyebrow">Anomalies &amp; phénomènes</div>
+      <h1>✨ Phénomènes inexpliqués suivis ({len(phenomena)})</h1>
+      <p class="lead">Tensions observationnelles, anomalies expérimentales et phénomènes ouverts suivis au fil de la veille.</p>
+    </section>
+    <div data-filterable>
+      <div class="filters">
+        <div class="field grow">
+          <label for="search-input">Recherche</label>
+          <input id="search-input" type="search" placeholder="Filtrer les phénomènes (Hubble, P-01, matière noire)…">
+        </div>
+        <div class="field">
+          <label for="filter-domain">Domaine</label>
+          <select id="filter-domain" data-filter="domain"><option value="">Tous les domaines</option>{''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in p_domains)}</select>
+        </div>
+        <div class="field">
+          <label for="filter-status">Statut</label>
+          <select id="filter-status" data-filter="status"><option value="">Tous les statuts</option>{''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in p_statuses)}</select>
+        </div>
+        <div class="filter-meta">
+          <span id="active-tag-wrap"></span>
+          <button id="reset-filters" class="btn sm" type="button" style="display:none;">Réinitialiser</button>
+          <span id="filter-count" class="count-pill" aria-live="polite"></span>
+        </div>
+      </div>
+      <section class="grid-2">{''.join(p_cards)}</section>
+      <div id="empty-state" class="empty-state">Aucun phénomène ne correspond aux filtres sélectionnés.</div>
+    </div>
+    """
+    write_page(
+        "phenomena/index.html",
+        render_page(
+            "Phénomènes",
+            f"Les {len(phenomena)} phénomènes inexpliqués suivis dans Rhizome, filtrables par domaine et statut.",
+            "phenomena",
+            1,
+            "phenomena/index.html",
+            p_body,
+        ),
     )
-    write_page("experiments/index.html", render_page("Expériences", "experiments", 1, exp_html))
 
-    # 9. BRAINSTORM
-    rfc_blocks = []
-    for rfc in sorted((ROOT / "brainstorm").glob("RFC-*.md")):
-        if rfc.name == "RFC-TEMPLATE.md":
+    # 9. EXPERIMENTS
+    exp_body = f"""
+    <section class="page-header">
+      <div class="eyebrow">Laboratoire numérique</div>
+      <h1>⚗️ Laboratoire d'expérimentations</h1>
+      <p class="lead">Protocoles, simulations numériques et roadmap expérimentale destinés à tester et falsifier les hypothèses H-xxxx.</p>
+    </section>
+    <section class="prose">{md_to_html((ROOT / "experiments" / "README.md").read_text(encoding="utf-8"), "experiments")}</section>
+    <section class="prose">{md_to_html((ROOT / "experiments" / "ROADMAP.md").read_text(encoding="utf-8"), "experiments")}</section>
+    """
+    write_page(
+        "experiments/index.html",
+        render_page(
+            "Expériences",
+            "Laboratoire d'expérimentations, protocoles et roadmap R&D de Rhizome.",
+            "experiments",
+            1,
+            "experiments/index.html",
+            exp_body,
+        ),
+    )
+
+    # 10. BRAINSTORM
+    rfc_sections = []
+    for p in sorted((ROOT / "brainstorm").glob("RFC-*.md")):
+        if p.name == "RFC-TEMPLATE.md":
             continue
-        rfc_blocks.append(f'<section class="prose">{md_to_html(rfc.read_text(encoding="utf-8"))}</section>')
-    bs_html = (
-        '<h1 style="margin-top:0;">💡 Brainstorm &amp; RFC</h1>'
-        + f'<section class="prose">{md_to_html((ROOT / "brainstorm" / "README.md").read_text(encoding="utf-8"))}</section>'
-        + "".join(rfc_blocks)
+        rid = p.stem.split("-")[0] + "-" + p.stem.split("-")[1] if len(p.stem.split("-")) >= 2 else p.stem
+        rfc_sections.append(
+            f'<section class="prose" id="{esc(rid)}">{md_to_html(p.read_text(encoding="utf-8"), "brainstorm")}</section>'
+        )
+    bs_body = f"""
+    <section class="page-header">
+      <div class="eyebrow">Idées &amp; RFC</div>
+      <h1>💡 Brainstorm, Exercices de pensée &amp; RFC</h1>
+      <p class="lead">Intuitions brutes, exercices de pensée et demandes de commentaires (RFC) sur l'architecture et la recherche.</p>
+    </section>
+    <section class="prose">{md_to_html((ROOT / "brainstorm" / "README.md").read_text(encoding="utf-8"), "brainstorm")}</section>
+    {''.join(rfc_sections)}
+    """
+    write_page(
+        "brainstorm/index.html",
+        render_page(
+            "Brainstorm",
+            "Brainstorm, exercices de pensée et RFC de Rhizome.",
+            "brainstorm",
+            1,
+            "brainstorm/index.html",
+            bs_body,
+        ),
     )
-    write_page("brainstorm/index.html", render_page("Brainstorm", "brainstorm", 1, bs_html))
 
-    # 10. GOVERNANCE & AGENT REVIEWS
+    # 11. GOVERNANCE & REVIEWS
+    rev_statuses = sorted({r.get("status", "") for r in reviews if r.get("status")})
+    rev_authors = sorted({r.get("author", "") for r in reviews if r.get("author")})
     rev_cards = []
     for r in reversed(reviews):
+        rid = r["id"]
+        tags = [t for t in [r.get("status"), r.get("priority"), r.get("author")] if t]
+        targets_html = render_related_chips(r.get("target_ids", ""), valid_ids, "../")
+        search_blob = f"{rid} {r.get('author','')} {r.get('review_type','')} {r.get('target_ids','')} {r.get('proposed_action','')} {r.get('comment','')} {r.get('response','')}"
         rev_cards.append(f"""
-        <article class="card">
-          <div class="meta-row">
-            <span class="badge id">{esc(r['id'])}</span>
-            <span class="badge {badge_cls(r['status'])}">{esc(r['status'])}</span>
-            <span class="badge purple">{esc(r['author'])}</span>
-            <span class="badge">{esc(r['date'])}</span>
-            <span class="badge">Cibles : {esc(r['target_ids'])}</span>
+        <article class="card" id="{esc(rid)}" data-item data-status="{esc(r.get('status',''))}" data-author="{esc(r.get('author',''))}" data-tags="{esc('|'.join(tags))}" data-search="{esc(search_blob)}">
+          <div class="card-head">
+            <div class="meta-row">
+              <span class="badge id">{esc(rid)}</span>
+              <span class="badge {badge_cls(r.get('status',''))}">{esc(r.get('status',''))}</span>
+              <span class="badge purple">{esc(r.get('author',''))}</span>
+              {f'<span class="badge">{esc(r["priority"])}</span>' if r.get('priority') else ''}
+              <span class="badge">{esc(r.get('date',''))}</span>
+            </div>
+            {copy_btn(rid)}
           </div>
-          <h3>{esc(r['proposed_action'] or r['review_type'])}</h3>
-          <p>{esc(r['comment'])}</p>
-          {f'<div class="kv"><strong>Arbitrage :</strong> {esc(r["response"])}</div>' if r.get("response") else ''}
+          <h3>{linkify_urls_and_ids(r.get('proposed_action') or r.get('review_type', ''), valid_ids, "../")}</h3>
+          {f'<div class="kv"><strong>Cibles :</strong> {targets_html}</div>' if targets_html else ''}
+          <p style="margin-top:8px;">{linkify_urls_and_ids(r.get('comment', ''), valid_ids, "../")}</p>
+          {f'<div class="kv"><strong>Arbitrage :</strong> {linkify_urls_and_ids(r["response"], valid_ids, "../")}</div>' if r.get('response') else ''}
+          {render_tags_row(tags)}
         </article>""")
 
-    gov_html = (
-        '<h1 style="margin-top:0;">🧭 Gouvernance, AGENTS.md &amp; Revues multi-agents</h1>'
-        + f'<section class="prose">{md_to_html((ROOT / "AGENTS.md").read_text(encoding="utf-8"))}</section>'
-        + f'<section class="prose">{md_to_html((ROOT / "governance" / "RACI.md").read_text(encoding="utf-8"))}</section>'
-        + f'<section class="prose">{md_to_html((ROOT / "governance" / "PLANNING.md").read_text(encoding="utf-8"))}</section>'
-        + f'<section class="prose">{md_to_html((ROOT / "governance" / "VALIDATION.md").read_text(encoding="utf-8"))}</section>'
-        + f'<section class="prose">{md_to_html((ROOT / "governance" / "ROADMAP.md").read_text(encoding="utf-8"))}</section>'
-        + f'<h2 class="section-title">Revues &amp; audits des agents ({len(reviews)})</h2>'
-        + f'<section class="grid-2">{"".join(rev_cards)}</section>'
-    )
-    write_page("governance/index.html", render_page("Gouvernance", "governance", 1, gov_html))
+    gov_body = f"""
+    <section class="page-header">
+      <div class="eyebrow">Organisation autonome</div>
+      <h1>🧭 Gouvernance, AGENTS.md &amp; Revues multi-agents</h1>
+      <p class="lead">Règles de gouvernance, matrice RACI, cadence de veille et registre complet des audits méthodologiques ({len(reviews)} revues).</p>
+      <div class="header-stats">
+        <span class="badge">{len(reviews)} revues</span>
+        <span class="badge warn">{stats.get('open_reviews', 0)} ouvertes</span>
+      </div>
+    </section>
 
-    print(f"Built static site in {SITE} ({len(list(SITE.rglob('*.html')))} HTML pages including recaps).")
+    <h2 class="section-title">Revues &amp; audits des agents ({len(reviews)})</h2>
+    <div data-filterable>
+      <div class="filters">
+        <div class="field grow">
+          <label for="search-input">Recherche</label>
+          <input id="search-input" type="search" placeholder="Filtrer les revues (COM-xxxx, cible, auteur, commentaire)…">
+        </div>
+        <div class="field">
+          <label for="filter-status">Statut</label>
+          <select id="filter-status" data-filter="status"><option value="">Tous les statuts</option>{''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in rev_statuses)}</select>
+        </div>
+        <div class="field">
+          <label for="filter-author">Auteur</label>
+          <select id="filter-author" data-filter="author"><option value="">Tous les auteurs</option>{''.join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in rev_authors)}</select>
+        </div>
+        <div class="filter-meta">
+          <span id="active-tag-wrap"></span>
+          <button id="reset-filters" class="btn sm" type="button" style="display:none;">Réinitialiser</button>
+          <span id="filter-count" class="count-pill" aria-live="polite"></span>
+        </div>
+      </div>
+      <section class="grid-2">{''.join(rev_cards)}</section>
+      <div id="empty-state" class="empty-state">Aucune revue ne correspond aux filtres sélectionnés.</div>
+    </div>
+
+    <h2 class="section-title">Documents de gouvernance</h2>
+    <section class="prose">{md_to_html((ROOT / "AGENTS.md").read_text(encoding="utf-8"), "")}</section>
+    <section class="prose">{md_to_html((ROOT / "governance" / "RACI.md").read_text(encoding="utf-8"), "governance")}</section>
+    <section class="prose">{md_to_html((ROOT / "governance" / "PLANNING.md").read_text(encoding="utf-8"), "governance")}</section>
+    <section class="prose">{md_to_html((ROOT / "governance" / "VALIDATION.md").read_text(encoding="utf-8"), "governance")}</section>
+    <section class="prose">{md_to_html((ROOT / "governance" / "ROADMAP.md").read_text(encoding="utf-8"), "governance")}</section>
+    """
+    write_page(
+        "governance/index.html",
+        render_page(
+            "Gouvernance",
+            f"Gouvernance multi-agents (AGENTS.md, RACI, planning) et {len(reviews)} revues méthodologiques de Rhizome.",
+            "governance",
+            1,
+            "governance/index.html",
+            gov_body,
+        ),
+    )
+
+    print(
+        f"Built static site in {SITE} ({len(list(SITE.rglob('*.html')))} HTML pages, "
+        f"{len(search_items)} search entries, {len(graph_nodes)} graph nodes, {len(graph_edges)} graph edges)."
+    )
+
 
 if __name__ == "__main__":
     main()

@@ -6,9 +6,9 @@
 
 | Outil | Description |
 | :--- | :--- |
-| `search_rhizome` | Recherche plein texte sur toute la base (filtrable par type : `discovery`, `correlation`, `hypothesis`, `review`, `question`, `phenomenon`, `journal`). |
-| `get_entry` | Récupère la fiche complète d'un ID précis (`D-0118`, `H-0002`, `COM-0006`, `C-0088`, `Q-01`, `RFC-0001`, etc.). |
-| `list_hypotheses` | Liste les hypothèses `H-xxxx` avec filtres optionnels par `status` ou `author`. |
+| `search_rhizome` | Recherche plein texte **insensible aux accents** sur toute la base (filtrable par type : `discovery`, `correlation`, `hypothesis`, `review`, `question`, `phenomenon`, `journal`, `recap`, avec paramètre `limit` entier entre 1 et 50). |
+| `get_entry` | Récupère la fiche complète d'un ID précis (`D-0118`, `H-0002`, `COM-0006`, `C-0088`, `Q-01`, `P-07`, `J-0008`, `R-0002`, `R-0001-NOV`, `RFC-0001`, etc.). |
+| `list_hypotheses` | Liste les hypothèses `H-xxxx` avec filtres optionnels (insensibles aux accents) par `status` ou `author`. |
 | `list_open_reviews` | Liste les revues d'agents `COM-xxxx` en statut `Nouveau` ou `En cours` (ou toutes avec `include_all: true`). |
 | `list_experiments` | Liste les expériences `EXP-xxxx` et la roadmap expérimentale. |
 | `get_stats` | Retourne les compteurs globaux, la répartition par domaine/statut/niveau de preuve et les prochains IDs libres. |

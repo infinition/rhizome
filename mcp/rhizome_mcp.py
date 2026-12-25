@@ -158,6 +158,26 @@ def tool_search_rhizome(args: dict):
                     "status": it.get("status", ""),
                     "score": score,
                 })
+    idx = load_json("index.json", {})
+    for bucket, kind in (("rfcs", "rfc"), ("experiments", "experiment")):
+        if kind_filter and kind != kind_filter:
+            continue
+        for it in idx.get("entities", {}).get(bucket, []):
+            content = ""
+            rel = str(it.get("file") or "")
+            md_path = ROOT / rel if rel else None
+            if md_path is not None and md_path.is_file():
+                content = md_path.read_text(encoding="utf-8")
+            blob = normalize_text(json.dumps(it, ensure_ascii=False) + "\n" + content)
+            score = sum(blob.count(t) for t in terms)
+            if all(t in blob for t in terms) and score > 0:
+                hits.append({
+                    "id": it.get("id"),
+                    "kind": kind,
+                    "title": it.get("title") or "",
+                    "status": it.get("status", ""),
+                    "score": score,
+                })
     hits.sort(key=lambda x: (-x["score"], str(x["id"])))
     return {"query": raw_query, "total_matches": len(hits), "results": hits[:limit]}
 
@@ -218,14 +238,14 @@ def tool_list_experiments(_args: dict):
 TOOLS = [
     {
         "name": "search_rhizome",
-        "description": "Accent-insensitive full-text search across Rhizome discoveries, correlations, hypotheses, reviews, questions, phenomena, journal, and recaps.",
+        "description": "Accent-insensitive full-text search across Rhizome discoveries, correlations, hypotheses, reviews, questions, phenomena, journal, recaps, RFCs, and experiments.",
         "inputSchema": {
             "type": "object",
             "properties": {
                 "query": {"type": "string", "description": "Search keywords (space-separated AND terms, accent-insensitive)."},
                 "kind": {
                     "type": "string",
-                    "description": "Optional filter: discovery | correlation | hypothesis | review | question | phenomenon | journal | recap",
+                    "description": "Optional filter: discovery | correlation | hypothesis | review | question | phenomenon | journal | recap | rfc | experiment",
                 },
                 "limit": {"type": "integer", "description": "Max results (integer, default 15, max 50)."},
             },

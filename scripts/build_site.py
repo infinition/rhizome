@@ -343,7 +343,7 @@ def render_page(
     canonical = SITE_BASE + ("" if rel_url == "index.html" else rel_url)
     scripts_html = "".join(f'\n  <script src="{prefix}{s}"></script>' for s in (extra_scripts or []))
 
-    search_cats = ["Tout", "Découverte", "Corrélation", "Hypothèse", "Question", "Phénomène", "Revue", "Journal", "Récap", "RFC"]
+    search_cats = ["Tout", "Découverte", "Corrélation", "Hypothèse", "Question", "Phénomène", "Revue", "Journal", "Récap", "RFC", "Expérience"]
     cat_pills = "".join(
         f'<button type="button" class="cat-pill{" active" if c == "Tout" else ""}" data-cat="{esc(c)}">{esc(c)}</button>'
         for c in search_cats
@@ -598,6 +598,29 @@ def main():
             "domain": "",
             "url": f"brainstorm/index.html#{rfc['id']}",
             "search": norm_search(f"{rfc['id']} {rfc.get('title')} {rfc.get('author')} {rfc.get('status')}"),
+        })
+    for exp in experiments:
+        body = ""
+        rel = str(exp.get("file") or "")
+        fpath = ROOT / rel if rel else None
+        if fpath is not None and fpath.is_file():
+            body = fpath.read_text(encoding="utf-8")
+        tags = [t for t in [exp.get("status"), exp.get("author")] if t]
+        tags += ID_TOKEN_RE.findall(f"{exp.get('hypotheses', '')} {exp.get('related_ids', '')}")
+        search_items.append({
+            "id": exp["id"],
+            "kind": "experiment",
+            "category": "Expérience",
+            "title": exp.get("title", ""),
+            "description": clean_excerpt(exp.get("description") or exp.get("title", ""), 180),
+            "tags": list(dict.fromkeys(tags)),
+            "status": exp.get("status", ""),
+            "domain": "",
+            "url": exp.get("url") or f"experiments/index.html#{exp['id']}",
+            "search": norm_search(
+                f"{exp['id']} {exp.get('title')} {exp.get('author')} {exp.get('status')} "
+                f"{exp.get('hypotheses')} {exp.get('related_ids')} {exp.get('compute_target')} {body}"
+            ),
         })
     (SITE / "search-index.json").write_text(
         json.dumps(search_items, ensure_ascii=False, separators=(",", ":")),

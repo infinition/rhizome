@@ -1,0 +1,288 @@
+# data/sources.yml — Sources et requêtes de collecte de Rhizome
+#
+# Collecte par script et API, sans LLM, dédoublonnée par DOI ou identifiant arXiv.
+# Les résultats et échecs de chaque passage sont consignés dans data/coverage.json
+# (par jour et par source : récupérés, lus, retenus, échecs).
+#
+# Champs :
+#   id          identifiant stable de la source (clé utilisée dans coverage.json)
+#   type        arxiv | biorxiv | crossref | osf | openreview | collaboration
+#   chantiers   A (Physique, temps, conscience), B (Intelligence et machines), transversal
+#   endpoint    point d'accès public de l'API ou du flux
+#   requete     requête ou filtre appliqué
+#   dedoublonnage  clé de dédoublonnage (doi, arxiv_id, ou identifiant propre à la source)
+#   actif       true si la source est collectée
+
+schema_version: "1.0"
+updated_at: "2026-12-26"
+
+dedoublonnage:
+  cles: [doi, arxiv_id]
+  regle: "Un même DOI ou identifiant arXiv (sans numéro de version) n'est collecté qu'une fois, toutes sources confondues."
+
+echecs:
+  regle: "Un échec de collecte est rattrapé au passage suivant et reste listé dans coverage.json (pending_failures) tant qu'il ne l'est pas."
+
+chantiers:
+  A:
+    nom: "Physique, temps, conscience"
+    perimetre: "Quantique, gravité, cosmologie, particules, thermodynamique et temps, neurosciences de la conscience, existence et fondements, philosophie des sciences."
+  B:
+    nom: "Intelligence et machines"
+    perimetre: "Émergence de l'intelligence et de la conscience dans l'IA, world models, alternatives aux Transformers, apprentissage sans entraînement (ou presque), apprentissage continu et plasticité, robotique, neuromorphique."
+    priorite_experimentation: true
+  transversal:
+    nom: "Transversal"
+    perimetre: "Mathématiques, information, complexité, biologie et morphogenèse."
+
+sources:
+  # ---- arXiv ----
+  - id: arxiv-hep-th
+    type: arxiv
+    nom: "arXiv hep-th (physique théorique des hautes énergies)"
+    chantiers: [A]
+    endpoint: "https://export.arxiv.org/api/query"
+    requete: "cat:hep-th"
+    dedoublonnage: arxiv_id
+    actif: true
+  - id: arxiv-gr-qc
+    type: arxiv
+    nom: "arXiv gr-qc (relativité générale et cosmologie quantique)"
+    chantiers: [A]
+    endpoint: "https://export.arxiv.org/api/query"
+    requete: "cat:gr-qc"
+    dedoublonnage: arxiv_id
+    actif: true
+  - id: arxiv-quant-ph
+    type: arxiv
+    nom: "arXiv quant-ph (physique quantique)"
+    chantiers: [A]
+    endpoint: "https://export.arxiv.org/api/query"
+    requete: "cat:quant-ph"
+    dedoublonnage: arxiv_id
+    actif: true
+  - id: arxiv-astro-ph
+    type: arxiv
+    nom: "arXiv astro-ph (astrophysique, toutes sous-catégories)"
+    chantiers: [A]
+    endpoint: "https://export.arxiv.org/api/query"
+    requete: "cat:astro-ph.*"
+    dedoublonnage: arxiv_id
+    actif: true
+  - id: arxiv-cond-mat-stat-mech
+    type: arxiv
+    nom: "arXiv cond-mat.stat-mech (mécanique statistique)"
+    chantiers: [A, transversal]
+    endpoint: "https://export.arxiv.org/api/query"
+    requete: "cat:cond-mat.stat-mech"
+    dedoublonnage: arxiv_id
+    actif: true
+  - id: arxiv-q-bio-nc
+    type: arxiv
+    nom: "arXiv q-bio.NC (neurones et cognition)"
+    chantiers: [A]
+    endpoint: "https://export.arxiv.org/api/query"
+    requete: "cat:q-bio.NC"
+    dedoublonnage: arxiv_id
+    actif: true
+  - id: arxiv-cs-lg
+    type: arxiv
+    nom: "arXiv cs.LG (apprentissage automatique)"
+    chantiers: [B]
+    endpoint: "https://export.arxiv.org/api/query"
+    requete: "cat:cs.LG"
+    dedoublonnage: arxiv_id
+    actif: true
+  - id: arxiv-cs-ai
+    type: arxiv
+    nom: "arXiv cs.AI (intelligence artificielle)"
+    chantiers: [B]
+    endpoint: "https://export.arxiv.org/api/query"
+    requete: "cat:cs.AI"
+    dedoublonnage: arxiv_id
+    actif: true
+  - id: arxiv-cs-ne
+    type: arxiv
+    nom: "arXiv cs.NE (calcul neuronal et évolutif, neuromorphique)"
+    chantiers: [B]
+    endpoint: "https://export.arxiv.org/api/query"
+    requete: "cat:cs.NE"
+    dedoublonnage: arxiv_id
+    actif: true
+  - id: arxiv-cs-ro
+    type: arxiv
+    nom: "arXiv cs.RO (robotique)"
+    chantiers: [B]
+    endpoint: "https://export.arxiv.org/api/query"
+    requete: "cat:cs.RO"
+    dedoublonnage: arxiv_id
+    actif: true
+  - id: arxiv-math-ph
+    type: arxiv
+    nom: "arXiv math-ph (physique mathématique)"
+    chantiers: [transversal]
+    endpoint: "https://export.arxiv.org/api/query"
+    requete: "cat:math-ph"
+    dedoublonnage: arxiv_id
+    actif: true
+  - id: arxiv-nlin
+    type: arxiv
+    nom: "arXiv nlin (systèmes non linéaires, toutes sous-catégories)"
+    chantiers: [transversal]
+    endpoint: "https://export.arxiv.org/api/query"
+    requete: "cat:nlin.*"
+    dedoublonnage: arxiv_id
+    actif: true
+
+  # ---- bioRxiv ----
+  - id: biorxiv-neuroscience
+    type: biorxiv
+    nom: "bioRxiv — neurosciences"
+    chantiers: [A]
+    endpoint: "https://api.biorxiv.org/details/biorxiv"
+    requete: "category:neuroscience"
+    dedoublonnage: doi
+    actif: true
+
+  # ---- Crossref : grandes revues ----
+  - id: crossref-nature
+    type: crossref
+    nom: "Nature"
+    chantiers: [A, B, transversal]
+    endpoint: "https://api.crossref.org/journals/0028-0836/works"
+    issn: "0028-0836"
+    requete: "filter=from-created-date:<date du dernier passage réussi>"
+    dedoublonnage: doi
+    actif: true
+  - id: crossref-science
+    type: crossref
+    nom: "Science"
+    chantiers: [A, B, transversal]
+    endpoint: "https://api.crossref.org/journals/0036-8075/works"
+    issn: "0036-8075"
+    requete: "filter=from-created-date:<date du dernier passage réussi>"
+    dedoublonnage: doi
+    actif: true
+  - id: crossref-prl
+    type: crossref
+    nom: "Physical Review Letters (PRL)"
+    chantiers: [A]
+    endpoint: "https://api.crossref.org/journals/0031-9007/works"
+    issn: "0031-9007"
+    requete: "filter=from-created-date:<date du dernier passage réussi>"
+    dedoublonnage: doi
+    actif: true
+  - id: crossref-prx
+    type: crossref
+    nom: "Physical Review X (PRX)"
+    chantiers: [A]
+    endpoint: "https://api.crossref.org/journals/2160-3308/works"
+    issn: "2160-3308"
+    requete: "filter=from-created-date:<date du dernier passage réussi>"
+    dedoublonnage: doi
+    actif: true
+  - id: crossref-neuron
+    type: crossref
+    nom: "Neuron"
+    chantiers: [A]
+    endpoint: "https://api.crossref.org/journals/0896-6273/works"
+    issn: "0896-6273"
+    requete: "filter=from-created-date:<date du dernier passage réussi>"
+    dedoublonnage: doi
+    actif: true
+  - id: crossref-nature-neuroscience
+    type: crossref
+    nom: "Nature Neuroscience"
+    chantiers: [A]
+    endpoint: "https://api.crossref.org/journals/1097-6256/works"
+    issn: "1097-6256"
+    requete: "filter=from-created-date:<date du dernier passage réussi>"
+    dedoublonnage: doi
+    actif: true
+  - id: crossref-nature-machine-intelligence
+    type: crossref
+    nom: "Nature Machine Intelligence"
+    chantiers: [B]
+    endpoint: "https://api.crossref.org/journals/2522-5839/works"
+    issn: "2522-5839"
+    requete: "filter=from-created-date:<date du dernier passage réussi>"
+    dedoublonnage: doi
+    actif: true
+  - id: crossref-science-robotics
+    type: crossref
+    nom: "Science Robotics"
+    chantiers: [B]
+    endpoint: "https://api.crossref.org/journals/2470-9476/works"
+    issn: "2470-9476"
+    requete: "filter=from-created-date:<date du dernier passage réussi>"
+    dedoublonnage: doi
+    actif: true
+
+  # ---- Prépublications et registres ouverts ----
+  - id: osf-preprints
+    type: osf
+    nom: "OSF (Open Science Framework) — preprints et enregistrements"
+    chantiers: [A, B, transversal]
+    endpoint: "https://api.osf.io/v2/preprints/"
+    requete: "tri par date de publication décroissante ; filtre thématique à la lecture"
+    dedoublonnage: doi
+    actif: true
+  - id: openreview
+    type: openreview
+    nom: "OpenReview — soumissions et articles de conférences (IA)"
+    chantiers: [B]
+    endpoint: "https://api2.openreview.net/notes/search"
+    requete: "recherche par termes : world models, continual learning, plasticity, neuromorphic, transformer alternatives"
+    dedoublonnage: doi
+    actif: true
+
+  # ---- Collaborations ----
+  - id: collab-cern
+    type: collaboration
+    nom: "CERN (collaborations LHC : ATLAS, CMS, LHCb, ALICE)"
+    chantiers: [A]
+    endpoint: "https://home.cern/news"
+    requete: "publications et résultats annoncés ; articles associés récupérés via arXiv ou DOI"
+    dedoublonnage: doi
+    actif: true
+  - id: collab-lvk
+    type: collaboration
+    nom: "LIGO-Virgo-KAGRA"
+    chantiers: [A]
+    endpoint: "https://www.ligo.org/news.php"
+    requete: "détections et publications ; articles associés récupérés via arXiv ou DOI"
+    dedoublonnage: doi
+    actif: true
+  - id: collab-desi
+    type: collaboration
+    nom: "DESI (Dark Energy Spectroscopic Instrument)"
+    chantiers: [A]
+    endpoint: "https://www.desi.lbl.gov/category/news/"
+    requete: "publications de données ; articles associés récupérés via arXiv ou DOI"
+    dedoublonnage: doi
+    actif: true
+  - id: collab-euclid
+    type: collaboration
+    nom: "Euclid (ESA)"
+    chantiers: [A]
+    endpoint: "https://www.esa.int/Science_Exploration/Space_Science/Euclid"
+    requete: "publications de données ; articles associés récupérés via arXiv ou DOI"
+    dedoublonnage: doi
+    actif: true
+  - id: collab-jwst
+    type: collaboration
+    nom: "JWST (James Webb Space Telescope)"
+    chantiers: [A]
+    endpoint: "https://webbtelescope.org/news/news-releases"
+    requete: "résultats publiés ; articles associés récupérés via arXiv ou DOI"
+    dedoublonnage: doi
+    actif: true
+
+chasse_aux_oublis:
+  frequence: mensuelle
+  responsable: Singularity
+  cibles:
+    - "travaux anciens peu cités"
+    - "résultats négatifs"
+    - "disciplines voisines absentes"
+    - "rétractations et errata de ce qu'on cite déjà"

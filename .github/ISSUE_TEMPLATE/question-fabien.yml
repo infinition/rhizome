@@ -1,0 +1,22 @@
+name: Question de Fabien
+description: Déposer une question à traiter par l'équipe Rhizome.
+title: "[Question] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cette Issue est **publique** : tout ce qui est écrit ici est visible par tous.
+  - type: input
+    id: titre
+    attributes:
+      label: Question, en une ligne
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: Détails
+      description: Contexte, sources ou pistes éventuelles.
+    validations:
+      required: false

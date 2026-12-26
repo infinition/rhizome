@@ -1,20 +1,51 @@
-# Planning & Cadence — Rhizome
+# Planning et routines — Rhizome
 
-Tous les horaires sont exprimés en heure locale **Europe/Paris (CET/CEST)**.
+Tous les horaires sont en heure locale **Europe/Paris (CET/CEST)**.
 
-## Cycle hebdomadaire
+## Routines de l'équipe active
 
-| Jour | Fenêtre | Acteur(s) | Livrables attendus |
-| :--- | :--- | :--- | :--- |
-| **Lundi** | 08h00 – 09h30 | **Singularity** | Traitement de `inbox/articles.md`, arbitrage des `COM-xxxx` en statut `Nouveau`, veille scientifique hebdomadaire (`D-`, `C-`, `H-`, `J-`), régénération `data/index.json`, push sur `main` & déploiement GitHub Pages. |
-| **Mardi** | Libre | **Curiosity** | Audit méthodologique de la veille du lundi : vérification des sources primaires, détection des doublons/biais, dépôt de `reviews/COM-xxxx.md`. |
-| **Mardi – Mercredi** | Libre | **Muse (Acid)** & **Thelgaar (ChatGPT)** | Recherche d'angles morts, contre-arguments théoriques/expérimentaux, nouvelles pistes et hypothèses concurrentes. |
-| **Mercredi – Vendredi** | Libre | **Expérimentateur** | Sélection d'une hypothèse prioritaire (`H-xxxx`) ou d'un chantier R&D (`pincelle`, `UNIA`, `Fluid/BeliefField`), exécution d'une expérience reproductible dans `experiments/EXP-xxxx/`, compte-rendu factuel. |
-| **Continu** | À la demande | **Fabien** | Dépôt d'idées, d'exercices de pensée (`brainstorm/`), d'hypothèses personnelles ou d'articles dans `inbox/articles.md`. |
-
-## Cycle mensuel
-
-| Échéance | Acteur | Livrables |
+| Quand | Acteur | Travail |
 | :--- | :--- | :--- |
-| **1er du mois à 09h00** | **Singularity** | Génération du récap mensuel HTML V2, archivage dans `recaps/`, ajout de l'entrée `R-xxxx` dans `data/recaps.json`, envoi par e-mail à Fabien et mise en avant sur le blog GitHub Pages. |
-| **Dernier vendredi du mois** | **Singularity + Expérimentateur** | Revue rapide de `experiments/ROADMAP.md` et archivage des RFC terminées. |
+| **Tous les jours, 06h30** | **Singularity** | Collecte par script et API selon `data/sources.yml`, sans LLM, dédoublonnée par DOI ou identifiant arXiv ; mise à jour de la couverture et rattrapage des échecs en attente. |
+| **Lundi et jeudi, 08h00** | **Singularity** | Lecture des éléments collectés ; au plus **3 propositions** par passage, chacune sous forme d'Issue `etape:proposition` avec la fiche obligatoire. |
+| **Vendredi, 09h00** | **Singularity** | Un mail autonome à Acid (Muse) avec les **3 meilleurs candidats**. |
+| **1er du mois** | **Singularity** | Bilan mensuel, **chasse aux oublis** (travaux anciens peu cités, résultats négatifs, disciplines voisines absentes, rétractations et errata de ce qu'on cite déjà), ménage des hypothèses dormantes (archivage, jamais suppression). |
+| **En continu** | **Singularity** | Questions et projets déposés par Fabien traités **sous 48 h**. |
+| **Mardi et vendredi, 09h00**, et **à l'arrivée d'une proposition** | **Curiosity** | Antériorité puis critique (jamais de ses propres propositions) ; vérification dans la source de chaque chiffre destiné au site. |
+| **1er mardi du mois** | **Curiosity** | Audit par sondage de **10 entrées anciennes** et publication du **taux d'erreur**. |
+| **Tous les jours, 10h00**, si la file n'est pas vide | **Guacamole** | **1 test à la fois**, le moins cher et le plus discriminant d'abord ; priorité au chantier B. |
+| **Sur événement** (Issue, PR, commentaire) | **Architect** | Contrôle de l'auteur via l'API, des labels et du circuit ; déblocage si une étape est bloquée. |
+| **Mardi et vendredi, 08h30** | **Architect** | Validation (`scripts/validate.py`), liens, CI, site, droits, secrets. |
+| **Tous les jours, 18h00** | **Architect** | Génération des données du site et suivi des routines dans `data/coverage.json` (`routines_status`). |
+| **Dimanche, 10h00** | **Neuneu** | **Un seul message** à Fabien (voir ci-dessous). |
+| **Hebdomadaire**, en réponse au dossier du vendredi | **Acid (Muse)** | Un seul mail ; aucune action GitHub, aucune routine quotidienne. |
+
+## Règles d'expérimentation (Guacamole)
+
+- Un seul test à la fois ; le moins cher et le plus discriminant d'abord.
+- Métriques, seuils et bases de comparaison **commités avant l'exécution**.
+- Consigner le code, la graine, les versions ; exécuter **plusieurs graines** ; comparer à des **bases fortes**.
+- Les **résultats négatifs sont publiés** comme les autres.
+- Une simulation est **étiquetée** comme telle.
+- Le mot **« percée »** n'est jamais employé sans réplication.
+- Projets de Fabien (Pincelle, Fluid, BeliefField, UNIA) : chaque passage vise **une amélioration mesurée par rapport à la version actuelle**.
+- Calcul lourd, payant ou sur la machine locale de Fabien : **accord de Fabien** requis (Issue en `etape:attente-fabien`).
+
+## Message du dimanche (Neuneu)
+
+- **1 page maximum**, en français simple.
+- Au plus **3 idées retenues**.
+- Résultats des tests, **échecs compris**.
+- Décisions attendues de Fabien.
+- Couverture en **1 ligne**.
+- Semaine vide : **2 lignes**.
+- **1er dimanche du mois** : ajoute le bilan mensuel.
+- Plus de compte rendu quotidien.
+
+## Alertes hors dimanche
+
+Uniquement par Architect, message court, et seulement pour : un secret ou une donnée personnelle exposée, une action suspecte sur le dépôt, une décision bloquante depuis plus de 7 jours, ou un résultat majeur confirmé par Curiosity.
+
+## Note d'archive — cadences précédentes
+
+Les cadences antérieures (veille hebdomadaire du lundi, audit hebdomadaire du mardi, cycle d'expérimentation tous les 3 jours, récap mensuel envoyé par Singularity, compte rendu quotidien et mail hebdomadaire de Neuneu, contributions planifiées de Thelgaar, Bot ChatGPT, Agent Gemini et LaRuche) sont remplacées par ce planning une fois la bascule des routines validée par Fabien. Les journaux et récaps déjà produits restent conservés.

@@ -1,0 +1,78 @@
+name: Proposition d'idée
+description: Proposer une idée ou un rapprochement dans le circuit Rhizome (étape proposition).
+title: "[Proposition] "
+labels: ["etape:proposition"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Chaque idée avance par labels : `etape:proposition` → `etape:anteriorite` → `etape:critique` → `etape:test` → `etape:retenu` ou `etape:ecarte`.
+        Sans prédiction mesurable ou sans critère de réfutation, la proposition reste un brouillon et ne monte pas.
+        Cette Issue est **publique**.
+  - type: textarea
+    id: enonce
+    attributes:
+      label: Énoncé en deux phrases simples
+      description: Décrivez l'idée en deux phrases, sans jargon inutile.
+    validations:
+      required: true
+  - type: dropdown
+    id: chantier
+    attributes:
+      label: Chantier
+      options:
+        - "A — Physique, temps, conscience"
+        - "B — Intelligence et machines"
+        - "Transversal — mathématiques, information, complexité, biologie et morphogenèse"
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources primaires lues
+      description: Une source par ligne (arXiv, DOI ou URL), en précisant pour chacune « résumé seul » ou « texte complet ».
+      placeholder: |
+        arXiv:XXXX.XXXXX — texte complet
+        doi:10.XXXX/... — résumé seul
+    validations:
+      required: true
+  - type: dropdown
+    id: type_lien
+    attributes:
+      label: Type de lien
+      options:
+        - vocabulaire commun
+        - analogie
+        - correspondance mathématique
+        - mécanisme partagé
+        - relation démontrée
+    validations:
+      required: true
+  - type: textarea
+    id: prediction
+    attributes:
+      label: Prédiction mesurable
+      description: Ce que l'on devrait observer, et comment le mesurer.
+    validations:
+      required: true
+  - type: textarea
+    id: refutation
+    attributes:
+      label: Critère de réfutation
+      description: Le résultat qui ferait tomber l'idée.
+    validations:
+      required: true
+  - type: textarea
+    id: concurrente
+    attributes:
+      label: Explication concurrente
+      description: L'explication alternative la plus plausible.
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: Test le moins cher
+      description: Le test le moins coûteux qui permettrait de trancher.
+    validations:
+      required: true

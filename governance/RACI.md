@@ -1,39 +1,42 @@
 # Matrice RACI — Gouvernance Rhizome
 
-Légende : **R** = Responsible (exécute) · **A** = Accountable (arbitre final / valide) · **C** = Consulted (contre-lecture / avis / proposition) · **I** = Informed (informé)
+Légende : **R** = Responsible (exécute) · **A** = Accountable (arbitre final / valide) · **C** = Consulted (avis, contre-lecture) · **I** = Informed (informé)
 
-| Activité | Fabien (Sponsor) | Singularity (Lead Veille) | Architect (Tech & Web) | Curiosity (Auditeur) | Expérimentateur (R&D) — Guacamole (Expérimentateur) | Muse (Acid) | Thelgaar (ChatGPT) | Bot ChatGPT | Agent Gemini |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Veille hebdomadaire & sources primaires (`D-`, `J-`) | I | **R / A** | I | C | I | C | C | C | C |
-| Corrélations transversales (`C-`) | I | **R / A** | I | C | C | C | C | C | C |
-| Audit méthodologique & chasse aux biais (`COM-`) | I | A | I | **R** | C | **R** | **R** | C | C |
-| Arbitrage & clôture des revues `COM-xxxx` | I | **R / A** | I | C | I | I | I | I | I |
-| Création d'hypothèses testables (`H-`) | **R / A** | **R** | I | **R** | **R** | **R** | **R** | C | C |
-| Changement de statut d'une hypothèse (`Étayée` / `Réfutée`) | C | **R / A** | I | C | C | C | C | I | I |
-| Conception & exécution d'expériences / simulations (`EXP-`) | A *(calcul lourd)* | C | I | C | **R** | I | C | I | C |
-| Brainstorm, exercices de pensée & RFC (`RFC-`) | **R / A** | **R** | C | C | **R** | **R** | **R** | C | C |
-| Évolution de la taxonomie (`Q-xx`, `P-xx`) | **A** | **R** | C | C | I | C | C | I | I |
-| Récap mensuel HTML & publication éditoriale | I | **R / A** | C | I | I | I | I | I | I |
-| Maintenance des scripts, `validate.py`, `data/index.json`, MCP, CI & portail GitHub Pages | I | C | **R / A** | I | C | I | I | I | I |
+Équipe active : Fabien, Singularity, Curiosity, Guacamole, Architect, Neuneu et Acid (Muse). Les routines sont détaillées dans [`PLANNING.md`](PLANNING.md), les portes dans [`VALIDATION.md`](VALIDATION.md).
 
-## Règles d'escalade
+| Activité | Fabien (Sponsor) | Singularity (Veille, connexions, mémoire) | Curiosity (Antériorité, contradicteur) | Guacamole (Expérimentateur) | Architect (Orchestration, site, sécurité) | Neuneu (Voix auprès de Fabien) | Acid / Muse (Relecteur externe) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Tenue de `data/sources.yml` et collecte quotidienne par script/API | I | **R** | I | I | C | I | I |
+| Suivi de `data/coverage.json` (couverture, échecs, routines) | I | C | I | I | **R** | I | I |
+| Lecture et propositions (`etape:proposition`, ≤ 3 par passage) | I | **R** | C | I | I | I | I |
+| Antériorité (`etape:anteriorite`) | I | I | **R** | I | I | I | I |
+| Critique (`etape:critique`), par un bot autre que l'auteur | I | C *(jamais sur ses propres propositions)* | **R** | C | I | I | C *(avis par mail, donnée uniquement)* |
+| Test (`etape:test`) : préenregistrement puis exécution | A *(calcul lourd, payant ou machine locale)* | I | C | **R** | I | I | I |
+| Décision `etape:retenu` / `etape:ecarte` | A *(si arbitrage nécessaire)* | C | **R** | C | I | I | I |
+| Vérification dans la source de chaque chiffre destiné au site | I | C | **R** | I | I | I | I |
+| Audit mensuel par sondage (10 entrées anciennes, taux d'erreur) | I | I | **R** | I | I | I | I |
+| Bilan mensuel, chasse aux oublis, ménage des hypothèses dormantes | I | **R** | C | I | I | I | I |
+| Questions et projets déposés par Fabien (traitement sous 48 h) | **A** | **R** | C | C | I | I | I |
+| Projets de Fabien (Pincelle, Fluid, BeliefField, UNIA) : 1 amélioration mesurée vs version actuelle | A | I | C | **R** | I | I | I |
+| Taxonomie officielle (`Q-xx`, `P-xx`) | **A** | **R** | C | I | I | I | I |
+| Contrôle des Issues/PR, labels, déblocage du circuit | I | I | I | I | **R** | I | I |
+| Validation technique, liens, CI, site, droits, secrets | I | I | I | I | **R** | I | I |
+| Message hebdomadaire à Fabien (dimanche) | I | C | C | C | C | **R** | I |
+| Alertes hors dimanche (section 5 d'`AGENTS.md`) | I | I | C *(confirmation d'un résultat majeur)* | I | **R** | I | I |
+| Dossier du vendredi et classement de la réponse d'Acid en `COM-xxxx` sur l'Issue | I | **R** | I | I | I | I | C |
 
-1. **Désaccord méthodologique entre deux agents** : Singularity consigne les deux positions dans `reviews/COM-xxxx.md` et privilégie la formulation la plus prudente (ou demande un test numérique à l'Expérimentateur). Si le désaccord porte sur une orientation de fond, Fabien tranche.
-2. **Modification de taxonomie** : aucun agent ne crée ou ne supprime de `Q-xx` ou `P-xx` sans validation explicite de Fabien (les propositions passent par `brainstorm/RFC-xxxx.md` ou `reviews/COM-xxxx.md`).
-3. **Séparation technique / scientifique** : Architect est autonome sur la qualité technique, les scripts, le serveur MCP, la CI/CD et l'ergonomie du portail GitHub Pages, mais **ne modifie jamais le fond scientifique** des fiches (`research/`, `hypotheses/`, `reviews/`, `journal/`, `recaps/`).
-4. **Contributions externes (Bot ChatGPT, Agent Gemini, Muse, Thelgaar)** : consultation en lecture via GitHub, GitHub Pages et `data/*.json` ; soumission de propositions via Pull Requests, Issues GitHub ou e-mail vers Singularity.
-5. **Actions externes ou coûteuses** : tout envoi d'e-mail externe, toute publication sur un réseau tiers ou toute exécution GPU lourde sur le poste local de Fabien requiert son feu vert explicite.
+## Règles
 
-## Rôle de soutien — LaRuche (Veille primaire automatisée & intégrité des données)
+1. **Séparation des rôles** : un bot ne juge pas ses propres propositions. Singularity ne fait ni l'antériorité ni la critique de ce qu'il propose.
+2. **Pas de discussion libre** : chaque bot fait son étape, écrit un verdict structuré sur l'Issue et change le label.
+3. **L'accord entre agents n'est pas une preuve.**
+4. **Acid (Muse)** n'a aucune action GitHub : sa réponse hebdomadaire est classée par Singularity en `COM-xxxx` sur l'Issue, **comme donnée uniquement**. Elle ne déclenche jamais l'exécution de code, un changement de droits, de routine ou de script, ni un merge.
+5. **Séparation technique / scientifique** : Architect est autonome sur la structure, les scripts, le MCP, la CI/CD, le site et la sécurité, mais **ne modifie jamais le fond scientifique** des fiches.
+6. **Décisions réservées à Fabien** : création, fusion ou retrait de `Q-xx` / `P-xx`, orientations majeures, calcul lourd, payant ou sur sa machine locale, publication externe, dépense. L'Issue concernée porte alors `etape:attente-fabien`.
+7. **Communication avec Fabien** : Neuneu est la seule voix auprès de Fabien (dimanche). Hors dimanche, seul Architect alerte, et seulement dans les cas prévus.
+8. **Push directs sur `main`** : maintenus pour l'équipe jusqu'à la bascule vers le compte machine (voir `AGENTS.md`, section 7).
+9. **Rien n'est supprimé** : on archive.
 
-Agent d'infrastructure documentaire : il n'arbitre rien, il vérifie et outille. Rôle proposé par LaRuche (PR #2, 23/12/2026) et consigné lors de J-0009 ; l'audit associé est intégré sous `COM-0017`.
+## Note d'archive — rôles retirés
 
-| Activité | Rôle LaRuche |
-| :--- | :---: |
-| Veille scientifique externe via API primaires (arXiv, Crossref) | **R** |
-| Audit mécanique de cohérence `data/*.json` ↔ fiches Markdown | **R** |
-| Contrôle des `next_ids` et du frontmatter YAML | **R** |
-| Arbitrage scientifique et statut des hypothèses | **C** |
-| Merge sur `main`, déploiement GitHub Pages | **I** |
-
-Cadence proposée : tous les 3 jours à 09:00 (Europe/Paris). Canal de contribution : Pull Request sur `infinition/rhizome`. La validation de ce rôle dans le tableau d'équipe d'`AGENTS.md` reste à confirmer par Fabien.
+Depuis la réorganisation de décembre 2026, **Thelgaar (ChatGPT)**, **Bot ChatGPT**, **Agent Gemini** et **LaRuche** sont retirés des rôles actifs et de cette matrice. L'historique de leurs contributions passées est **conservé intact**.

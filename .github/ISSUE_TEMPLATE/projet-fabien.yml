@@ -1,0 +1,22 @@
+name: Projet de Fabien
+description: Déposer un projet à explorer ou à améliorer (par exemple Pincelle, Fluid, BeliefField, UNIA).
+title: "[Projet] "
+labels: ["projet"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cette Issue est **publique** : tout ce qui est écrit ici est visible par tous.
+  - type: input
+    id: titre
+    attributes:
+      label: Projet, en une ligne
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: Détails
+      description: Objectif, état actuel, amélioration souhaitée.
+    validations:
+      required: false

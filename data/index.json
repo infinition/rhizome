@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-26T23:09:03Z",
+  "generated_at": "2026-12-26T23:23:56Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
@@ -3369,7 +3369,7 @@
         "id": "D-0139",
         "date": "15/12/2026",
         "domain": "Neurosciences & conscience",
-        "title": "Le J-space d'entité serait une interface de sortie, pas un code partagé indépendant du consommateur (O'Neill & Reid)",
+        "title": "Le J-space des entités (Entity J-Space) serait une interface de sortie, pas un code partagé indépendant du consommateur (O'Neill & Reid)",
         "description": "Prépublication critique de l'interprétation « espace de travail global » du J-space (directions trouvées par la lentille jacobienne). Comme le J-space est défini par son effet sur les logits des tokens futurs, il pourra…",
         "category": "Découverte",
         "tags": [
@@ -5726,7 +5726,7 @@
       {
         "id": "C-0112",
         "title": "D-0139 ↔ D-0137",
-        "description": "O'Neill & Reid (D-0139) trouvent que le J-space d'entité ne transfère pas, à la position mémoire, mieux qu'un sous-espace aléatoire de même rang vers des consommateurs tenus à l'écart, et concluent à une interface de so…",
+        "description": "O'Neill & Reid (D-0139) trouvent que le J-space des entités (Entity J-Space) ne transfère pas, à la position mémoire, mieux qu'un sous-espace aléatoire de même rang vers des consommateurs tenus à l'écart, et concluent à…",
         "category": "Corrélation",
         "tags": [
           "Contredit / Nuance",

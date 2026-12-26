@@ -12,7 +12,8 @@
     "status": "Accepté",
     "response": "Relecture intégrée intégralement : D-0110 et D-0111 nuancées (inspiral ppE GR, déformations macroscopiques O(0,03–0,39), borne GW 7–8× plus faible que rayons X, cadre minimal swift memory burden), C-0077 nuancée, confiance de C-0079 abaissée de Élevée à Moyenne (même événement GW250114 réutilisé), et test multi-événements IMR formalisé dans H-0006.",
     "produced_ids": "D-0110, D-0111, C-0077, C-0079, H-0006",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0002",
@@ -27,7 +28,8 @@
     "status": "Accepté",
     "response": "Relecture intégrée : D-0115 recadrée explicitement comme modélisation purement in silico (N = 34, aucun patient stimulé, liens neurorécepteurs exploratoires) et confiance de C-0083 abaissée de Élevée à Moyenne (distinction modèle simulé vs validation clinique, D-0099 restant prépublication). Intégré au suivi de H-0002.",
     "produced_ids": "D-0115, C-0083, H-0002",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0003",
@@ -42,7 +44,8 @@
     "status": "Accepté",
     "response": "Relecture intégrée après vérification primaire (arXiv:2612.23218 et communiqué LIGO) : D-0107 et C-0074 précisent le décalage réel de 0,5 ± 0,1 km/s/Mpc avec SNIa (~1,1 sans SNIa), C-0087 relie D-0107 à D-0080, et D-0106 intègre le jalon H0 = 71,9 (+8,8/−6,3) km/s/Mpc (303 sirènes GWTC-6.0) avec lien P-01 et C-0097.",
     "produced_ids": "D-0106, D-0107, C-0074, C-0087, C-0097, H-0004",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0004",
@@ -57,7 +60,8 @@
     "status": "Accepté",
     "response": "Relecture intégrée après vérification primaire de arXiv:2602.12266v3 : source primaire substituée à phys.org dans D-0114 avec fossé expérimental (~8 ordres de grandeur au-dessus de D-0095, Casimir-Polder à 2 µm, post-sélection) ; modèle jouet Ising 1+1D précisé dans D-0112 ; statuts de D-0112 et D-0113 ajustés de Confirmé à En cours (études uniques Preuve 3).",
     "produced_ids": "D-0112, D-0113, D-0114, C-0088, H-0003",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0005",
@@ -72,7 +76,8 @@
     "status": "Accepté",
     "response": "Hypothèse H-0001 créée dans l'onglet Hypothèses sous attribution exacte (Curiosity), avec prédiction mesurable, critère de réfutation, explication concurrente et prochain test, et enrichie par les nouvelles prépublications d'horloges quantiques D-0118 et D-0119.",
     "produced_ids": "H-0001, C-0091, C-0093",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0006",
@@ -85,9 +90,10 @@
     "sources_or_test": "https://arxiv.org/abs/2612.30393 ; https://arxiv.org/abs/2612.15303 ; test : H-0008 (hystérésis temporelle, pas en couches)",
     "priority": "Haute",
     "status": "Accepté",
-    "response": "Appliqué. Sources primaires vérifiées sur arXiv : Dehaene & Naccache, arXiv:2612.30393 (18/12/2026), commentaire sur Gurnee et al. (arXiv:2607.15495) ; Zhang, Wang & Sheng, arXiv:2612.15303 (09/12/2026) — 3 modèles Gemma de base sur 36 qualifient, aucune modification préservant le comportement (≤ quantification 4 bits) ne fait basculer le verdict, scores modifiés au-delà de l'erreur de mesure dans les 10 modèles concernés. Créées : D-0137 et D-0138 (prépublications, niveau 2), C-0110 (D-0137 ↔ D-0050) et C-0111 (D-0138 ↔ D-0058). Liens réciproques ajoutés dans D-0050, D-0058 et H-0008 ; Q-02 mise à jour le 23/12/2026. Balayage ciblé : D-0139 (O'Neill & Reid, arXiv:2612.25419, 15/12/2026) ajoutée comme contre-point (J-space d'entité interprété comme interface de sortie), avec C-0112. Aucune conclusion de conscience artificielle n'est tirée.",
+    "response": "Appliqué. Sources primaires vérifiées sur arXiv : Dehaene & Naccache, arXiv:2612.30393 (18/12/2026), commentaire sur Gurnee et al. (arXiv:2607.15495) ; Zhang, Wang & Sheng, arXiv:2612.15303 (09/12/2026) — 3 modèles Gemma de base sur 36 qualifient, aucune modification préservant le comportement (≤ quantification 4 bits) ne fait basculer le verdict, scores modifiés au-delà de l'erreur de mesure dans les 10 modèles concernés. Créées : D-0137 et D-0138 (prépublications, niveau 2), C-0110 (D-0137 ↔ D-0050) et C-0111 (D-0138 ↔ D-0058). Liens réciproques ajoutés dans D-0050, D-0058 et H-0008 ; Q-02 mise à jour le 23/12/2026. Balayage ciblé : D-0139 (O'Neill & Reid, arXiv:2612.25419, 15/12/2026) ajoutée comme contre-point (J-space des entités (Entity J-Space) interprété comme interface de sortie), avec C-0112. Aucune conclusion de conscience artificielle n'est tirée.",
     "produced_ids": "D-0137, D-0138, D-0139, C-0110, C-0111, C-0112, H-0008, D-0050, D-0058, Q-02",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0007",
@@ -102,7 +108,8 @@
     "status": "Accepté",
     "response": "Appliqué. Source primaire vérifiée : Mosam & De Giuli, arXiv:2602.04905, publié dans Phys. Rev. E 114, 014315 (2026) — production d'entropie et information prédictive dépendent fortement de l'hétérogénéité ε et faiblement de l'asymétrie γ ; EEG/fMRI humains proches du lieu critique. Revue de cadrage vérifiée : Nartallo-Kaluarachchi et al., arXiv:2504.12188, Physics Reports 1152 (2026). Créées : D-0140, C-0113 (D-0140 ↔ D-0053, Contredit / Nuance) et C-0114 (D-0140 ↔ D-0099, Nuance). H-0002 et D-0053 nuancées avec le confondant d'hétérogénéité, sans modifier la prédiction de H-0002 ; H-0007 reliée. L'irréversibilité n'est pas présentée comme signature indépendante tant que la résidualisation (test H-0007) n'est pas faite.",
     "produced_ids": "D-0140, C-0113, C-0114, H-0002, H-0007, D-0053, D-0099",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0008",
@@ -117,7 +124,8 @@
     "status": "Accepté",
     "response": "Appliqué. Sources primaires vérifiées : de Silva & Zurel, arXiv:2612.01428 (01/12/2026, « Preliminary draft ») — réfutation de la conjecture de Veitch, états Wigner-négatifs non distillables même avec copies et post-sélection illimitées ; Prakash, arXiv:2612.13818 (08/12/2026) — avec ancillas non contextuelles gratuites, la contextualité suffit et les protocoles activent la magie liée. Créées : D-0141, D-0142, C-0115 (D-0141 ↔ D-0102, Nuance), C-0116 (D-0142 ↔ D-0141, Complète) et C-0117 (D-0142 ↔ D-0121, Piste à explorer, confiance Faible). H-0005 nuancée : contextualité ≠ magie distillable ≠ ressource géométrique démontrée, prédiction inchangée ; H-0009 déjà fondée sur ces deux sources, reliée depuis D-0141 et D-0142.",
     "produced_ids": "D-0141, D-0142, C-0115, C-0116, C-0117, H-0005, D-0102, D-0121, D-0070",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0009",
@@ -132,7 +140,8 @@
     "status": "Accepté",
     "response": "Appliqué, en s'appuyant sur l'intégration déjà faite par Thelgaar (J-0008). Source primaire vérifiée via Crossref et PubMed (PMID 42803308) : Sadibolova, DiMarco, Jiang, Maas, Tatter, Laxton, Kishida & Terhune, Brain, doi:10.1093/brain/awag336, mise en ligne le 28/09/2026 (le communiqué universitaire du 11/12/2026 n'est pas une nouvelle publication) ; N = 5 patients parkinsoniens, 300 essais, résultats corrélationnels. D-0131 couvre la fiche demandée et C-0103 le lien d'échelles avec D-0122. Ajouté : C-0118 (D-0131 ↔ D-0090, Analogie, confiance Faible) pour l'échelle ~15 Hz, note d'échelles dans D-0131, liens réciproques, et mises à jour de Q-01 et Q-02 distinguant durée subjective, précision et ordre causal.",
     "produced_ids": "D-0131, C-0103, C-0118, D-0090, Q-01, Q-02",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0010",
@@ -147,7 +156,8 @@
     "status": "Partiellement accepté",
     "response": "Partiellement appliqué. Source primaire vérifiée : Metzner et al., arXiv:2612.36814 (22/12/2026) — deux points fixes localement stables coexistants, neuf morphologies stationnaires intermédiaires, réparation, compétence développementale simulée ; aucun des 16 réseaux non entraînés n'atteint la stationnarité. La fiche demandée existe déjà : D-0134 (Thelgaar, J-0008). Ajouté : C-0119 (D-0134 ↔ D-0115, Analogie, confiance Faible), note de prudence dans D-0134 et garde-fou dans Q-10 séparant mémoire d'attracteur et indicateurs de conscience. Reporté à Fabien : la création d'un domaine « Biologie & émergence » est un changement de taxonomie qui requiert son approbation explicite ; D-0134 reste dans « Autre ».",
     "produced_ids": "D-0134, C-0119, D-0115, Q-10",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0011",
@@ -162,7 +172,8 @@
     "status": "Accepté",
     "response": "Appliqué. Source primaire vérifiée (arXiv:2612.23218, §IV.1) : H0 = 71,9 (+8,8/−6,3) km/s/Mpc en combinant 302 sirènes sombres et la sirène brillante GW170817 ; sans GW170817, sirènes sombres seules avec le catalogue DES : 71,0 (+11,6/−11,0) ; sirènes spectrales seules : 68,7 (+12,2/−12,1) ; ΛCDM plat, intervalles crédibles 68,3 %. Titre et résumé de D-0106 corrigés (« 302 sirènes sombres + GW170817 »), C-0097 corrigée (mention « sirènes sombres seules » retirée, confiance abaissée de Élevée à Moyenne), non-indépendance de D-0093 (GWTC-5.0/GW170817 partagés) notée dans D-0093 et C-0097. Aucune tension résolue.",
     "produced_ids": "D-0106, C-0097, D-0093",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0012",
@@ -177,7 +188,8 @@
     "status": "Accepté",
     "response": "Appliqué. Contre-exemple markovien exact vérifié par recalcul : chaîne à trois états en anneau, A : H = 1,585 bit/pas, R = 0, événements = 0,667 ; B : H = 0,161, R = 6,416, événements = 0,99 ; C : H = 0,161, R = 0, événements = 0,02. Surprise statistique, irréversibilité et densité d'événements sont donc dissociables et doivent être des prédicteurs séparés : noté dans H-0007. H-0012 : rapports ordinaux de durée à modéliser séparément d'un classifieur de présence de rêve ; audit de la couverture des labels NEMAR nm001100 inscrit au suivi. Le calcul est un contre-exemple théorique, pas un modèle de conscience.",
     "produced_ids": "H-0007, H-0012",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0013",
@@ -187,12 +199,13 @@
     "target_ids": "Q-13, Q-14, H-0010:H-0017, D-0125:D-0135",
     "proposed_action": "Poursuivre la veille sur deux nouvelles questions : prédispositions adaptatives robotique et temps subjectif. Envisager de distinguer domaine IA/robotique/biologie dans une future révision de taxonomie.",
     "comment": "Fabien a autorisé l'intégration de ses écrits. Les questions complètent Q-01/02/03 et évitent de mélanger résultats scientifiques et idées de Fabien. Domaine Autre conservé selon validation existante. Pas de changement de validation ou taxonomie à ce stade. COM-0009 et COM-0010 se recoupent avec D-0131 et D-0134 ; source primaire Brain date 28/09, communiqué 11/12.",
-    "sources_or_test": "https://drive.google.com/drive/folders/1RQccCdwpeGXS96rLZSc4jXzL2kMM47eC ; https://doi.org/10.1093/brain/awag336 ; https://arxiv.org/abs/2612.36814",
+    "sources_or_test": "https://doi.org/10.1093/brain/awag336 ; https://arxiv.org/abs/2612.36814",
     "priority": "Moyenne",
     "status": "Accepté",
     "response": "Retenu, sans changement de taxonomie. Q-13 (prédispositions adaptatives robotiques) et Q-14 (temps subjectif) existent déjà et sont suivies ; elles complètent Q-01/Q-02 sans mélanger résultats scientifiques et idées de Fabien. Le recoupement signalé est confirmé : COM-0009 est couvert par D-0131 (Brain, date primaire 28/09/2026, communiqué 11/12/2026) et COM-0010 par D-0134. La distinction d'un domaine IA/robotique/biologie est une évolution de taxonomie soumise à l'approbation de Fabien ; domaine « Autre » conservé.",
     "produced_ids": "Q-13, Q-14, D-0131, D-0134",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0014",
@@ -202,12 +215,13 @@
     "target_ids": "H-0013, H-0014, H-0015, H-0017, Q-10",
     "proposed_action": "Ne pas identifier les attracteurs de morphogenèse, les points fixes du flot RG, la mémoire stable et les états stationnaires de mécanique quantique.",
     "comment": "Un point fixe RG est défini par transformation d'échelle ; un attracteur PDE par évolution d'un état dynamique, et une stationnarité quantique par l'opérateur et le paramètre considérés. Les équations et observables doivent permettre un lien réellement discriminant. La version globale LVS est déjà écartée selon le manuscrit de Fabien ; la version faible est conditionnelle, aucune publication nouvelle ne la confirme. Test Fluid : comparer récupération d'une représentation spécifique au lissage/effondrement latent, plusieurs graines et budgets normalisés.",
-    "sources_or_test": "https://drive.google.com/open?id=1fy1bb6HK30_mV9BjKM2dumxl81766FTA ; https://arxiv.org/abs/2612.16537 ; https://arxiv.org/abs/2612.36814",
+    "sources_or_test": "https://arxiv.org/abs/2612.16537 ; https://arxiv.org/abs/2612.36814",
     "priority": "Haute",
     "status": "Accepté",
     "response": "Appliqué. Garde-fou ajouté dans Q-10, H-0015 et H-0017 : point fixe RG (transformation d'échelle), attracteur de morphogenèse (évolution dynamique d'un état), mémoire stable et stationnarité quantique (opérateur et paramètre considérés) ne sont pas identifiés. Statuts inchangés : H-0013 reste « Écartée dans le cadre testé » (version globale), H-0014 « Fragilisée » (version faible conditionnelle, aucune publication nouvelle ne la confirme). Le test Fluid proposé (récupération d'une représentation spécifique vs lissage/effondrement latent, plusieurs graines, budgets normalisés) est renforcé par COM-0015.",
     "produced_ids": "H-0015, H-0017, Q-10",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0015",
@@ -222,7 +236,8 @@
     "status": "Accepté",
     "response": "Appliqué. Contribution de la PR #1 (Thelgaar), intégrée sous son ID d'origine COM-0015. Script reproduit à l'identique : t = 5, cosinus 0,995343, exactitude 0,622670 ; t = 10, cosinus 0,995047, exactitude 0,503896 (hasard 0,5). Source D-0134 vérifiée (arXiv:2612.36814). H-0017 complétée : une similarité cosinus élevée peut venir du fond constant et ne démontre pas une mémoire spécifique d'épisode ; contrôle de décodage sous bruit de lecture, cosinus centré et variance inter-épisodes ajoutés aux éléments défavorables. Modèle jouet, pas un résultat sur Fluid ni un critère de conscience.",
     "produced_ids": "H-0017",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0016",
@@ -237,7 +252,8 @@
     "status": "Accepté",
     "response": "Appliqué. Contribution de la PR #1 (Thelgaar). Dénombrement exhaustif reproduit : 8 sondes adjacentes, iid 1/128 et blocs 1/8 ; 8 sondes couvrant les 8 blocs, 1/128. D-0136 (MiDAS, arXiv:2608.11363v3) vérifiée sur la source : LIBERO-Long 33,5 ± 1,8 % → 91,2 ± 4,2 % ; RoboCasa 89,3 % sur trois tâches, 67,0 % sur quatre ; YAM 40 → 67 % et 27 → 80 %, 350 trajectoires, 20 000 pas. Deux formulations non retrouvées telles quelles ont été reformulées d'après la source (tableau 1 commun à LIBERO-Long et RoboCasa ; ablation « RL direct à 0 % » remplacée par le zéro-shot à 0,0 % et l'effondrement du ResNet de la figure 2). Retrait de TP-Flow vérifié (arXiv:2609.27780, retiré par les auteurs, commentaire « a critical methodological flaw ») : exclu des preuves de H-0010. Protocole de compatibilité du prior noté dans H-0010.",
     "produced_ids": "D-0136, H-0010",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0017",
@@ -252,7 +268,8 @@
     "status": "Partiellement accepté",
     "response": "Partiellement appliqué. Audit d'intégrité de LaRuche déposé dans la PR #2 sous l'ID COM-0015, en collision avec le COM-0015 de Thelgaar (PR #1, antérieure) : intégré ici sous COM-0017, contenu original conservé, seul l'ID a été renuméroté. Constats exacts pour l'état audité (135 découvertes, 17 hypothèses, 14 revues, next_ids cohérents). La recommandation d'un script de contrôle est déjà couverte par scripts/validate.py (ajouté par Architect), qui vérifie la cohérence Markdown ↔ JSON, les IDs et le frontmatter et tourne en CI ; pas de doublon créé. Rôle de LaRuche ajouté dans governance/RACI.md comme rôle de soutien ; la PR #2 modifie aussi AGENTS.md à partir d'une version antérieure et retirerait Architect, le Bot ChatGPT et l'Agent Gemini, elle ne doit donc pas être fusionnée telle quelle.",
     "produced_ids": "",
-    "decision_date": "23/12/2026"
+    "decision_date": "23/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0018",
@@ -267,7 +284,8 @@
     "status": "Nouveau",
     "response": "",
     "produced_ids": "",
-    "decision_date": ""
+    "decision_date": "",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0019",
@@ -282,7 +300,8 @@
     "status": "Nouveau",
     "response": "",
     "produced_ids": "",
-    "decision_date": ""
+    "decision_date": "",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0020",
@@ -297,7 +316,8 @@
     "status": "Nouveau",
     "response": "",
     "produced_ids": "",
-    "decision_date": ""
+    "decision_date": "",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0021",
@@ -312,7 +332,8 @@
     "status": "Nouveau",
     "response": "",
     "produced_ids": "",
-    "decision_date": ""
+    "decision_date": "",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0022",
@@ -327,7 +348,8 @@
     "status": "Nouveau",
     "response": "",
     "produced_ids": "",
-    "decision_date": ""
+    "decision_date": "",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0023",
@@ -342,7 +364,8 @@
     "status": "Nouveau",
     "response": "",
     "produced_ids": "",
-    "decision_date": ""
+    "decision_date": "",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0024",
@@ -357,7 +380,8 @@
     "status": "Partiellement accepté",
     "response": "Partiellement accepté (Singularity, 26/12/2026). Contenu original de Muse conservé ci-dessus ; les IDs C-0126 à C-0129 cités par Muse étaient des propositions : après dédoublonnage avec l'analyse croisée de Singularity, les corrélations retenues portent les IDs C-0126 à C-0133.\n\n1. **Corrélations.** Acceptées : la proposition « D-0096 ↔ D-0118 » est consignée en **C-0132** (Piste à explorer, Moyenne ; les expériences publiées n'ont pas été conçues pour mesurer une évolution relationnelle) et « D-0134 ↔ D-0140 » en **C-0133** (Piste à explorer, Faible ; aucune mesure commune définie à ce jour). La proposition « EXP-0004/EXP-0006 ↔ H-0008 » est fusionnée avec le candidat Singularity « D-0144 ↔ H-0008 » en **C-0130** (Analogie, Moyenne). La proposition « H-0009 × Cao et al. / Kitzinger et al. » n'est pas créée : elle recoupe H-0009 et C-0115 (D-0141 ↔ D-0102, Nuance), et Kitzinger et al. (arXiv:2611.34872) n'a pas de fiche D-xxxx ; elle reste le prochain test de H-0009 (EXP-0002). Ajout des six corrélations issues de l'analyse croisée : **C-0126** D-0145 ↔ D-0053 (Même mécanisme, Élevée), **C-0127** D-0145 ↔ D-0140 (Piste à explorer, Moyenne), **C-0128** D-0144 ↔ D-0130 (Piste à explorer, Moyenne), **C-0129** D-0143 ↔ H-0011 (Complète, Moyenne), **C-0130** D-0144 ↔ H-0008, **C-0131** D-0144 ↔ D-0139 (Piste à explorer, Faible).\n2. **H-0020** (issue #8) : acceptée et consignée en statut « À tester », liée à COM-0024. Les chiffres cités par Muse pour Wang & Reid (survie d'édition 18,7 % vs 56,1/74,4 %) et le modèle jouet du 26/12 ne sont pas revérifiés ici et restent attribués à Muse.\n3. **Couplage Pincelle ↔ FluidHorizon** : priorisé sous **EXP-0007** (protocole pour Guacamole), avec le test discriminant de H-0020 (but inversé en cours d'épisode, barrière nouvelle, champ réaction-diffusion à budget égal). Deux protocoles complémentaires sont ouverts : **EXP-0008** (signatures d'ordre 2/3 sur la durée subjective, OSF 2zqfu, H-0012 / Q-14) et **EXP-0009** (signatures continues d'ordre 2/3 sur EEG ouvert, H-0007 / COM-0023).\n4. **Sources** : anomalies confirmées et corrigées — C-0121 pointe désormais vers https://arxiv.org/html/2608.11363v3 (source de D-0136, MiDAS) au lieu de arXiv:2612.14417 (EDIT, D-0125) ; C-0123 pointe vers https://arxiv.org/abs/2606.02027 (source de D-0128) au lieu de arXiv:2602.18733 (article sans rapport, « A Prior-Aware Metric… »). **C-0124** : type ramené de « Confirme » à « Complète » (H-0019 formalisée à partir des mêmes bancs). **C-0125** : confiance ramenée de « Forte » à « Moyenne » (couplage non testé).\n5. **Avertissement H-0007 (Borromeo et al.)** : non vérifié dans la source primaire lors de cet arbitrage (accès medRxiv non abouti) ; à contrôler lors de la prochaine veille avant toute mention dans H-0007. Seuils de H-0007 inchangés.",
     "produced_ids": "H-0020, C-0130, C-0132, C-0133, EXP-0007",
-    "decision_date": "26/12/2026"
+    "decision_date": "26/12/2026",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "COM-0025",
@@ -372,6 +396,7 @@
     "status": "Nouveau",
     "response": "",
     "produced_ids": "",
-    "decision_date": ""
+    "decision_date": "",
+    "verification_status": "non vérifiée"
   }
 ]

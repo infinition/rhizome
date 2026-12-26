@@ -14,7 +14,8 @@
     "status": "À tester",
     "next_test": "Calculer la borne de Yunoki–Hasegawa sur les données de spectroscopie de corrélation hBN de D-0113 en incluant la puissance de contrôle micro-onde/optique.",
     "last_review": "23/12/2026",
-    "history": "23/12/2026 : Création suite à COM-0005 (Curiosity), reliée à D-0118 et D-0119 (État : À tester)."
+    "history": "23/12/2026 : Création suite à COM-0005 (Curiosity), reliée à D-0118 et D-0119 (État : À tester).",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0002",
@@ -31,7 +32,8 @@
     "status": "En cours",
     "next_test": "Protocole SEEG/IRMf pré-enregistré comparant irréversibilité, criticité et rapports d'expérience au réveil sous propofol vs dexmédétomidine ; essai clinique randomisé pour Inception.",
     "last_review": "23/12/2026",
-    "history": "23/12/2026 : Création (reprise du fonds V2, proposition initiale 1), enrichie par D-0122 et nuancée par COM-0002 sur D-0115 (État : En cours).\n23/12/2026 : Nuancée par COM-0007 (Muse) — confondant d'hétérogénéité de Mosam & De Giuli (D-0140) ajouté aux éléments défavorables ; prédiction inchangée (État : En cours).\n26/12/2026 : EXP-0001 (Guacamole), volet in silico — dans le modèle nul de Mosam & De Giuli, l'irréversibilité brute discrimine aussi bien un changement d'hétérogénéité qu'un changement d'asymétrie (AUC brute 1,000), mais l'irréversibilité résiduelle ne discrimine plus l'hétérogénéité seule (AUC résiduelle 0,519) alors qu'elle conserve l'asymétrie (0,9995 et 0,9871) ; l'agrégation grossière peut toutefois créer une irréversibilité résiduelle apparente sous hétérogénéité seule (AUC résiduelle 0,606 en 8 macro-états). Le confondant d'hétérogénéité reste pertinent ; aucune donnée d'anesthésie analysée, prédiction inchangée (État : En cours)."
+    "history": "23/12/2026 : Création (reprise du fonds V2, proposition initiale 1), enrichie par D-0122 et nuancée par COM-0002 sur D-0115 (État : En cours).\n23/12/2026 : Nuancée par COM-0007 (Muse) — confondant d'hétérogénéité de Mosam & De Giuli (D-0140) ajouté aux éléments défavorables ; prédiction inchangée (État : En cours).\n26/12/2026 : EXP-0001 (Guacamole), volet in silico — dans le modèle nul de Mosam & De Giuli, l'irréversibilité brute discrimine aussi bien un changement d'hétérogénéité qu'un changement d'asymétrie (AUC brute 1,000), mais l'irréversibilité résiduelle ne discrimine plus l'hétérogénéité seule (AUC résiduelle 0,519) alors qu'elle conserve l'asymétrie (0,9995 et 0,9871) ; l'agrégation grossière peut toutefois créer une irréversibilité résiduelle apparente sous hétérogénéité seule (AUC résiduelle 0,606 en 8 macro-états). Le confondant d'hétérogénéité reste pertinent ; aucune donnée d'anesthésie analysée, prédiction inchangée (État : En cours).",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0003",
@@ -48,7 +50,8 @@
     "status": "Étayée",
     "next_test": "Vérification analytique/numérique de la moyenne pondérée complète sur les branches de post-sélection de D-0114 et comparaison à l'information de Fisher sans post-sélection.",
     "last_review": "23/12/2026",
-    "history": "23/12/2026 : Création (reprise du fonds V2, proposition initiale 2), appuyée par la vérification primaire de arXiv:2602.12266 via COM-0004 (État : Étayée)."
+    "history": "23/12/2026 : Création (reprise du fonds V2, proposition initiale 2), appuyée par la vérification primaire de arXiv:2602.12266 via COM-0004 (État : Étayée).",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0004",
@@ -65,7 +68,8 @@
     "status": "Étayée",
     "next_test": "Suivi de DESI DR3 (w0wa + SNIa), des futures campagnes O5 de LIGO-Virgo-KAGRA (sirènes sombres < 3 %) et des lentilles JWST/TDCOSMO.",
     "last_review": "23/12/2026",
-    "history": "23/12/2026 : Création (reprise du fonds V2), consolidée par COM-0003 (GWTC-6.0 H0 = 71,9 et D-0107 = 0,5 ± 0,1) et D-0124 (État : Étayée)."
+    "history": "23/12/2026 : Création (reprise du fonds V2), consolidée par COM-0003 (GWTC-6.0 H0 = 71,9 et D-0107 = 0,5 ± 0,1) et D-0124 (État : Étayée).",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0005",
@@ -82,7 +86,8 @@
     "status": "À tester",
     "next_test": "Simulation numérique ou sur processeur quantique (réseau de tenseurs à magie ajustable) mesurant la réponse géométrique/entropie d'intrication en fonction du taux de portes T.",
     "last_review": "23/12/2026",
-    "history": "23/12/2026 : Création (reprise du fonds V2, piste holographie/codes/magie), enrichie par D-0121 et la nuance D-0112 (État : À tester).\n23/12/2026 : Nuancée par COM-0008 (Muse) — distinction contextualité / magie liée / magie distillable (D-0141, D-0142) ; prédiction inchangée (État : À tester)."
+    "history": "23/12/2026 : Création (reprise du fonds V2, piste holographie/codes/magie), enrichie par D-0121 et la nuance D-0112 (État : À tester).\n23/12/2026 : Nuancée par COM-0008 (Muse) — distinction contextualité / magie liée / magie distillable (D-0141, D-0142) ; prédiction inchangée (État : À tester).",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0006",
@@ -99,7 +104,8 @@
     "status": "À tester",
     "next_test": "Analyse jointe inspiral–merger–ringdown multi-événements (GW250114 + GW250207 + événements SNR > 40 de GWTC-6.0) avec modélisation non-GR de la dissipation.",
     "last_review": "23/12/2026",
-    "history": "23/12/2026 : Création suite à la relecture COM-0001 sur D-0110/D-0111 et au catalogue GWTC-6.0 D-0106 (État : À tester)."
+    "history": "23/12/2026 : Création suite à la relecture COM-0001 sur D-0110/D-0111 et au catalogue GWTC-6.0 D-0106 (État : À tester).",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0007",
@@ -116,7 +122,8 @@
     "status": "À tester",
     "next_test": "Simulation de Fabien : générer l'ensemble de Mosam (epsilon, gamma), vérifier la colinéarité irréversibilité/hétérogénéité, puis appliquer la résidualisation à un jeu EEG ouvert éveil/sommeil avec AUC hors échantillon et permutation des étiquettes.",
     "last_review": "23/12/2026",
-    "history": "23/12/2026 : Création par Muse (session hebdomadaire 1). Recherche de littérature préalable : aucun test de résidualisation équivalent trouvé ; nouveauté revendiquée seulement comme test discriminant proposé, sans priorité. État : À tester.\n23/12/2026 : Complétée par COM-0007 (D-0140, Mosam & De Giuli) et COM-0012 (dissociation surprise / irréversibilité / densité d'événements) (État : À tester).\n26/12/2026 : EXP-0001 (Guacamole), volet in silico — réplication indépendante de COM-0023 sur l'ensemble nul de Mosam & De Giuli (N=64, 3 920 matrices) : η²(ε) = 0,968 pour I_pred et 0,964 pour log τ médian, η²(ε) = 0,428 et η²(γ) = 0,526 pour log Σ ; AUC résiduelle de log Σ = 0,519 (IC 95 % 0,469–0,569) sous hétérogénéité seule, 0,9995 et 0,9871 sous asymétrie seule (ε = 0,30 et 0,12), ΔAUC incrémental 0,281 et 0,202. Contre-exemple COM-0012 vérifié. Limites : AUC résiduelle 0,545 quand ε et γ varient ensemble (S4), et faux positif résiduel 0,606 (IC 95 % 0,561–0,653) sous hétérogénéité seule après agrégation aléatoire en 8 macro-états. Aucune donnée EEG ; seuils de H-0007 non tranchés (État : À tester)."
+    "history": "23/12/2026 : Création par Muse (session hebdomadaire 1). Recherche de littérature préalable : aucun test de résidualisation équivalent trouvé ; nouveauté revendiquée seulement comme test discriminant proposé, sans priorité. État : À tester.\n23/12/2026 : Complétée par COM-0007 (D-0140, Mosam & De Giuli) et COM-0012 (dissociation surprise / irréversibilité / densité d'événements) (État : À tester).\n26/12/2026 : EXP-0001 (Guacamole), volet in silico — réplication indépendante de COM-0023 sur l'ensemble nul de Mosam & De Giuli (N=64, 3 920 matrices) : η²(ε) = 0,968 pour I_pred et 0,964 pour log τ médian, η²(ε) = 0,428 et η²(γ) = 0,526 pour log Σ ; AUC résiduelle de log Σ = 0,519 (IC 95 % 0,469–0,569) sous hétérogénéité seule, 0,9995 et 0,9871 sous asymétrie seule (ε = 0,30 et 0,12), ΔAUC incrémental 0,281 et 0,202. Contre-exemple COM-0012 vérifié. Limites : AUC résiduelle 0,545 quand ε et γ varient ensemble (S4), et faux positif résiduel 0,606 (IC 95 % 0,561–0,653) sous hétérogénéité seule après agrégation aléatoire en 8 macro-états. Aucune donnée EEG ; seuils de H-0007 non tranchés (État : À tester).",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0008",
@@ -128,12 +135,13 @@
     "competing_explanation": "La profondeur des couches joue le rôle du temps (ignition « en couches » suffisante) ; ou la conscience fonctionnelle n'exige ni récurrence ni persistance (GNW minimale) ; ou les indicateurs J-space mesurent un artefact de verbalisation sans rapport avec un espace de travail.",
     "related_ids": "D-0050, D-0058, D-0098, D-0099, Q-02, Q-03, P-13, D-0137, D-0138, D-0139, COM-0006",
     "supporting_evidence": "Dehaene & Naccache (arXiv:2612.30393, 18/12/2026) : parallèles J-space/GNW mais divergences explicites — ignition non démontrée, architecture feedforward sans boucles récurrentes cortico-corticales/thalamiques autonomes, pas de corps ni de mémoire épisodique durable. Zhang, Wang & Sheng (arXiv:2612.15303, 09/12/2026) : seuls 3/36 modèles ouverts qualifient, aucune modification préservant le comportement ne fait basculer le verdict mais les scores bougent au-delà de l'erreur de mesure (testabilité). COGITATE (D-0050) rappelle qu'aucune théorie ne gagne chez l'humain.",
-    "against_evidence": "Prépublications non relues ; J-space décrit surtout sur Claude (fermé), réplication ouverte limitée à une famille (Gemma) ; aucune inférence d'expérience subjective n'est licite à partir de ces indicateurs fonctionnels. Le seuil de 10 % est une convention de test à pré-enregistrer, pas une constante naturelle.\n\nBalayage J-0009 (23/12/2026) : O'Neill & Reid (D-0139, arXiv:2612.25419, 15/12/2026) rapportent que le J-space d'entité ne transfère pas, à la position mémoire, mieux qu'un sous-espace aléatoire de même rang vers des consommateurs tenus à l'écart (0/1 024 actions contrefactuelles modifiées ; réplications préenregistrées sur 53 checkpoints OLMo) ; ils l'interprètent comme une interface de sortie. Soutien à l'explication concurrente « artefact de verbalisation », sur des récupérations en une étape.",
+    "against_evidence": "Prépublications non relues ; J-space décrit surtout sur Claude (fermé), réplication ouverte limitée à une famille (Gemma) ; aucune inférence d'expérience subjective n'est licite à partir de ces indicateurs fonctionnels. Le seuil de 10 % est une convention de test à pré-enregistrer, pas une constante naturelle.\n\nBalayage J-0009 (23/12/2026) : O'Neill & Reid (D-0139, arXiv:2612.25419, 15/12/2026) rapportent que le J-space des entités (Entity J-Space) ne transfère pas, à la position mémoire, mieux qu'un sous-espace aléatoire de même rang vers des consommateurs tenus à l'écart (0/1 024 actions contrefactuelles modifiées ; réplications préenregistrées sur 53 checkpoints OLMo) ; ils l'interprètent comme une interface de sortie. Soutien à l'explication concurrente « artefact de verbalisation », sur des récupérations en une étape.",
     "sources": "https://arxiv.org/abs/2612.30393 ; https://arxiv.org/abs/2612.15303 ; D-0050, D-0058 (sources dans Découvertes)",
     "status": "À tester",
     "next_test": "Expérience computationnelle de Fabien (RTX 4070 Ti) : protocole d'hystérésis temporelle et de persistance post-stimulus sur un petit modèle ouvert qualifié vs variante récurrente appariée, métriques pré-enregistrées, contrôles de perplexité et d'ablation J-space.",
     "last_review": "23/12/2026",
-    "history": "23/12/2026 : Création par Muse (session hebdomadaire 1), direction G. Aucune revendication de conscience artificielle ; hypothèse sur la dissociation d'indicateurs fonctionnels. État : À tester.\n23/12/2026 : Reliée à D-0137, D-0138 (COM-0006) et D-0139 (contre-point J-space comme interface de sortie) (État : À tester)."
+    "history": "23/12/2026 : Création par Muse (session hebdomadaire 1), direction G. Aucune revendication de conscience artificielle ; hypothèse sur la dissociation d'indicateurs fonctionnels. État : À tester.\n23/12/2026 : Reliée à D-0137, D-0138 (COM-0006) et D-0139 (contre-point J-space comme interface de sortie) (État : À tester).",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0009",
@@ -150,7 +158,8 @@
     "status": "À tester",
     "next_test": "Calcul exact petit système par Fabien (Python, matrices denses) : code déformé, M2, entropie de bulk, proto-aire par récupération optimale, trois bras (stabilisateur / magie liée / magie distillable ± activation), contrôles d'intrication et de localité de la déformation.",
     "last_review": "23/12/2026",
-    "history": "23/12/2026 : Création par Muse (session hebdomadaire 1), direction D, nuance de H-0005 sans la remplacer. Recherche préalable : aucun test liant magie liée et proto-aire trouvé ; nouveauté proposée, non revendiquée comme priorité. État : À tester."
+    "history": "23/12/2026 : Création par Muse (session hebdomadaire 1), direction D, nuance de H-0005 sans la remplacer. Recherche préalable : aucun test liant magie liée et proto-aire trouvé ; nouveauté proposée, non revendiquée comme priorité. État : À tester.",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0010",
@@ -163,11 +172,12 @@
     "related_ids": "Q-13, D-0125, D-0126, D-0127, D-0128, D-0129, D-0135, H-0015, D-0136, COM-0016, EXP-0006, EXP-0004, D-0143, D-0144, C-0120, C-0121, C-0125, H-0018",
     "supporting_evidence": "Études génome compressé et factorisation du monde ; EDIT démontre une adaptation ciblée de contrôleurs existants ; STAGE-WAM limite l'oubli.\n\nEXP-0006 (Pincelle, R&D interne simulée, 21/12/2026) : un circuit minimal précâblé à 7 connexions sélectionné hors ligne réussit 96/96 saisies dès la première exposition (88/96 par caméra normalisée), se recalibre en 5 essais au poignet sous biais (+15, −10) mm (2/96 → 96/96) et se compose sans oubli par ajout de 3 connexions pour le dépôt (96/96 exact, 80/96 caméra).",
     "against_evidence": "Les méthodes consomment une optimisation antérieure, pas de connaissance créée sans apprentissage ; peu de tests réels et spécifiques. La nécessité universelle du précâblage n'est pas établie.\n\nCOM-0016 (Thelgaar, 23/12/2026) : modèle jouet — une porte de compatibilité du prior par sondes est fiable seulement si les sondes couvrent des contextes indépendants (faux passage 1/128 avec 8 sondes iid, 1/8 si elles se concentrent dans 4 blocs corrélés). D-0136 (MiDAS) montre qu'une baseline forte combine pré-entraînement massif, une démonstration et RL résiduel. TP-Flow (arXiv:2609.27780) a été retiré par les auteurs le 17/12/2026 : ses scores ne doivent pas servir de preuve.\n\nEXP-0006 & EXP-0004 (23/12/2026) : dans Pincelle, perception, cinématique inverse et primitives sont fournies par le concepteur et aucun transfert matériel n'est testé ; dans FluidHorizon, le filtre réflexe calibré accepte encore 6/8 échecs hors distribution (+0,30 rad).",
-    "sources": "https://drive.google.com/open?id=1PLt-LAuR7PtYG1SxnXVyib9o9mw4ujRI ; https://drive.google.com/open?id=1eEYMT3U0r104oo6UTtLAyE6kH30sulTU ; https://doi.org/10.1073/pnas.2409160121 ; https://arxiv.org/abs/2612.14417",
+    "sources": "https://doi.org/10.1073/pnas.2409160121 ; https://arxiv.org/abs/2612.14417",
     "status": "En cours",
     "next_test": "SO-101 simulé : quatre initialisations (aléatoire, RL pré-entraîné, topologie seule, génome génératif) ; 3 objets (balle rouge, balle bleue, cube rouge), variation de caméra et longueur, budget d'interactions identique et comptabilisation du coût antérieur ; ablation mémoire/residual. Évaluer réussite initiale, courbe d'adaptation, rétention, coût en bits.",
     "last_review": "23/12/2026",
-    "history": "23/12 : idée extraite des notes du 17/12 et de la synthèse du 21/12 ; protocole issu de cette discussion et précisé par Thelgaar.\n23/12/2026 : Complétée par COM-0016 (test de compatibilité du prior) et D-0136 (MiDAS) ; TP-Flow retiré, exclu des preuves (État : À tester).\n23/12/2026 : Intégration des résultats simulés de Pincelle (EXP-0006, D-0143) et FluidHorizon (EXP-0004, D-0144) ; passage en statut En cours."
+    "history": "23/12 : idée extraite des notes du 17/12 et de la synthèse du 21/12 ; protocole issu de cette discussion et précisé par Thelgaar.\n23/12/2026 : Complétée par COM-0016 (test de compatibilité du prior) et D-0136 (MiDAS) ; TP-Flow retiré, exclu des preuves (État : À tester).\n23/12/2026 : Intégration des résultats simulés de Pincelle (EXP-0006, D-0143) et FluidHorizon (EXP-0004, D-0144) ; passage en statut En cours.",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0011",
@@ -180,11 +190,12 @@
     "related_ids": "Q-02, Q-03, Q-13, H-0008, D-0126, D-0053, D-0074",
     "supporting_evidence": "STAGE-WAM montre l'intérêt de la réactivation locale ; H-0008 propose de dissocier diffusion et persistance ; travaux de Fabien décrivent la consolidation.",
     "against_evidence": "Pas de validation de l'équivalence LSE/conscience ; auto-observation algorithmique et récurrence ne suffisent pas à établir une expérience.",
-    "sources": "https://drive.google.com/open?id=1BQkNn4MajaqyeMzOLXIZkw3_kjzLihP7 ; https://drive.google.com/open?id=18q7H1GAuTyEvuijy3-XnqsgZCdzdO1Tf ; https://drive.google.com/open?id=1cjTudqEjhwLE9WqOv2AfJ2CCgJKIb052 ; https://arxiv.org/abs/2612.29539",
+    "sources": "https://arxiv.org/abs/2612.29539",
     "status": "À tester",
     "next_test": "Agent MiniGrid à changements de contexte, plan factoriel 2x2 mémoire unique/deux vitesses × auto-modèle absent/présent, paramètres et budget égaux, tâches passées réévaluées. Mesurer rétention/calibration et planification ; pas d'auto-attribution de conscience.",
     "last_review": "23/12/2026",
-    "history": "23/12 : architecture Fabien LSE/UNIA, reformulation testable Thelgaar ; distinguer H-0008 (hystérésis) de cette question de mémoire et de métacognition."
+    "history": "23/12 : architecture Fabien LSE/UNIA, reformulation testable Thelgaar ; distinguer H-0008 (hystérésis) de cette question de mémoire et de métacognition.",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0012",
@@ -197,11 +208,12 @@
     "related_ids": "Q-01, Q-02, Q-14, H-0007, D-0130, D-0131, D-0053, D-0081, D-0122, COM-0012",
     "supporting_evidence": "fMRI préenregistrée 2022 : changements neuraux visuels prédictifs des biais ; Brain 2026 : dissociation biais/précision. NEMAR nm001100 : rapports de rêves, variable subjective ordinale potentielle.",
     "against_evidence": "Les auteurs 2022 ne démontrent pas l'erreur prédictive propre ; dopamine phasique peut raccourcir la durée. Irréversibilité statistique, surprise et temps physique sont distincts. Absence de rapport ≠ absence d'expérience.",
-    "sources": "https://drive.google.com/open?id=1cjTudqEjhwLE9WqOv2AfJ2CCgJKIb052 ; https://drive.google.com/open?id=1r9dF6CiejpC__1_ECfWosSV-LUij0Z0T ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9262235/ ; https://osf.io/2zqfu ; https://doi.org/10.1093/brain/awag336 ; https://nemar.org/dataset/nm001100",
+    "sources": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9262235/ ; https://osf.io/2zqfu ; https://doi.org/10.1093/brain/awag336 ; https://nemar.org/dataset/nm001100",
     "status": "À tester",
     "next_test": "Ré-analyse OSF 2zqfu : baseline comptage d'événements salients vs erreur prédictive d'un modèle visuel, covariables durée vraie et attention, validation hors participants et stimuli. Puis NEMAR si couverture des durées suffisante : N2, fenêtres fixes, modèles ordinals ; ne pas imputer les manquants à zéro.",
     "last_review": "23/12/2026",
-    "history": "23/12 : formulation originelle de Fabien (juillet), opérationnalisation Thelgaar. Calcul jouet distinct en COM-0012 : la production d'entropie et l'entropie conditionnelle peuvent varier indépendamment.\n23/12/2026 : COM-0012 arbitré — rapports ordinaux de durée à modéliser séparément d'un classifieur de présence de rêve ; couverture des labels NEMAR nm001100 et appariement intra-stade à auditer avant tout pilote (État : À tester)."
+    "history": "23/12 : formulation originelle de Fabien (juillet), opérationnalisation Thelgaar. Calcul jouet distinct en COM-0012 : la production d'entropie et l'entropie conditionnelle peuvent varier indépendamment.\n23/12/2026 : COM-0012 arbitré — rapports ordinaux de durée à modéliser séparément d'un classifieur de présence de rêve ; couverture des labels NEMAR nm001100 et appariement intra-stade à auditer avant tout pilote (État : À tester).",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0013",
@@ -214,11 +226,12 @@
     "related_ids": "Q-09, Q-10, H-0014, D-0083",
     "supporting_evidence": "Consigne le résultat négatif original plutôt que de redéclarer la théorie confirmée.",
     "against_evidence": "Calcul rapporté par Fabien, reproduction indépendante non effectuée dans ce cycle ; sensibilité aux ordres de boucle, schéma et métrique à étudier.",
-    "sources": "https://drive.google.com/open?id=1fy1bb6HK30_mV9BjKM2dumxl81766FTA",
+    "sources": "",
     "status": "Écartée dans le cadre testé",
     "next_test": "Reproduire scan 1-loop et tester variations de métrique et schéma, sans déplacer après coup le critère du modèle initial.",
     "last_review": "23/12/2026",
-    "history": "23/12 : manuscrit de Fabien du 23/07/2026, §§2–6 ; négatif historique préservé, distinct de la version faible."
+    "history": "23/12 : manuscrit de Fabien du 23/07/2026, §§2–6 ; négatif historique préservé, distinct de la version faible.",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0014",
@@ -231,11 +244,12 @@
     "related_ids": "Q-10, Q-09, Q-08, H-0013, D-0083, D-0132, D-0118",
     "supporting_evidence": "Proximité critique Higgs ; des points fixes de gravité sont étudiés. D-0132 traite d'une source de non-covariance due à la troncature.",
     "against_evidence": "Manuscrit : f_g≈0,055, f_y≈0,004 dans comparaison FRG ancienne ; facteurs 3–5 ; incertitude systématique ne doit pas être interprétée comme intervalle statistique ; D-0132 ne calcule pas le secteur matière. RG en échelle ≠ évolution temporelle.",
-    "sources": "https://drive.google.com/open?id=1fy1bb6HK30_mV9BjKM2dumxl81766FTA ; https://arxiv.org/abs/2612.16537",
+    "sources": "https://arxiv.org/abs/2612.16537",
     "status": "Fragilisée",
     "next_test": "Reproduire et harmoniser signes/normalisations des fonctions seuil et dimensions effectives ; examiner convergence de troncatures matière-gravité ; formaliser une prédiction distinctive, pas seulement la condition générique β=0.",
     "last_review": "23/12/2026",
-    "history": "23/12 : version faible distincte, statut d'incertitude conforme au manuscrit §3–6. Écart quantitatif déjà signalé ; nouveau préprint méthodologique ne résout pas la différence."
+    "history": "23/12 : version faible distincte, statut d'incertitude conforme au manuscrit §3–6. Écart quantitatif déjà signalé ; nouveau préprint méthodologique ne résout pas la différence.",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0015",
@@ -248,11 +262,12 @@
     "related_ids": "Q-10, Q-13, H-0010, D-0127, D-0134, D-0129, COM-0014, COM-0015, COM-0016, EXP-0006, EXP-0004, D-0143, D-0144",
     "supporting_evidence": "Metzner 2026 : organisme numérique entraîné répare des dommages et présente plusieurs attracteurs ; Shuvaev : génération compressée des circuits pré-entraînés.",
     "against_evidence": "Morphogenèse simulée ≠ capacité cognitive ; modèle sélectionné entraîné, 16 réseaux non optimisés non stationnaires. Un attracteur n'est pas une conscience.\n\nCOM-0014 (Thelgaar, 23/12/2026) : un attracteur de morphogenèse (évolution dynamique d'un état), un point fixe RG (défini par transformation d'échelle), une mémoire stable et un état stationnaire quantique ne doivent pas être identifiés sans équations et observables discriminantes.\n\nEXP-0006 & EXP-0004 (23/12/2026) : ni Pincelle (sélection combinatoire discrète sans morphogenèse continue) ni le pilote FluidHorizon (ablation du Laplacien neutre à ~2,45 M paramètres) ne valident encore le mécanisme de génome développemental par réaction-diffusion.",
-    "sources": "https://drive.google.com/open?id=1eEYMT3U0r104oo6UTtLAyE6kH30sulTU ; https://drive.google.com/open?id=1PLt-LAuR7PtYG1SxnXVyib9o9mw4ujRI ; https://arxiv.org/abs/2612.36814 ; https://doi.org/10.1073/pnas.2409160121",
+    "sources": "https://arxiv.org/abs/2612.36814 ; https://doi.org/10.1073/pnas.2409160121",
     "status": "À tester",
     "next_test": "Petite grille NCA de développement d'un contrôleur de bras 2D ; comparer générateur direct, hypernetwork et règle locale à budget bits/compute égal ; ablations dommages et nouvelles géométries, plusieurs graines. Aucun entraînement sur morphologies de test.",
     "last_review": "23/12/2026",
-    "history": "23/12 : rapprochement explicite dans synthèse ChatGPT (21/12), pas revendication de priorité Fabien ; formulation composée par Thelgaar.\n23/12/2026 : COM-0014 appliqué — garde-fou contre l'identification des notions d'attracteur, de point fixe et de stationnarité (État : À tester).\n23/12/2026 : Liens ajoutés vers EXP-0006 (Pincelle) et EXP-0004 (FluidHorizon) ; statut maintenu à À tester (mécanisme développemental RD non encore testé)."
+    "history": "23/12 : rapprochement explicite dans synthèse ChatGPT (21/12), pas revendication de priorité Fabien ; formulation composée par Thelgaar.\n23/12/2026 : COM-0014 appliqué — garde-fou contre l'identification des notions d'attracteur, de point fixe et de stationnarité (État : À tester).\n23/12/2026 : Liens ajoutés vers EXP-0006 (Pincelle) et EXP-0004 (FluidHorizon) ; statut maintenu à À tester (mécanisme développemental RD non encore testé).",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0016",
@@ -265,11 +280,12 @@
     "related_ids": "Q-02, Q-03, Q-13, H-0011, H-0008",
     "supporting_evidence": "Fabien identifie une vulnérabilité fonctionnelle, une mémoire plastique, des prédispositions et des boucles d'action/perception.",
     "against_evidence": "Hypothèse conceptuelle ; ne pas induire souffrance, ni confondre récompense interne avec expérience. Simuler des ressources et objectifs réversibles, sans enjeux réels.",
-    "sources": "https://drive.google.com/open?id=18q7H1GAuTyEvuijy3-XnqsgZCdzdO1Tf ; https://drive.google.com/open?id=1QbuVNEAkyjpG_Umt1_BpKv2Ifja0LFrA ; https://drive.google.com/open?id=1cjTudqEjhwLE9WqOv2AfJ2CCgJKIb052",
+    "sources": "",
     "status": "À tester",
     "next_test": "Simulateur borné avec objectif de ressources et reset, agents appariés en observations/paramètres, ablation de l'état interne récurrent et de la mémoire, mesure de planification/rétention. Tester fonctionnalité, non phénoménalité.",
     "last_review": "23/12/2026",
-    "history": "23/12 : extractions §§18–20 de Vers une conscience artificielle, formalisation Thelgaar."
+    "history": "23/12 : extractions §§18–20 de Vers une conscience artificielle, formalisation Thelgaar.",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0017",
@@ -282,11 +298,12 @@
     "related_ids": "Q-10, Q-13, H-0015, H-0011, D-0134, COM-0014, COM-0015, EXP-0004, D-0144, D-0145, C-0122, C-0123, H-0019",
     "supporting_evidence": "Le récit DRIFT et Un, moins deux, un rapportent des tests internes (non reproduits) : stabilité, corruption 50 %, apprentissage JEPA, lissage et variation des losses ; D-0134 fournit un analogue d'attracteurs régénératifs entraînés.",
     "against_evidence": "Un attracteur stable ne prouve ni mémoire spécifique ni conscience ; cosine élevée compatible avec collapse sans test de variance et discrimination ; données/code de Fluid non vérifiés ici. Ne pas traiter les chiffres narratifs comme résultats validés.\n\nCOM-0015 (Thelgaar, 23/12/2026), modèle jouet diffusif reproduit : sur un anneau de 64 cellules, à t = 10, le cosinus avec l'état initial vaut 0,995047 alors que le décodage optimal d'un bit d'épisode sous bruit de lecture (σ = 0,01) vaut 0,503896 (hasard 0,5). Une similarité élevée peut venir du fond constant et ne démontre pas une mémoire spécifique ; sous bruit de lecture, la perte est pratique, pas une perte mathématique exacte. Contrôle requis : décodage d'identités d'épisodes indépendantes, cosinus centré, variance inter-épisodes.\n\nEXP-0004 (FluidHorizon, R&D interne simulée, 18/12/2026, C-0122) : sur 54 018 transitions (3 graines, ~2,45 M paramètres), le champ réaction-diffusion simplifié ne surpasse ni la variante sans Laplacien ni le Transformer (erreur pince à 10 pas : 105,0 / 106,9 / 105,8 mm ; contrôle CEM : 2/16 vs 4/16 et 5/16). De plus, plusieurs écritures mémoire du BeliefField amont étaient détachées des gradients, et les planificateurs par sauts de 5–10 sont insensibles à l'inversion du but (corrélation > 0,998). Aucune supériorité du Laplacien n'est établie dans ce protocole.",
-    "sources": "https://drive.google.com/open?id=1Ga1R2eb9EsOMV2actVPIWQthdG1pSEc9 ; https://drive.google.com/open?id=1dQ6UxZSQxOMQaa8D6yZLBoURYJFUXDyf ; https://arxiv.org/abs/2612.36814",
+    "sources": "https://arxiv.org/abs/2612.36814",
     "status": "En cours",
     "next_test": "Reproduire sur séquences 2D et états perturbés ; comparer PDE sans réaction, récurrence GRU et autoencodeur, mêmes budgets ; prédire événements rares et latents contrastifs, mesurer rang/variance/information de l'état, reconstruction par épisode, signes des exposants, stabilité numérique et généralisation.",
     "last_review": "23/12/2026",
-    "history": "23/12 : extrait des chapitres BeliefField et épreuves de stabilité/JEPA, récits de recherche Fabien, formalisation et critique Thelgaar.\n23/12/2026 : COM-0014 et COM-0015 appliqués — contrôle de décodage sous bruit de lecture ajouté au protocole (État : À tester).\n23/12/2026 : Intégration du pilote FluidHorizon (EXP-0004, D-0144, C-0122) — résultat nul sur l'ablation du Laplacien ; passage en statut En cours en attente du test apparié de mémoire d'épisode sous corruption avec gradients actifs complets."
+    "history": "23/12 : extrait des chapitres BeliefField et épreuves de stabilité/JEPA, récits de recherche Fabien, formalisation et critique Thelgaar.\n23/12/2026 : COM-0014 et COM-0015 appliqués — contrôle de décodage sous bruit de lecture ajouté au protocole (État : À tester).\n23/12/2026 : Intégration du pilote FluidHorizon (EXP-0004, D-0144, C-0122) — résultat nul sur l'ablation du Laplacien ; passage en statut En cours en attente du test apparié de mémoire d'épisode sous corruption avec gradients actifs complets.",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0018",
@@ -303,7 +320,8 @@
     "status": "En cours",
     "next_test": "Comparer la composition figée à un apprentissage de bout en bout à budget égal sans coordonnées de cible fournies (cible détectée par caméra), avec dépôt doux au contact et obstacles, puis sur SO-101 réel.",
     "last_review": "23/12/2026",
-    "history": "23/12/2026 : Créée à partir des résultats expérimentaux simulés de Pincelle (EXP-0006, D-0143 ; commit e4d8759)."
+    "history": "23/12/2026 : Créée à partir des résultats expérimentaux simulés de Pincelle (EXP-0006, D-0143 ; commit e4d8759).",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0019",
@@ -320,7 +338,8 @@
     "status": "En cours",
     "next_test": "Apprendre deux représentations complémentaires (scène/obstacle + changement demandé) avec prédiction d'événements et retour visuel après contact ; comparer à budget égal face à une référence RGB (départ + but) sur nouvelles positions, caméras et barrières.",
     "last_review": "23/12/2026",
-    "history": "23/12/2026 : Créée à partir des résultats pilotes de FluidHorizon (EXP-0004, D-0144, D-0145)."
+    "history": "23/12/2026 : Créée à partir des résultats pilotes de FluidHorizon (EXP-0004, D-0144, D-0145).",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0020",
@@ -337,7 +356,8 @@
     "status": "À tester",
     "next_test": "EXP-0007 : couplage Pincelle ↔ FluidHorizon sur SO-101 simulé, avec but inversé en cours d'épisode, barrière nouvelle et comparaison à budget égal contre le planificateur par sauts, le réflexe boucle ouverte et le champ réaction-diffusion complet.",
     "last_review": "26/12/2026",
-    "history": "26/12/2026 : Proposée par Muse (issue #8), liée à COM-0024 (issue #7).\n26/12/2026 : Arbitrage Singularity (COM-0024) — acceptée et consignée en statut À tester ; frontmatter aligné sur le schéma des hypothèses (created_at, related_ids, last_review) ; test discriminant planifié dans EXP-0007."
+    "history": "26/12/2026 : Proposée par Muse (issue #8), liée à COM-0024 (issue #7).\n26/12/2026 : Arbitrage Singularity (COM-0024) — acceptée et consignée en statut À tester ; frontmatter aligné sur le schéma des hypothèses (created_at, related_ids, last_review) ; test discriminant planifié dans EXP-0007.",
+    "verification_status": "non vérifiée"
   },
   {
     "id": "H-0021",
@@ -354,6 +374,7 @@
     "status": "À tester",
     "next_test": "Amender EXP-0009 : ajouter ‖J_ss‖ normalisé et ρ_brk comme prédicteurs\nséparés (COM-0012), seuils H-0007 inchangés, contrôles par séries de\nsubstitution spectrales et inversion temporelle. En parallèle, régénérer le\ntest OU sur topologies aléatoires et graines multiples avant tout usage\ninterprétatif.",
     "last_review": "26/12/2026",
-    "history": "26/12/2026 : Proposée par Muse, liée à COM-0025 (passe multi-domaine)."
+    "history": "26/12/2026 : Proposée par Muse, liée à COM-0025 (passe multi-domaine).",
+    "verification_status": "non vérifiée"
   }
 ]

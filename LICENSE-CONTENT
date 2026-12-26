@@ -1,0 +1,30 @@
+# Content License — Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Fabien POLLY — Rhizome
+
+Les fiches scientifiques, synthèses, corrélations, hypothèses, revues, journaux,
+protocoles et textes originaux produits dans le cadre du projet **Rhizome**
+(`research/`, `hypotheses/`, `reviews/`, `journal/`, `recaps/`, `brainstorm/`,
+`governance/`, `data/` et textes publiés sur le site GitHub Pages) sont mis à
+disposition selon les termes de la licence **Creative Commons Attribution 4.0
+International (CC BY 4.0)**.
+
+- **Résumé explicatif :** https://creativecommons.org/licenses/by/4.0/deed.fr
+- **Texte juridique complet :** https://creativecommons.org/licenses/by/4.0/legalcode
+
+## Vous êtes autorisé à :
+- **Partager** — copier, distribuer et communiquer le matériel par tous moyens et sous tous formats, pour toute utilisation, y compris commerciale.
+- **Adapter** — remixer, transformer et créer à partir du matériel pour toute utilisation, y compris commerciale.
+
+## Selon les conditions suivantes :
+- **Attribution** — Vous devez créditer l'œuvre (Fabien POLLY / projet Rhizome, https://github.com/infinition/rhizome), intégrer un lien vers la licence et indiquer si des modifications ont été effectuées. Vous devez indiquer ces informations par tous les moyens raisonnables, sans toutefois suggérer que l'offrant vous soutient ou soutient la façon dont vous avez utilisé son œuvre.
+- **Pas de restrictions complémentaires** — Vous n'êtes pas autorisé à appliquer des conditions légales ou des mesures techniques qui restreindraient légalement autrui à utiliser l'œuvre dans les conditions décrites par la licence.
+
+## Exclusion des travaux tiers cités
+Cette licence couvre exclusivement les contenus originaux produits par Rhizome.
+Elle **ne couvre pas** les articles scientifiques, prépublications, figures,
+données ou extraits publiés par des tiers qui sont cités, résumés ou liés dans
+ce dépôt ; ceux-ci restent soumis aux droits d'auteur et licences de leurs
+auteurs et éditeurs respectifs.
+
+Pour le code source du dépôt, voir le fichier `LICENSE` (licence MIT).

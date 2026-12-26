@@ -102,7 +102,7 @@
 
     const renderActiveTag = () => {
       if (!activeTagWrap) return;
-      activeTagWrap.innerHTML = "";
+      activeTagWrap.replaceChildren();
       if (activeTag) {
         const chip = document.createElement("button");
         chip.type = "button";
@@ -266,49 +266,58 @@
         gCount.textContent = matches.length + " résultat" + (matches.length > 1 ? "s" : "");
       }
 
+      const isSafeRel = (u) => /^[\w\-.\/#]+$/.test(String(u || ""));
+      gResults.replaceChildren();
       if (!shown.length) {
-        gResults.innerHTML =
-          '<div style="padding:24px;text-align:center;color:var(--muted);">Aucun résultat pour cette recherche.</div>';
+        const empty = document.createElement("div");
+        empty.style.padding = "24px";
+        empty.style.textAlign = "center";
+        empty.style.color = "var(--muted)";
+        empty.textContent = "Aucun résultat pour cette recherche.";
+        gResults.appendChild(empty);
         return;
       }
 
-      gResults.innerHTML = shown
-        .map(({ item }, i) => {
-          const tags = (item.tags || [])
-            .slice(0, 4)
-            .map((t) => '<span class="badge">' + escapeHtml(t) + "</span>")
-            .join("");
-          return (
-            '<a class="search-hit' +
-            (i === 0 ? " active" : "") +
-            '" href="' +
-            prefix +
-            escapeHtml(item.url) +
-            '">' +
-            '<div class="meta-row"><span class="badge id">' +
-            escapeHtml(item.id) +
-            '</span><span class="badge purple">' +
-            escapeHtml(item.category) +
-            "</span>" +
-            tags +
-            "</div>" +
-            '<div class="search-hit-title">' +
-            escapeHtml(item.title) +
-            "</div>" +
-            '<div class="search-hit-desc">' +
-            escapeHtml(item.description || "") +
-            "</div></a>"
-          );
-        })
-        .join("");
-    };
+      const frag = document.createDocumentFragment();
+      shown.forEach(({ item }, i) => {
+        const a = document.createElement("a");
+        a.className = "search-hit" + (i === 0 ? " active" : "");
+        a.href = isSafeRel(item.url) ? prefix + item.url : "#";
 
-    const escapeHtml = (s) =>
-      String(s || "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
+        const meta = document.createElement("div");
+        meta.className = "meta-row";
+        const idSpan = document.createElement("span");
+        idSpan.className = "badge id";
+        idSpan.textContent = item.id || "";
+        meta.appendChild(idSpan);
+
+        const catSpan = document.createElement("span");
+        catSpan.className = "badge purple";
+        catSpan.textContent = item.category || "";
+        meta.appendChild(catSpan);
+
+        for (const t of (item.tags || []).slice(0, 4)) {
+          const ts = document.createElement("span");
+          ts.className = "badge";
+          ts.textContent = t;
+          meta.appendChild(ts);
+        }
+        a.appendChild(meta);
+
+        const titleDiv = document.createElement("div");
+        titleDiv.className = "search-hit-title";
+        titleDiv.textContent = item.title || "";
+        a.appendChild(titleDiv);
+
+        const descDiv = document.createElement("div");
+        descDiv.className = "search-hit-desc";
+        descDiv.textContent = item.description || "";
+        a.appendChild(descDiv);
+
+        frag.appendChild(a);
+      });
+      gResults.appendChild(frag);
+    };
 
     const updateSelection = () => {
       const hits = gResults.querySelectorAll(".search-hit");

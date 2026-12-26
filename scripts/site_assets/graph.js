@@ -285,81 +285,93 @@
     return null;
   }
 
+  const isSafeRel = (u) => /^[\w\-.\/#]+$/.test(String(u || ""));
+  function mkEl(tag, text, cls) {
+    const e = document.createElement(tag);
+    if (text !== undefined && text !== null) e.textContent = String(text);
+    if (cls) e.className = cls;
+    return e;
+  }
+
   function renderEmptyPanel() {
     if (!panel) return;
-    panel.innerHTML =
-      '<div class="eyebrow">Inspecteur</div>' +
-      "<h2>Sélectionnez un nœud</h2>" +
-      '<p style="color:var(--muted);font-size:0.88rem;">Cliquez sur une découverte (D), un phénomène (P), une hypothèse (H) ou une question (Q) dans le graphe pour afficher sa description, ses tags et toutes ses corrélations (C-xxxx).</p>' +
-      '<p style="color:var(--muted);font-size:0.82rem;">Astuce : utilisez la molette pour zoomer, glissez le fond pour déplacer la vue, ou glissez un nœud pour réorganiser le voisinage.</p>';
+    panel.replaceChildren();
+    panel.appendChild(mkEl("div", "Inspecteur", "eyebrow"));
+    panel.appendChild(mkEl("h2", "Sélectionnez un nœud"));
+    const p1 = mkEl("p", "Cliquez sur une découverte (D), un phénomène (P), une hypothèse (H) ou une question (Q) dans le graphe pour afficher sa description, ses tags et toutes ses corrélations (C-xxxx).");
+    p1.style.color = "var(--muted)";
+    p1.style.fontSize = "0.88rem";
+    const p2 = mkEl("p", "Astuce : utilisez la molette pour zoomer, glissez le fond pour déplacer la vue, ou glissez un nœud pour réorganiser le voisinage.");
+    p2.style.color = "var(--muted)";
+    p2.style.fontSize = "0.82rem";
+    panel.appendChild(p1);
+    panel.appendChild(p2);
   }
 
   function renderNodePanel(node) {
     if (!panel) return;
+    panel.replaceChildren();
     const relEdges = edges.filter((e) => e.source === node.id || e.target === node.id);
-    const tagsHtml = (node.tags || [])
-      .map((t) => '<span class="badge">' + esc(t) + "</span>")
-      .join("");
-    const edgeItems = relEdges
-      .map((e) => {
-        const otherId = e.source === node.id ? e.target : e.source;
-        const other = nodeById.get(otherId);
-        return (
-          '<div class="graph-edge-item">' +
-          '<div class="meta-row">' +
-          '<a class="badge id id-link" href="' +
-          prefix +
-          esc(e.url) +
-          '">' +
-          esc(e.id) +
-          "</a>" +
-          '<span class="badge">' +
-          esc(e.link_type) +
-          "</span>" +
-          '<span class="badge">' +
-          esc(e.confidence) +
-          "</span>" +
-          "</div>" +
-          '<div style="margin-top:5px;"><strong>↔ ' +
-          esc(otherId) +
-          "</strong>" +
-          (other ? " — " + esc(other.label.slice(0, 80)) : "") +
-          "</div>" +
-          '<div style="margin-top:4px;color:var(--muted);">' +
-          esc((e.reasoning || "").slice(0, 180)) +
-          ((e.reasoning || "").length > 180 ? "…" : "") +
-          "</div></div>"
-        );
-      })
-      .join("");
 
-    panel.innerHTML =
-      '<div class="meta-row">' +
-      '<span class="badge id">' +
-      esc(node.id) +
-      "</span>" +
-      '<span class="badge purple">' +
-      esc(node.category) +
-      "</span>" +
-      (node.status ? '<span class="badge">' + esc(node.status) + "</span>" : "") +
-      "</div>" +
-      "<h2>" +
-      esc(node.label) +
-      "</h2>" +
-      '<p style="font-size:0.88rem;color:var(--text-soft);">' +
-      esc(node.description || "") +
-      "</p>" +
-      (tagsHtml ? '<div class="meta-row" style="margin:10px 0;">' + tagsHtml + "</div>" : "") +
-      '<div style="margin:12px 0;"><a class="btn primary sm" href="' +
-      prefix +
-      esc(node.url) +
-      '">Ouvrir la fiche complète →</a></div>' +
-      '<div class="eyebrow" style="margin-top:16px;">Corrélations liées (' +
-      relEdges.length +
-      ")</div>" +
-      '<div class="graph-edge-list">' +
-      edgeItems +
-      "</div>";
+    const meta = mkEl("div", "", "meta-row");
+    meta.appendChild(mkEl("span", node.id, "badge id"));
+    meta.appendChild(mkEl("span", node.category, "badge purple"));
+    if (node.status) meta.appendChild(mkEl("span", node.status, "badge"));
+    if (node.verification_status) {
+      meta.appendChild(mkEl("span", node.verification_status, node.verification_status === "vérifiée" ? "badge good" : "badge warn"));
+    }
+    panel.appendChild(meta);
+
+    panel.appendChild(mkEl("h2", node.label || ""));
+    const desc = mkEl("p", node.description || "");
+    desc.style.fontSize = "0.88rem";
+    desc.style.color = "var(--text-soft)";
+    panel.appendChild(desc);
+
+    if ((node.tags || []).length) {
+      const trow = mkEl("div", "", "meta-row");
+      trow.style.margin = "10px 0";
+      for (const t of node.tags) trow.appendChild(mkEl("span", t, "badge"));
+      panel.appendChild(trow);
+    }
+
+    const linkWrap = mkEl("div", "");
+    linkWrap.style.margin = "12px 0";
+    const openLink = mkEl("a", "Ouvrir la fiche complète →", "btn primary sm");
+    openLink.href = isSafeRel(node.url) ? prefix + node.url : "#";
+    linkWrap.appendChild(openLink);
+    panel.appendChild(linkWrap);
+
+    const ey = mkEl("div", "Corrélations liées (" + relEdges.length + ")", "eyebrow");
+    ey.style.marginTop = "16px";
+    panel.appendChild(ey);
+
+    const list = mkEl("div", "", "graph-edge-list");
+    for (const e of relEdges) {
+      const otherId = e.source === node.id ? e.target : e.source;
+      const other = nodeById.get(otherId);
+      const item = mkEl("div", "", "graph-edge-item");
+      const em = mkEl("div", "", "meta-row");
+      const ea = mkEl("a", e.id, "badge id id-link");
+      ea.href = isSafeRel(e.url) ? prefix + e.url : "#";
+      em.appendChild(ea);
+      em.appendChild(mkEl("span", e.link_type || "", "badge"));
+      em.appendChild(mkEl("span", e.confidence || "", "badge"));
+      item.appendChild(em);
+
+      const who = mkEl("div", "");
+      who.style.marginTop = "5px";
+      who.appendChild(mkEl("strong", "↔ " + otherId));
+      if (other) who.appendChild(document.createTextNode(" — " + String(other.label || "").slice(0, 80)));
+      item.appendChild(who);
+
+      const reas = mkEl("div", String(e.reasoning || "").slice(0, 180) + ((e.reasoning || "").length > 180 ? "…" : ""));
+      reas.style.marginTop = "4px";
+      reas.style.color = "var(--muted)";
+      item.appendChild(reas);
+      list.appendChild(item);
+    }
+    panel.appendChild(list);
   }
 
   // Pointer interactions

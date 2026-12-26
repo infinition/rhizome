@@ -322,13 +322,22 @@ def main():
         required_assets = [
             SITE / "index.html",
             SITE / "favicon.svg",
-            SITE / "search-index.json",
             SITE / "data" / "index.json",
-            SITE / "data" / "graph-data.json",
-            SITE / "graph" / "index.html",
-            SITE / "assets" / "style.css",
-            SITE / "assets" / "app.js",
-            SITE / "assets" / "graph.js",
+            SITE / "data" / "home.json",
+            DATA / "home.json",
+            SITE / "chantiers" / "index.html",
+            SITE / "projets" / "index.html",
+            SITE / "labo" / "index.html",
+            SITE / "couverture" / "index.html",
+            SITE / "archive" / "index.html",
+            SITE / "archive" / "favicon.svg",
+            SITE / "archive" / "search-index.json",
+            SITE / "archive" / "data" / "index.json",
+            SITE / "archive" / "data" / "graph-data.json",
+            SITE / "archive" / "graph" / "index.html",
+            SITE / "archive" / "assets" / "style.css",
+            SITE / "archive" / "assets" / "app.js",
+            SITE / "archive" / "assets" / "graph.js",
         ]
         for req in required_assets:
             if not req.exists():
@@ -357,10 +366,49 @@ def main():
                 else:
                     target_rel = posixpath.normpath(posixpath.join(base_dir, unquote(path_part))).lstrip("/")
                 target_fs = SITE / target_rel
+                if target_fs.is_dir():
+                    target_fs = target_fs / "index.html"
+                    target_rel = posixpath.join(target_rel, "index.html")
                 if not target_fs.exists():
                     errors.append(f"Broken internal link in site/{rel_hp}: {raw_href!r} -> site/{target_rel} not found")
                 elif frag and target_rel in page_ids and frag not in page_ids[target_rel]:
                     errors.append(f"Broken anchor in site/{rel_hp}: {raw_href!r} (#{frag} not found in site/{target_rel})")
+
+        # 4b. Security & Phase 4 checks: CSP on every generated HTML, zero innerHTML in JS, XSS escaping test, home.json verified-only
+        for hp in html_files:
+            raw_html = hp.read_text(encoding="utf-8")
+            if 'http-equiv="Content-Security-Policy"' not in raw_html:
+                errors.append(f"Missing CSP meta tag in site/{hp.relative_to(SITE).as_posix()}")
+
+        for js_file in sorted(SITE.rglob("*.js")):
+            js_txt = js_file.read_text(encoding="utf-8")
+            if re.search(r"\b(innerHTML|outerHTML|insertAdjacentHTML|document\.write)\b", js_txt):
+                errors.append(f"Unsafe DOM HTML sink found in site/{js_file.relative_to(SITE).as_posix()}")
+
+        # Automated XSS payload escaping test against build_site.md_to_html & linkify_urls_and_ids
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import build_site as _bs
+        xss_md = '<img src=x onerror=alert(1)>\n\n<script>alert(1)</script>\n\n[bad](javascript:alert(1))'
+        xss_rendered = _bs.md_to_html(xss_md, "")
+        if "<img" in xss_rendered or "<script" in xss_rendered or "javascript:" in xss_rendered.lower():
+            errors.append("XSS test failed in build_site.md_to_html: unescaped HTML or javascript: URI survived")
+        xss_linkified = _bs.linkify_urls_and_ids('<img src=x onerror=alert(1)> <script>alert(1)</script>', set(), "")
+        if "<img" in xss_linkified or "<script" in xss_linkified:
+            errors.append("XSS test failed in build_site.linkify_urls_and_ids: unescaped HTML survived")
+
+        # home.json schema & 100% verified check
+        try:
+            home_obj = load_json("home.json")
+            verified_slugs = set()
+            for col_name in ("discoveries", "correlations", "hypotheses", "reviews", "questions", "phenomena", "journal"):
+                for it in json_data.get(col_name, []):
+                    if str(it.get("verification_status", "")).strip().lower() == "vérifiée":
+                        verified_slugs.add(f"idees/{it['id'].lower()}.html")
+            for entry in home_obj.get("semaine", []):
+                if entry.get("url") not in verified_slugs:
+                    errors.append(f"data/home.json semaine entry is not verified: {entry.get('url')!r}")
+        except Exception as exc:
+            errors.append(f"Failed to validate data/home.json: {exc}")
 
     # 5. MCP unit tests
     check_mcp(errors)

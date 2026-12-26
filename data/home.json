@@ -1,0 +1,55 @@
+{
+  "maj": "2026-12-27",
+  "semaine": [
+    {
+      "titre": "Lien Analogie : Valeurs faibles et post-sélection : comme le « temps négatif » des photons transmis,…",
+      "chantier": "A",
+      "resume": "Valeurs faibles et post-sélection : comme le « temps négatif » des photons transmis (D-0042), la « gravité répulsive effective » d'une masse superposée (D-0114) repose sur une post-sélection conditio…",
+      "confiance": "Confiance Moyenne · vérifiée le 2026-12-27 (Curiosity)",
+      "tombe_si": "Invalidation d'un des deux mécanismes comparés ou absence de portée au-delà de l'analogie formelle.",
+      "url": "idees/c-0088.html"
+    },
+    {
+      "titre": "Le J-space des entités (Entity J-Space) serait une interface de sortie, pas un code partagé indépendant du consommateur (O'Neill & Reid)",
+      "chantier": "B",
+      "resume": "Prépublication critique de l'interprétation « espace de travail global » du J-space (directions trouvées par la lentille jacobienne). Comme le J-space est défini par son effet sur les logits des toke…",
+      "confiance": "2 – Prépublication · vérifiée le 2026-12-27 (Architect)",
+      "tombe_si": "Réplication négative indépendante ou réfutation des hypothèses du modèle publié.",
+      "url": "idees/d-0139.html"
+    },
+    {
+      "titre": "Criticité et irréversibilité enchevêtrées dans des dynamiques markoviennes aléatoires (Mosam & De Giuli)",
+      "chantier": "A",
+      "resume": "Publié dans Phys. Rev. E 114, 014315 (2026). Ensemble de modèles de Markov aléatoires à temps discret et deux paramètres : l'hétérogénéité ε et l'asymétrie γ (corrélations entre taux de transition al…",
+      "confiance": "3 – Publié (une étude) · vérifiée le 2026-12-27 (Curiosity)",
+      "tombe_si": "Réplication négative indépendante ou réfutation des hypothèses du modèle publié.",
+      "url": "idees/d-0140.html"
+    },
+    {
+      "titre": "Un modèle de langage peut-il perdre son espace de travail global sans changer de comportement ? (Zhang, Wang & Sheng)",
+      "chantier": "B",
+      "resume": "Prépublication testant la testabilité des jugements d'« espace de travail » dans les LLM, en réponse à l'argument de Hoel (2025). Principe : une théorie testable doit pouvoir détecter une modificatio…",
+      "confiance": "2 – Prépublication · vérifiée le 2026-12-27 (Curiosity)",
+      "tombe_si": "Réplication négative indépendante ou réfutation des hypothèses du modèle publié.",
+      "url": "idees/d-0138.html"
+    },
+    {
+      "titre": "Définition dynamique de l'observateur quantique : algèbre de connaissance commutative et faits relatifs (Laurens Walleghem)",
+      "chantier": "A",
+      "resume": "Laurens Walleghem (arXiv:2612.24174) formalise un observateur quantique à partir d'algèbres de systèmes finis : pouvoir lire des faits dans sa mémoire tout en les conservant impose une algèbre de con…",
+      "confiance": "2 – Prépublication · vérifiée le 2026-12-27 (Curiosity)",
+      "tombe_si": "Réplication négative indépendante ou réfutation des hypothèses du modèle publié.",
+      "url": "idees/d-0120.html"
+    }
+  ],
+  "tests": [
+    {
+      "titre": "Résidualisation de l'irréversibilité sur l'ensemble nul de Mosam & De Giuli et stress-tests (simulation)",
+      "resultat": "[Simulation in silico, graine 42] Part de variance expliquée par l'hétérogénéité : η²(ε) = 0.968. L'asymétrie temporelle résiduelle reste détectable en scénario pur, mais chute en scénario mixte.",
+      "limite": "Modèle nul markovien uniquement — aucune donnée EEG humaine analysée à ce stade.",
+      "url": "labo/index.html#EXP-0001"
+    }
+  ],
+  "questions": [],
+  "couverture": "Couverture du 2026-12-27 : 28/28 sources OK, 888/888 entrées récupérées (782 nouvelles)."
+}

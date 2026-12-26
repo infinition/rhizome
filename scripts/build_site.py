@@ -9,9 +9,12 @@ import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
+from build_new_site import build_new_site
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 SITE = ROOT / "site"
+ARCHIVE = SITE / "archive"
 ASSETS_SRC = ROOT / "scripts" / "site_assets"
 REPO_BLOB_BASE = "https://github.com/infinition/rhizome/blob/main/"
 SITE_BASE = "https://infinition.github.io/rhizome/"
@@ -42,6 +45,31 @@ def load_json(name: str, default):
 
 def esc(s) -> str:
     return html.escape(str(s or ""), quote=True)
+
+
+def safe_url(url: str) -> str:
+    u = str(url or "").strip()
+    if not u:
+        return ""
+    low = u.lower()
+    if low.startswith(("https://", "http://", "mailto:", "#")):
+        return u
+    if ":" in u.split("/", 1)[0]:
+        return ""
+    if re.fullmatch(r"[\w\-./#?=&%]+", u):
+        return u
+    return ""
+
+
+def render_verification_badge(item: dict) -> str:
+    st = str(item.get("verification_status", "") or "").strip().lower()
+    if st == "vérifiée":
+        v_at = str(item.get("verified_at", "") or "").strip()
+        v_by = str(item.get("verified_by", "") or "").strip()
+        detail = " · ".join(x for x in (v_at, v_by) if x)
+        label = f"✓ vérifiée ({detail})" if detail else "✓ vérifiée"
+        return f'<span class="badge good" data-verif="vérifiée">{esc(label)}</span>'
+    return '<span class="badge warn" data-verif="non vérifiée">non vérifiée</span>'
 
 
 def norm_search(s: str) -> str:
@@ -169,19 +197,19 @@ def copy_btn(rid: str) -> str:
 
 
 def rewrite_md_href(href: str, source_rel_dir: str) -> str:
-    """Rewrite relative .md repository links to GitHub blob URLs so no 404s occur on Pages."""
+    """Rewrite relative .md repository links to GitHub blob URLs and neutralize unsafe schemes."""
     h = href.strip()
     if h.startswith(("http://", "https://", "mailto:", "#")):
-        return h
+        return safe_url(h)
     path_part, _, frag = h.partition("#")
-    if path_part.endswith(".md"):
+    if path_part.endswith(".md") and ":" not in path_part.split("/", 1)[0]:
         joined = posixpath.normpath(posixpath.join(source_rel_dir, path_part)) if source_rel_dir else posixpath.normpath(path_part)
         joined = joined.lstrip("./")
         url = REPO_BLOB_BASE + joined
         if frag:
             url += "#" + frag
-        return url
-    return h
+        return safe_url(url)
+    return safe_url(h)
 
 
 def md_to_html(md_text: str, source_rel_dir: str = "") -> str:
@@ -211,6 +239,8 @@ def md_to_html(md_text: str, source_rel_dir: str = "") -> str:
             label = m.group(1)
             raw_href = html.unescape(m.group(2))
             fixed = rewrite_md_href(raw_href, source_rel_dir)
+            if not fixed:
+                return label
             ext = ' target="_blank" rel="noopener noreferrer"' if fixed.startswith(("http://", "https://")) else ""
             return f'<a href="{esc(fixed)}"{ext}>{label}</a>'
 
@@ -340,7 +370,7 @@ def render_page(
         mobile_links.append(f'<a href="{prefix}{href}"{cls}>{esc(label)}</a>')
 
     now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    canonical = SITE_BASE + ("" if rel_url == "index.html" else rel_url)
+    canonical = SITE_BASE + "archive/" + ("" if rel_url == "index.html" else rel_url)
     scripts_html = "".join(f'\n  <script src="{prefix}{s}"></script>' for s in (extra_scripts or []))
 
     search_cats = ["Tout", "Découverte", "Corrélation", "Hypothèse", "Question", "Phénomène", "Revue", "Journal", "Récap", "RFC", "Expérience"]
@@ -354,6 +384,7 @@ def render_page(
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' https: data:;">
   <title>{esc(title)} — Rhizome</title>
   <meta name="description" content="{esc(description)}">
   <meta property="og:title" content="{esc(title)} — Rhizome">
@@ -367,7 +398,7 @@ def render_page(
   <a class="skip-link" href="#main-content">Aller au contenu</a>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="{prefix}index.html"><span class="brand-dot" aria-hidden="true"></span> Rhizome</a>
+      <a class="brand" href="{prefix}../index.html"><span class="brand-dot" aria-hidden="true"></span> ← Rhizome</a>
       <nav class="nav" aria-label="Navigation principale">{''.join(nav_links)}</nav>
       <div class="topbar-actions">
         <button id="search-open-btn" class="icon-btn" type="button" aria-label="Ouvrir la recherche globale">
@@ -422,7 +453,7 @@ def render_page(
 
 
 def write_page(rel: str, content: str):
-    p = SITE / rel
+    p = ARCHIVE / rel
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(content, encoding="utf-8")
 
@@ -430,20 +461,25 @@ def write_page(rel: str, content: str):
 def main():
     if SITE.exists():
         shutil.rmtree(SITE)
-    (SITE / "assets").mkdir(parents=True, exist_ok=True)
-    (SITE / "recaps").mkdir(parents=True, exist_ok=True)
     (SITE / "data").mkdir(parents=True, exist_ok=True)
     (SITE / ".nojekyll").write_text("", encoding="utf-8")
-
     shutil.copy2(ASSETS_SRC / "favicon.svg", SITE / "favicon.svg")
-    shutil.copy2(ASSETS_SRC / "style.css", SITE / "assets" / "style.css")
-    shutil.copy2(ASSETS_SRC / "app.js", SITE / "assets" / "app.js")
-    shutil.copy2(ASSETS_SRC / "graph.js", SITE / "assets" / "graph.js")
-
-    for f in (ROOT / "recaps").glob("*.html"):
-        shutil.copy2(f, SITE / "recaps" / f.name)
     if (DATA / "index.json").exists():
         shutil.copy2(DATA / "index.json", SITE / "data" / "index.json")
+
+    (ARCHIVE / "assets").mkdir(parents=True, exist_ok=True)
+    (ARCHIVE / "recaps").mkdir(parents=True, exist_ok=True)
+    (ARCHIVE / "data").mkdir(parents=True, exist_ok=True)
+
+    shutil.copy2(ASSETS_SRC / "favicon.svg", ARCHIVE / "favicon.svg")
+    shutil.copy2(ASSETS_SRC / "style.css", ARCHIVE / "assets" / "style.css")
+    shutil.copy2(ASSETS_SRC / "app.js", ARCHIVE / "assets" / "app.js")
+    shutil.copy2(ASSETS_SRC / "graph.js", ARCHIVE / "assets" / "graph.js")
+
+    for f in (ROOT / "recaps").glob("*.html"):
+        shutil.copy2(f, ARCHIVE / "recaps" / f.name)
+    if (DATA / "index.json").exists():
+        shutil.copy2(DATA / "index.json", ARCHIVE / "data" / "index.json")
 
     discoveries = load_json("discoveries.json", [])
     correlations = load_json("correlations.json", [])
@@ -622,7 +658,7 @@ def main():
                 f"{exp.get('hypotheses')} {exp.get('related_ids')} {exp.get('compute_target')} {body}"
             ),
         })
-    (SITE / "search-index.json").write_text(
+    (ARCHIVE / "search-index.json").write_text(
         json.dumps(search_items, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
@@ -637,6 +673,7 @@ def main():
             "label": d.get("title", d["id"]),
             "domain": d.get("domain", ""),
             "status": d.get("status", ""),
+            "verification_status": d.get("verification_status", "non vérifiée"),
             "description": clean_excerpt(d.get("summary", ""), 260),
             "tags": [t for t in [d.get("domain"), d.get("status"), d.get("evidence_level")] if t],
             "url": f"discoveries/index.html#{d['id']}",
@@ -649,6 +686,7 @@ def main():
             "label": p.get("phenomenon", p["id"]),
             "domain": p.get("domain", ""),
             "status": p.get("status", ""),
+            "verification_status": p.get("verification_status", "non vérifiée"),
             "description": clean_excerpt(p.get("description", ""), 260),
             "tags": [t for t in [p.get("domain"), p.get("status")] if t],
             "url": f"phenomena/index.html#{p['id']}",
@@ -697,7 +735,7 @@ def main():
                 "url": f"correlations/index.html#{c['id']}",
             })
     graph_nodes = [node_meta[nid] for nid in sorted(used_nodes)]
-    (SITE / "data" / "graph-data.json").write_text(
+    (ARCHIVE / "data" / "graph-data.json").write_text(
         json.dumps({"nodes": graph_nodes, "edges": graph_edges}, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
@@ -825,6 +863,7 @@ def main():
           <div class="card-head">
             <div class="meta-row">
               <span class="badge id">{esc(jid)}</span>
+              {render_verification_badge(j)}
               <span class="badge">{esc(j['date'])}</span>
               <span class="badge good">+{esc(j['new_discoveries'])} découvertes</span>
               <span class="badge purple">+{esc(j['new_correlations'])} corrélations</span>
@@ -909,6 +948,7 @@ def main():
           <div class="card-head">
             <div class="meta-row">
               <span class="badge id">{esc(did)}</span>
+              {render_verification_badge(d)}
               <span class="badge purple">{esc(d.get('domain',''))}</span>
               <span class="badge {badge_cls(d.get('status',''))}">{esc(d.get('status',''))}</span>
               {f'<span class="badge">{esc(d["evidence_level"])}</span>' if d.get('evidence_level') else ''}
@@ -991,6 +1031,7 @@ def main():
           <div class="card-head">
             <div class="meta-row">
               <span class="badge id">{esc(cid)}</span>
+              {render_verification_badge(c)}
               {render_id_badge(c.get('element_1',''), valid_ids, "../")}
               <span aria-hidden="true">↔</span>
               {render_id_badge(c.get('element_2',''), valid_ids, "../")}
@@ -1138,6 +1179,7 @@ def main():
           <div class="card-head">
             <div class="meta-row">
               <span class="badge id">{esc(hid)}</span>
+              {render_verification_badge(h)}
               <span class="badge {badge_cls(h.get('status',''))}">{esc(h.get('status',''))}</span>
               <span class="badge purple">{esc(h.get('author',''))}</span>
               <span class="badge">{esc(h.get('created_at',''))}</span>
@@ -1211,6 +1253,7 @@ def main():
           <div class="card-head">
             <div class="meta-row">
               <span class="badge id">{esc(qid)}</span>
+              {render_verification_badge(q)}
               <span class="badge {badge_cls(q.get('convergence_index',''))}">Convergence : {esc(q.get('convergence_index',''))}</span>
               <span class="badge">{esc(q.get('discoveries_count',''))} déc. · {esc(q.get('correlations_count',''))} corr.</span>
             </div>
@@ -1277,6 +1320,7 @@ def main():
           <div class="card-head">
             <div class="meta-row">
               <span class="badge id">{esc(pid)}</span>
+              {render_verification_badge(p)}
               <span class="badge purple">{esc(p.get('domain',''))}</span>
               <span class="badge {badge_cls(p.get('status',''))}">{esc(p.get('status',''))}</span>
               <span class="badge">{esc(p.get('discoveries_count',''))} déc.</span>
@@ -1407,6 +1451,7 @@ def main():
           <div class="card-head">
             <div class="meta-row">
               <span class="badge id">{esc(rid)}</span>
+              {render_verification_badge(r)}
               <span class="badge {badge_cls(r.get('status',''))}">{esc(r.get('status',''))}</span>
               <span class="badge purple">{esc(r.get('author',''))}</span>
               {f'<span class="badge">{esc(r["priority"])}</span>' if r.get('priority') else ''}
@@ -1476,8 +1521,22 @@ def main():
         ),
     )
 
+    coverage = load_json("coverage.json", {})
+    home_data = build_new_site(
+        root=ROOT,
+        site=SITE,
+        data_dir=DATA,
+        discoveries=discoveries,
+        correlations=correlations,
+        hypotheses=hypotheses,
+        questions=questions,
+        phenomena=phenomena,
+        coverage=coverage,
+    )
+
     print(
         f"Built static site in {SITE} ({len(list(SITE.rglob('*.html')))} HTML pages, "
+        f"{len(home_data.get('semaine', []))} verified home items, "
         f"{len(search_items)} search entries, {len(graph_nodes)} graph nodes, {len(graph_edges)} graph edges)."
     )
 

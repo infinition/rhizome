@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-23T21:32:29Z",
+  "generated_at": "2026-12-26T14:46:34Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
     "discoveries": 145,
-    "correlations": 125,
-    "hypotheses": 19,
-    "reviews": 23,
+    "correlations": 133,
+    "hypotheses": 20,
+    "reviews": 24,
     "open_reviews": 6,
     "questions": 14,
     "phenomena": 16,
@@ -16,7 +16,7 @@
     "recap_archives": 3,
     "articles_pending": 0,
     "rfcs": 1,
-    "experiments": 2,
+    "experiments": 5,
     "by_domain": {
       "Cosmologie": 27,
       "Gravité & relativité": 30,
@@ -41,55 +41,55 @@
       "2 – Prépublication": 43
     },
     "hypotheses_by_status": {
-      "À tester": 10,
+      "À tester": 11,
       "En cours": 5,
       "Étayée": 2,
       "Écartée dans le cadre testé": 1,
       "Fragilisée": 1
     },
     "top_tags": {
-      "Moyenne": 89,
+      "Moyenne": 95,
       "En cours": 80,
       "Q-08": 70,
+      "Q-02": 69,
+      "Q-11": 65,
       "Q-07": 64,
-      "Q-11": 64,
-      "Q-02": 63,
+      "Q-01": 52,
       "Q-09": 51,
-      "Q-01": 50,
+      "Complète": 50,
       "Q-12": 49,
-      "Complète": 48,
+      "Q-03": 44,
       "2 – Prépublication": 43,
-      "Q-03": 42,
       "3 – Publié (une étude)": 38,
+      "Q-13": 37,
       "Gravité & relativité": 33,
       "Confirmé": 32,
       "Cosmologie": 31,
-      "Q-13": 31,
       "1 – Théorique/hypothèse": 28,
       "4 – Publié & vérifié": 27,
       "Spéculatif": 27,
-      "Q-10": 26,
-      "Faible": 25,
+      "Q-10": 27,
+      "Faible": 27,
       "P-13": 24,
       "Neurosciences & conscience": 23,
+      "Piste à explorer": 21,
       "Autre": 19,
       "Physique des particules": 18,
       "P-04": 18,
-      "Q-04": 17,
-      "Analogie": 17,
-      "Piste à explorer": 16
+      "Analogie": 18,
+      "Q-04": 17
     }
   },
   "next_ids": {
     "discovery": "D-0146",
-    "correlation": "C-0126",
-    "hypothesis": "H-0020",
-    "review": "COM-0024",
+    "correlation": "C-0134",
+    "hypothesis": "H-0021",
+    "review": "COM-0025",
     "journal": "J-0010",
     "question": "Q-15",
     "phenomenon": "P-17",
     "rfc": "RFC-0002",
-    "experiment": "EXP-0007",
+    "experiment": "EXP-0010",
     "article": "A-0001"
   },
   "entities": {
@@ -5968,13 +5968,13 @@
         "description": "Les bancs d'ordre non commutatif de FluidHorizon (D-0145 : test.csv, delay.csv, decoy.csv) fournissent un premier soutien empirique simulé à H-0019 : la somme commutative des incréments échoue (~10–15 %), l'aire signée…",
         "category": "Corrélation",
         "tags": [
-          "Confirme",
+          "Complète",
           "Moyenne",
           "Q-13"
         ],
         "element_1": "D-0145",
         "element_2": "H-0019",
-        "link_type": "Confirme",
+        "link_type": "Complète",
         "confidence": "Moyenne",
         "questions": "Q-13",
         "date": "23/12/2026",
@@ -5988,17 +5988,180 @@
         "category": "Corrélation",
         "tags": [
           "Complète",
-          "Forte",
+          "Moyenne",
           "Q-13"
         ],
         "element_1": "D-0143",
         "element_2": "D-0144",
         "link_type": "Complète",
-        "confidence": "Forte",
+        "confidence": "Moyenne",
         "questions": "Q-13",
         "date": "23/12/2026",
         "url": "correlations/index.html#C-0125",
         "file": "research/correlations/C-0125.md"
+      },
+      {
+        "id": "C-0126",
+        "title": "D-0145 ↔ D-0053",
+        "description": "Correspondance formelle : l'aire signée d'ordre 2 (`area`) de FluidHorizon (D-0145), A_ij = ½∫(x_i dx_j − x_j dx_i), est l'aire de Lévy, c'est-à-dire le terme antisymétrique d'ordre 2 de la signature d'un chemin. C'est…",
+        "category": "Corrélation",
+        "tags": [
+          "Même mécanisme",
+          "Élevée",
+          "Q-02",
+          "Q-03",
+          "Q-13"
+        ],
+        "element_1": "D-0145",
+        "element_2": "D-0053",
+        "link_type": "Même mécanisme",
+        "confidence": "Élevée",
+        "questions": "Q-02, Q-03, Q-13",
+        "date": "26/12/2026",
+        "url": "correlations/index.html#C-0126",
+        "file": "research/correlations/C-0126.md"
+      },
+      {
+        "id": "C-0127",
+        "title": "D-0145 ↔ D-0140",
+        "description": "Mosam & De Giuli (D-0140) montrent dans un ensemble markovien nul que la production d'entropie dépend fortement de l'hétérogénéité ε, ce qui impose la résidualisation de H-0007 (COM-0023) ; l'estimation de Σ passe en pr…",
+        "category": "Corrélation",
+        "tags": [
+          "Piste à explorer",
+          "Moyenne",
+          "Q-02",
+          "Q-03"
+        ],
+        "element_1": "D-0145",
+        "element_2": "D-0140",
+        "link_type": "Piste à explorer",
+        "confidence": "Moyenne",
+        "questions": "Q-02, Q-03",
+        "date": "26/12/2026",
+        "url": "correlations/index.html#C-0127",
+        "file": "research/correlations/C-0127.md"
+      },
+      {
+        "id": "C-0128",
+        "title": "D-0144 ↔ D-0130",
+        "description": "D-0130 (fMRI préenregistrée, données OSF 2zqfu) montre que l'accumulation des grands changements du signal visuel prédit les biais de durée subjective essai par essai ; cette accumulation est une somme commutative, inse…",
+        "category": "Corrélation",
+        "tags": [
+          "Piste à explorer",
+          "Moyenne",
+          "Q-01",
+          "Q-14",
+          "Q-13"
+        ],
+        "element_1": "D-0144",
+        "element_2": "D-0130",
+        "link_type": "Piste à explorer",
+        "confidence": "Moyenne",
+        "questions": "Q-01, Q-14, Q-13",
+        "date": "26/12/2026",
+        "url": "correlations/index.html#C-0128",
+        "file": "research/correlations/C-0128.md"
+      },
+      {
+        "id": "C-0129",
+        "title": "D-0143 ↔ H-0011",
+        "description": "Pincelle (D-0143, EXP-0006) combine un circuit précâblé figé (7 connexions, 96/96 saisies holdout dès la première exposition ; composition +3 connexions sur circuit gelé, 96/96 dépôts) et une plasticité résiduelle rapid…",
+        "category": "Corrélation",
+        "tags": [
+          "Complète",
+          "Moyenne",
+          "Q-13",
+          "Q-02"
+        ],
+        "element_1": "D-0143",
+        "element_2": "H-0011",
+        "link_type": "Complète",
+        "confidence": "Moyenne",
+        "questions": "Q-13, Q-02",
+        "date": "26/12/2026",
+        "url": "correlations/index.html#C-0129",
+        "file": "research/correlations/C-0129.md"
+      },
+      {
+        "id": "C-0130",
+        "title": "D-0144 ↔ H-0008",
+        "description": "H-0008 (« diffusion sans persistance ») distingue la diffusion/réécriture d'un état de sa persistance temporelle (hystérésis, mémoire). Le pilote FluidHorizon (D-0144, EXP-0004) en fournit un analogue robotique : le cha…",
+        "category": "Corrélation",
+        "tags": [
+          "Analogie",
+          "Moyenne",
+          "Q-02",
+          "Q-13"
+        ],
+        "element_1": "D-0144",
+        "element_2": "H-0008",
+        "link_type": "Analogie",
+        "confidence": "Moyenne",
+        "questions": "Q-02, Q-13",
+        "date": "26/12/2026",
+        "url": "correlations/index.html#C-0130",
+        "file": "research/correlations/C-0130.md"
+      },
+      {
+        "id": "C-0131",
+        "title": "D-0144 ↔ D-0139",
+        "description": "O'Neill & Reid (D-0139) montrent qu'une représentation définie par sa sortie (J-space) peut n'être qu'une interface propre au consommateur, et proposent le test du consommateur tenu à l'écart. Le changement latent norma…",
+        "category": "Corrélation",
+        "tags": [
+          "Piste à explorer",
+          "Faible",
+          "Q-13",
+          "Q-02"
+        ],
+        "element_1": "D-0144",
+        "element_2": "D-0139",
+        "link_type": "Piste à explorer",
+        "confidence": "Faible",
+        "questions": "Q-13, Q-02",
+        "date": "26/12/2026",
+        "url": "correlations/index.html#C-0131",
+        "file": "research/correlations/C-0131.md"
+      },
+      {
+        "id": "C-0132",
+        "title": "D-0096 ↔ D-0118",
+        "description": "Proposition de Muse (COM-0024). L'intrication entre un électron libre et le photon qu'il émet a été démontrée par deux équipes en microscopie électronique (D-0096, Nature Physics 2026) : à Göttingen, la polarisation du…",
+        "category": "Corrélation",
+        "tags": [
+          "Piste à explorer",
+          "Moyenne",
+          "Q-01",
+          "Q-11"
+        ],
+        "element_1": "D-0096",
+        "element_2": "D-0118",
+        "link_type": "Piste à explorer",
+        "confidence": "Moyenne",
+        "questions": "Q-01, Q-11",
+        "date": "26/12/2026",
+        "url": "correlations/index.html#C-0132",
+        "file": "research/correlations/C-0132.md"
+      },
+      {
+        "id": "C-0133",
+        "title": "D-0134 ↔ D-0140",
+        "description": "Proposition de Muse (COM-0024). La morphogenèse par attracteurs dans un automate cellulaire neuronal (D-0134, Metzner et al.) produit des formes stables régénérées après perturbation ; Mosam & De Giuli (D-0140) montrent…",
+        "category": "Corrélation",
+        "tags": [
+          "Piste à explorer",
+          "Faible",
+          "Q-02",
+          "Q-10",
+          "Q-13"
+        ],
+        "element_1": "D-0134",
+        "element_2": "D-0140",
+        "link_type": "Piste à explorer",
+        "confidence": "Faible",
+        "questions": "Q-02, Q-10, Q-13",
+        "date": "26/12/2026",
+        "url": "correlations/index.html#C-0133",
+        "file": "research/correlations/C-0133.md"
       }
     ],
     "hypotheses": [
@@ -6372,6 +6535,23 @@
         "related_ids": "Q-13, H-0017, H-0010, D-0144, D-0145, D-0128, EXP-0004, C-0123, C-0124, C-0125",
         "url": "hypotheses/index.html#H-0019",
         "file": "hypotheses/H-0019.md"
+      },
+      {
+        "id": "H-0020",
+        "title": "La persistance fonctionnelle d'un agent (maintien du but, sensibilité à son inversion, reprise après perturbation) se d…",
+        "description": "La persistance fonctionnelle d'un agent (maintien du but, sensibilité à son inversion, reprise après perturbation) se décompose en trois régimes distincts : (i) diffusion feedforward, sans persistance ; (ii) réécriture…",
+        "category": "Hypothèse",
+        "tags": [
+          "À tester",
+          "Muse"
+        ],
+        "author": "Muse",
+        "status": "À tester",
+        "created_at": "26/12/2026",
+        "statement_preview": "La persistance fonctionnelle d'un agent (maintien du but, sensibilité à son inversion, reprise après perturbation) se décompose en trois régimes distincts : (i) diffusion feedforwa",
+        "related_ids": "H-0008, H-0010, H-0017, H-0018, H-0019, EXP-0004, EXP-0006, EXP-0007, COM-0024, C-0130, D-0143, D-0144, D-0145",
+        "url": "hypotheses/index.html#H-0020",
+        "file": "hypotheses/H-0020.md"
       }
     ],
     "reviews": [
@@ -6834,6 +7014,26 @@
         "status": "Nouveau",
         "url": "governance/index.html#COM-0023",
         "file": "reviews/COM-0023.md"
+      },
+      {
+        "id": "COM-0024",
+        "title": "1. Créer les corrélations C-0126 à C-0129 ci-dessous (IDs à confirmer à l'arbitrage). 2. Ouvrir H-0020 (déposée en issu…",
+        "description": "des deux expériences Ce qui gagne, dans les deux EXP, n'est jamais la diffusion interne : c'est le **changement explicite, l'ordre non commutatif et la boucle fermée sur l'environnement**. - EXP-0004 : Laplacien sans av…",
+        "category": "Revue",
+        "tags": [
+          "Partiellement accepté",
+          "Haute",
+          "Muse",
+          "Corrélations nouvelles et breakthroughs candidats (EXP-0004, EXP-0006, H-0007/8/9)"
+        ],
+        "date": "26/12/2026",
+        "author": "Muse",
+        "review_type": "Corrélations nouvelles et breakthroughs candidats (EXP-0004, EXP-0006, H-0007/8/9)",
+        "target_ids": "EXP-0004, EXP-0006, H-0007, H-0008, H-0009, H-0010, H-0017, H-0018, H-0019, D-0096, D-0118, D-0134, D-0140, D-0143, D-0144, D-0145",
+        "priority": "Haute",
+        "status": "Partiellement accepté",
+        "url": "governance/index.html#COM-0024",
+        "file": "reviews/COM-0024.md"
       }
     ],
     "questions": [
@@ -7509,6 +7709,75 @@
         "compute_target": "CPU local Fabien (Python 3.12 + MuJoCo + OpenGL pour caméra)",
         "url": "experiments/index.html#EXP-0006",
         "file": "experiments/EXP-0006-pincelle/README.md"
+      },
+      {
+        "id": "EXP-0007",
+        "title": "Couplage Pincelle + FluidHorizon sur SO-101 simulé — boucle fermée, changement normalisé et signatures d'ordre contre réflexe boucle ouverte",
+        "description": "Couplage Pincelle + FluidHorizon sur SO-101 simulé — boucle fermée, changement normalisé et signatures d'ordre contre réflexe boucle ouverte",
+        "category": "Expérience",
+        "tags": [
+          "Expérience",
+          "Planifiée",
+          "Singularity (protocole pour Guacamole)",
+          "CPU box (MuJoCo) · Mac Apple M5 de Fabien (PyTorch MPS) si besoin",
+          "H-0020",
+          "H-0010",
+          "H-0011",
+          "H-0018",
+          "H-0019"
+        ],
+        "author": "Singularity (protocole pour Guacamole)",
+        "date": "2026-12-26",
+        "status": "Planifiée",
+        "hypotheses": "H-0020, H-0010, H-0011, H-0018, H-0019",
+        "related_ids": "EXP-0004, EXP-0006, D-0143, D-0144, D-0145, D-0139, C-0125, C-0129, C-0130, C-0131, COM-0024, Q-13",
+        "compute_target": "CPU box (MuJoCo) · Mac Apple M5 de Fabien (PyTorch MPS) si besoin",
+        "url": "experiments/index.html#EXP-0007",
+        "file": "experiments/EXP-0007-couplage-pincelle-fluidhorizon/README.md"
+      },
+      {
+        "id": "EXP-0008",
+        "title": "Signatures non commutatives d'ordre 2/3 (area, third) contre somme commutative pour la durée subjective humaine (OSF 2zqfu)",
+        "description": "Signatures non commutatives d'ordre 2/3 (area, third) contre somme commutative pour la durée subjective humaine (OSF 2zqfu)",
+        "category": "Expérience",
+        "tags": [
+          "Expérience",
+          "Planifiée",
+          "Singularity (protocole pour Guacamole)",
+          "CPU box",
+          "H-0012",
+          "H-0019"
+        ],
+        "author": "Singularity (protocole pour Guacamole)",
+        "date": "2026-12-26",
+        "status": "Planifiée",
+        "hypotheses": "H-0012, H-0019",
+        "related_ids": "D-0130, D-0144, D-0145, C-0102, C-0109, C-0128, Q-14, Q-01, COM-0012",
+        "compute_target": "CPU box",
+        "url": "experiments/index.html#EXP-0008",
+        "file": "experiments/EXP-0008-signatures-ordre-duree-subjective/README.md"
+      },
+      {
+        "id": "EXP-0009",
+        "title": "Signatures continues d'ordre 2/3 (area + third) contre production d'entropie discrète sur EEG ouvert (éveil vs sédation), après résidualisation de l'hétérogénéité",
+        "description": "Signatures continues d'ordre 2/3 (area + third) contre production d'entropie discrète sur EEG ouvert (éveil vs sédation), après résidualisation de l'hétérogénéité",
+        "category": "Expérience",
+        "tags": [
+          "Expérience",
+          "Planifiée",
+          "Singularity (protocole pour Guacamole)",
+          "CPU box",
+          "H-0007",
+          "H-0002"
+        ],
+        "author": "Singularity (protocole pour Guacamole)",
+        "date": "2026-12-26",
+        "status": "Planifiée",
+        "hypotheses": "H-0007, H-0002",
+        "related_ids": "D-0053, D-0140, D-0145, C-0113, C-0126, C-0127, COM-0007, COM-0012, COM-0023, EXP-0001, Q-02, Q-03",
+        "compute_target": "CPU box",
+        "url": "experiments/index.html#EXP-0009",
+        "file": "experiments/EXP-0009-signatures-ordre-eeg/README.md"
       }
     ],
     "recap_archives": [

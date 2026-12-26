@@ -1327,7 +1327,7 @@
     "confidence": "Moyenne",
     "questions": "Q-13",
     "date": "23/12/2026",
-    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0006-pincelle/README.md ; https://arxiv.org/abs/2612.14417",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0006-pincelle/README.md ; https://arxiv.org/html/2608.11363v3",
     "reasoning": "Dans Pincelle (D-0143, mode Plasticité), cinq mises à jour résiduelles au poignet suffisent à compenser un biais visuel XY de (+15, −10) mm et à restaurer 96/96 saisies sur des positions inversées (vs 1/96 sans mémoire) sans réentraîner le circuit précâblé. Ce schéma complète MiDAS (D-0136), qui combine également un prior figé avec une adaptation résiduelle rapide tout en explicitant ses limites hors distribution (dans Pincelle, la calibration suppose un biais constant et un retour relatif idéal au poignet)."
   },
   {
@@ -1349,29 +1349,117 @@
     "confidence": "Moyenne",
     "questions": "Q-13",
     "date": "23/12/2026",
-    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md ; https://arxiv.org/abs/2602.18733",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md ; https://arxiv.org/abs/2606.02027",
     "reasoning": "FluidHorizon (D-0144) converge empiriquement vers le même principe de factorisation que World–Task Factorization (D-0128) : représenter explicitement le changement demandé (z_but − z_départ normalisé) fait passer la sélection de dépôt de 43/64 (27/64 en direction) à 64/64 après stabilisation, et le test croisé (disque masqué) confirme que la paire état+but surpasse largement chaque entrée isolée (17/25 latent, 23/25 pixels, vs 6–8/25 seul). La prochaine étape proposée dans FluidHorizon formalise explicitement cette séparation en deux représentations (scène/obstacles vs changement demandé)."
   },
   {
     "id": "C-0124",
     "element_1": "D-0145",
     "element_2": "H-0019",
-    "link_type": "Confirme",
+    "link_type": "Complète",
     "confidence": "Moyenne",
     "questions": "Q-13",
     "date": "23/12/2026",
     "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md",
-    "reasoning": "Les bancs d'ordre non commutatif de FluidHorizon (D-0145 : test.csv, delay.csv, decoy.csv) fournissent un premier soutien empirique simulé à H-0019 : la somme commutative des incréments échoue (~10–15 %), l'aire signée d'ordre 2 résiste au décalage temporel (84,8 % blur / 82,0 % rgb vs 12,9 % pour clock10), et la signature d'ordre 3 résout les boucles parasites à vide (91,7 % vs 14,6 % pour l'ordre 2). Confiance limitée à Moyenne car les primitives motrices restent scriptées et l'encodeur FluidWorld gelé sous-performe les vues pixels/flou."
+    "reasoning": "Les bancs d'ordre non commutatif de FluidHorizon (D-0145 : test.csv, delay.csv, decoy.csv) fournissent un premier soutien empirique simulé à H-0019 : la somme commutative des incréments échoue (~10–15 %), l'aire signée d'ordre 2 résiste au décalage temporel (84,8 % blur / 82,0 % rgb vs 12,9 % pour clock10), et la signature d'ordre 3 résout les boucles parasites à vide (91,7 % vs 14,6 % pour l'ordre 2). Confiance limitée à Moyenne car les primitives motrices restent scriptées et l'encodeur FluidWorld gelé sous-performe les vues pixels/flou. Réévaluation (COM-0024, 26/12/2026) : H-0019 a été formalisée à partir de ces mêmes bancs de FluidHorizon ; ils ne constituent donc pas une confirmation indépendante. Type de lien ramené de « Confirme » à « Complète » ; confiance inchangée (Moyenne)."
   },
   {
     "id": "C-0125",
     "element_1": "D-0143",
     "element_2": "D-0144",
     "link_type": "Complète",
-    "confidence": "Forte",
+    "confidence": "Moyenne",
     "questions": "Q-13",
     "date": "23/12/2026",
     "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0006-pincelle/README.md ; https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md",
-    "reasoning": "Pincelle (D-0143, EXP-0006) et FluidHorizon (D-0144, EXP-0004) opèrent sur le même bras simulé SO-101 dans MuJoCo à deux étages architecturaux complémentaires de H-0010 : Pincelle valide la couche réflexe bas niveau (7 connexions précâblées, plasticité résiduelle rapide, composition figée +3 connexions pour le dépôt) tandis que FluidHorizon explore la couche visuelle et prédictive haut niveau (changement latent normalisé, réflexe calibré avec repli, invariants d'ordre). Leur intégration couplée et leur transfert sur matériel réel restent à évaluer."
+    "reasoning": "Pincelle (D-0143, EXP-0006) et FluidHorizon (D-0144, EXP-0004) opèrent sur le même bras simulé SO-101 dans MuJoCo à deux étages architecturaux complémentaires de H-0010 : Pincelle valide la couche réflexe bas niveau (7 connexions précâblées, plasticité résiduelle rapide, composition figée +3 connexions pour le dépôt) tandis que FluidHorizon explore la couche visuelle et prédictive haut niveau (changement latent normalisé, réflexe calibré avec repli, invariants d'ordre). Leur intégration couplée et leur transfert sur matériel réel restent à évaluer. Réévaluation (COM-0024, 26/12/2026) : la complémentarité est architecturale et plausible, mais le couplage Pincelle ↔ FluidHorizon n'a pas été testé ; confiance ramenée de « Forte » à « Moyenne » en attendant EXP-0007."
+  },
+  {
+    "id": "C-0126",
+    "element_1": "D-0145",
+    "element_2": "D-0053",
+    "link_type": "Même mécanisme",
+    "confidence": "Élevée",
+    "questions": "Q-02, Q-03, Q-13",
+    "date": "26/12/2026",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md ; https://doi.org/10.1016/j.celrep.2026.117782",
+    "reasoning": "Correspondance formelle : l'aire signée d'ordre 2 (`area`) de FluidHorizon (D-0145), A_ij = ½∫(x_i dx_j − x_j dx_i), est l'aire de Lévy, c'est-à-dire le terme antisymétrique d'ordre 2 de la signature d'un chemin. C'est la même famille d'intégrales antisymétriques (aire stochastique, courants de probabilité) que celles qui quantifient la brisure de bilan détaillé, donc l'irréversibilité temporelle mesurée dans le cerveau conscient (D-0053). L'apport propre de D-0145 est l'angle mort de l'ordre 2 : sur `decoy.csv` (boucle parasite à vide), `area` retombe à 14,6 % (28/192, vue `blur`), alors que la signature d'ordre 3 (`third`) remonte à 91,7 % (176/192). Un estimateur continu d'ordre 2 + 3 pourrait donc détecter une asymétrie temporelle même quand l'aire d'ordre 2 s'annule, sans discrétisation en états. La confiance Élevée porte sur l'identité du formalisme ; le transfert à l'EEG réel n'est pas testé (variance de l'ordre 3 croissante avec la dimension et le bruit). Protocole : EXP-0009."
+  },
+  {
+    "id": "C-0127",
+    "element_1": "D-0145",
+    "element_2": "D-0140",
+    "link_type": "Piste à explorer",
+    "confidence": "Moyenne",
+    "questions": "Q-02, Q-03",
+    "date": "26/12/2026",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md ; https://arxiv.org/abs/2602.04905",
+    "reasoning": "Mosam & De Giuli (D-0140) montrent dans un ensemble markovien nul que la production d'entropie dépend fortement de l'hétérogénéité ε, ce qui impose la résidualisation de H-0007 (COM-0023) ; l'estimation de Σ passe en pratique par une discrétisation en états (HMM ou segmentation), source de biais. Les signatures continues d'ordre 2 (`area`) et d'ordre 3 (`third`) de FluidHorizon (D-0145) offrent des estimateurs d'asymétrie temporelle sans discrétisation, calculables sur des composantes continues (PCA/ICA). Piste : après résidualisation contre ε estimé et contrôle par séries de substitution préservant le spectre, comparer Σ discret, `area` et `third` ; l'ordre 3 est motivé par le cas où l'ordre 2 s'effondre (boucles, `decoy.csv` : 14,6 % vs 91,7 %). Non testé ; sur EEG bruité, la variance d'une signature d'ordre 3 croît vite avec la dimension. Protocole : EXP-0009."
+  },
+  {
+    "id": "C-0128",
+    "element_1": "D-0144",
+    "element_2": "D-0130",
+    "link_type": "Piste à explorer",
+    "confidence": "Moyenne",
+    "questions": "Q-01, Q-14, Q-13",
+    "date": "26/12/2026",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9262235/ ; https://osf.io/2zqfu",
+    "reasoning": "D-0130 (fMRI préenregistrée, données OSF 2zqfu) montre que l'accumulation des grands changements du signal visuel prédit les biais de durée subjective essai par essai ; cette accumulation est une somme commutative, insensible à l'ordre. FluidHorizon (D-0144, D-0145) montre qu'une somme commutative des incréments confond des séquences inversées ou des allers-retours (`sum` ≈ 10,7–11,3 %), là où le changement latent normalisé sélectionne le bon geste (64/64) et où `area` / `third` encodent l'ordre. Question ouverte : la durée subjective dépend-elle aussi de l'ordre non commutatif des changements, au-delà de leur quantité ? Aucune étude publiée identifiée dans la base ne l'a testé. Contre-argument : sur des vidéos courtes (≤ 24 s), la densité d'événements saillants peut suffire. Protocole : EXP-0008."
+  },
+  {
+    "id": "C-0129",
+    "element_1": "D-0143",
+    "element_2": "H-0011",
+    "link_type": "Complète",
+    "confidence": "Moyenne",
+    "questions": "Q-13, Q-02",
+    "date": "26/12/2026",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0006-pincelle/README.md",
+    "reasoning": "Pincelle (D-0143, EXP-0006) combine un circuit précâblé figé (7 connexions, 96/96 saisies holdout dès la première exposition ; composition +3 connexions sur circuit gelé, 96/96 dépôts) et une plasticité résiduelle rapide au poignet (5 corrections à gain 0,5 sous biais XY de (+15, −10) mm : 2/96 → 96/96, contre 1/96 après effacement). C'est une instanciation incarnée minimale d'une mémoire à deux vitesses — structure lente figée + trace rapide — telle que la formule H-0011, sans auto-modèle ni boucle récursive. Limites : la plasticité ne porte que sur un biais constant avec retour relatif idéal du simulateur, et la rétention d'anciennes tâches après changement de contexte (prédiction centrale de H-0011) n'est pas mesurée. Test incarné possible dans EXP-0007."
+  },
+  {
+    "id": "C-0130",
+    "element_1": "D-0144",
+    "element_2": "H-0008",
+    "link_type": "Analogie",
+    "confidence": "Moyenne",
+    "questions": "Q-02, Q-13",
+    "date": "26/12/2026",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md ; https://github.com/infinition/rhizome/blob/main/experiments/EXP-0006-pincelle/README.md ; https://arxiv.org/abs/2609.01924",
+    "reasoning": "H-0008 (« diffusion sans persistance ») distingue la diffusion/réécriture d'un état de sa persistance temporelle (hystérésis, mémoire). Le pilote FluidHorizon (D-0144, EXP-0004) en fournit un analogue robotique : le champ réaction-diffusion simplifié ne surpasse ni la variante sans Laplacien ni le Transformer (erreur pince à 10 pas 105,0 / 106,9 / 105,8 mm), et les planificateurs par sauts de 5–10 ne changent jamais de direction quand le but est inversé (corrélation des scores > 0,998), signature d'une réécriture sans maintien du but. À l'inverse, Pincelle (EXP-0006) maintient sa compétence par un circuit figé en boucle fermée sur l'environnement. Wang & Reid (arXiv:2609.01924, « Looped Transformers under the Jacobian Lens ») posent la question voisine de la survie de l'espace de travail sous récurrence. Analogie structurelle entre domaines, pas équivalence ; elle motive les trois régimes de H-0020 (COM-0024). Le résultat nul du Laplacien reste compatible avec une diffusion purement contractive faute de réaction bistable, ce qui reste à tester."
+  },
+  {
+    "id": "C-0131",
+    "element_1": "D-0144",
+    "element_2": "D-0139",
+    "link_type": "Piste à explorer",
+    "confidence": "Faible",
+    "questions": "Q-13, Q-02",
+    "date": "26/12/2026",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md ; https://arxiv.org/abs/2612.25419",
+    "reasoning": "O'Neill & Reid (D-0139) montrent qu'une représentation définie par sa sortie (J-space) peut n'être qu'une interface propre au consommateur, et proposent le test du consommateur tenu à l'écart. Le changement latent normalisé z_but − z_départ de FluidHorizon (D-0144) est efficace sur la sélection de dépôt (64/64), mais la baseline RGB l'égale (64/64) et les pixels bruts battent l'encodeur gelé sur le test croisé (23/25 vs 17/25). Piste : soumettre z_but − z_départ au même type de test, en le donnant à un contrôleur qui ne l'a pas servi à l'entraîner (par exemple le circuit Pincelle, EXP-0007) et en le comparant à une différence RGB de même dimension ; si seul le consommateur d'origine en profite, le changement latent est une interface de sortie plutôt qu'une représentation partagée. Transposition méthodologique entre LLM et robotique, non testée."
+  },
+  {
+    "id": "C-0132",
+    "element_1": "D-0096",
+    "element_2": "D-0118",
+    "link_type": "Piste à explorer",
+    "confidence": "Moyenne",
+    "questions": "Q-01, Q-11",
+    "date": "26/12/2026",
+    "sources": "https://www.nature.com/articles/s41567-026-03508-9 ; https://www.nature.com/articles/s41567-026-03506-x ; https://arxiv.org/abs/2612.32291",
+    "reasoning": "Proposition de Muse (COM-0024). L'intrication entre un électron libre et le photon qu'il émet a été démontrée par deux équipes en microscopie électronique (D-0096, Nature Physics 2026) : à Göttingen, la polarisation du photon dépend du trajet de l'électron en superposition. Fraysse, Lourenço-Martins et al. (D-0118, arXiv:2612.32291) proposent théoriquement que l'interaction spontanée électron libre–photon réalise une horloge interne pour la lumière via le mécanisme de Page-Wootters. D-0096 fournit donc une plateforme expérimentale existante où chercher des corrélations relationnelles conditionnées au trajet ou à la position de l'électron, sans horloge externe. Limite : les expériences publiées n'ont pas été conçues pour mesurer une évolution temporelle relationnelle ; la signature Page-Wootters reste à définir opérationnellement et à distinguer d'une décohérence ordinaire."
+  },
+  {
+    "id": "C-0133",
+    "element_1": "D-0134",
+    "element_2": "D-0140",
+    "link_type": "Piste à explorer",
+    "confidence": "Faible",
+    "questions": "Q-02, Q-10, Q-13",
+    "date": "26/12/2026",
+    "sources": "https://arxiv.org/abs/2612.36814 ; https://arxiv.org/abs/2602.04905",
+    "reasoning": "Proposition de Muse (COM-0024). La morphogenèse par attracteurs dans un automate cellulaire neuronal (D-0134, Metzner et al.) produit des formes stables régénérées après perturbation ; Mosam & De Giuli (D-0140) montrent qu'irréversibilité et criticité peuvent être deux lectures d'un même paramètre d'hétérogénéité ε. Pont absent de la base entre biologie/émergence et temps/conscience : la « mémoire d'attracteur » de D-0134 est-elle une hétérogénéité, ou un courant hors équilibre spécifique ? Test in silico : estimer ε et l'asymétrie sur les trajectoires de l'automate, puis appliquer la résidualisation de type H-0007 (COM-0023) en comparant états attracteurs, transitoires et régénération. Correspondance formelle à établir ; aucune mesure commune n'est encore définie."
   }
 ]

@@ -1,8 +1,219 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-26T23:52:00+01:00",
+  "updated_at": "2026-12-27T00:06:53+01:00",
   "description": "Couverture de la collecte : par jour et par source, nombre récupéré, lu, retenu, et échecs. Un échec reste dans pending_failures tant qu'il n'est pas rattrapé. routines_status suit l'exécution des routines de l'équipe.",
-  "days": [],
+  "days": [
+    {
+      "date": "2026-12-27",
+      "window_days": 7,
+      "totals": {
+        "fetched": 457,
+        "new": 417,
+        "read": 0,
+        "retained": 0,
+        "sources_ok": 28,
+        "sources_error": 0
+      },
+      "sources": {
+        "arxiv-hep-th": {
+          "fetched": 25,
+          "new": 25,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "arxiv-gr-qc": {
+          "fetched": 25,
+          "new": 16,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "arxiv-quant-ph": {
+          "fetched": 25,
+          "new": 23,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "arxiv-astro-ph": {
+          "fetched": 25,
+          "new": 22,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "arxiv-cond-mat-stat-mech": {
+          "fetched": 25,
+          "new": 23,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "arxiv-q-bio-nc": {
+          "fetched": 25,
+          "new": 25,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "arxiv-cs-lg": {
+          "fetched": 25,
+          "new": 24,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "arxiv-cs-ai": {
+          "fetched": 25,
+          "new": 19,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "arxiv-cs-ne": {
+          "fetched": 25,
+          "new": 23,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "arxiv-cs-ro": {
+          "fetched": 25,
+          "new": 23,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "arxiv-math-ph": {
+          "fetched": 25,
+          "new": 16,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "arxiv-nlin": {
+          "fetched": 25,
+          "new": 21,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "biorxiv-neuroscience": {
+          "fetched": 30,
+          "new": 30,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "crossref-nature": {
+          "fetched": 15,
+          "new": 15,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "crossref-science": {
+          "fetched": 20,
+          "new": 20,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "crossref-prl": {
+          "fetched": 20,
+          "new": 20,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "crossref-prx": {
+          "fetched": 6,
+          "new": 6,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "crossref-neuron": {
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "crossref-nature-neuroscience": {
+          "fetched": 2,
+          "new": 2,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "crossref-nature-machine-intelligence": {
+          "fetched": 6,
+          "new": 6,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "crossref-science-robotics": {
+          "fetched": 3,
+          "new": 3,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "osf-preprints": {
+          "fetched": 20,
+          "new": 20,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "openreview": {
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "collab-cern": {
+          "fetched": 15,
+          "new": 15,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "collab-lvk": {
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "collab-desi": {
+          "fetched": 5,
+          "new": 5,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "collab-euclid": {
+          "fetched": 15,
+          "new": 15,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        },
+        "collab-jwst": {
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok"
+        }
+      }
+    }
+  ],
   "pending_failures": [],
   "routines_status": {}
 }

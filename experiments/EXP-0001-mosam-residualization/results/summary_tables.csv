@@ -1,0 +1,259 @@
+volet,scenario,metrique,condition,lissage,valeur,ci95_bas,ci95_haut
+A_grille,I_pred,eta2_eps,,,0.968244,,
+A_grille,I_pred,eta2_gamma,,,0.000270,,
+A_grille,I_pred,eta2_interaction,,,0.005200,,
+A_grille,log_tau_median,eta2_eps,,,0.964007,,
+A_grille,log_tau_median,eta2_gamma,,,0.001202,,
+A_grille,log_tau_median,eta2_interaction,,,0.000901,,
+A_grille,log_Sigma,eta2_eps,,,0.428443,,
+A_grille,log_Sigma,eta2_gamma,,,0.525855,,
+A_grille,log_Sigma,eta2_interaction,,,0.021604,,
+A_grille,Sigma,eta2_eps,,,0.463634,,
+A_grille,Sigma,eta2_gamma,,,0.275876,,
+A_grille,Sigma,eta2_interaction,,,0.227813,,
+A_grille,var_logM_hors_diag,R2_var_sur_log_eps,,,0.749252,,
+A_grille,var_logM_hors_diag,R2_log_var_sur_log_eps,,,0.999425,,
+A_grille,var_logM_hors_diag,pente_log_var_sur_log_eps,,,-1.032624,,
+A_grille,var_logM_hors_diag,R2_log_var_moyenne_par_eps_sur_log_eps,,,0.999925,,
+A_discrimination,S1_heterogeneite_pure,auc_raw_logSigma,M exacte,,1.000000,1.000000,1.000000
+A_discrimination,S1_heterogeneite_pure,auc_residual,M exacte,,0.519089,0.469041,0.569035
+A_discrimination,S1_heterogeneite_pure,auc_covariates_only,M exacte,,1.000000,,
+A_discrimination,S1_heterogeneite_pure,auc_covariates_plus_logSigma,M exacte,,1.000000,,
+A_discrimination,S1_heterogeneite_pure,delta_auc_incremental,M exacte,,0.000000,-0.000000,0.000000
+A_discrimination,S2_asymetrie_loin_criticite,auc_raw_logSigma,M exacte,,1.000000,1.000000,1.000000
+A_discrimination,S2_asymetrie_loin_criticite,auc_residual,M exacte,,0.999489,0.998844,0.999956
+A_discrimination,S2_asymetrie_loin_criticite,auc_covariates_only,M exacte,,0.718544,,
+A_discrimination,S2_asymetrie_loin_criticite,auc_covariates_plus_logSigma,M exacte,,1.000000,,
+A_discrimination,S2_asymetrie_loin_criticite,delta_auc_incremental,M exacte,,0.281456,0.244606,0.323354
+A_discrimination,S3_asymetrie_pres_criticite,auc_raw_logSigma,M exacte,,1.000000,1.000000,1.000000
+A_discrimination,S3_asymetrie_pres_criticite,auc_residual,M exacte,,0.987144,0.980085,0.993689
+A_discrimination,S3_asymetrie_pres_criticite,auc_covariates_only,M exacte,,0.798444,,
+A_discrimination,S3_asymetrie_pres_criticite,auc_covariates_plus_logSigma,M exacte,,1.000000,,
+A_discrimination,S3_asymetrie_pres_criticite,delta_auc_incremental,M exacte,,0.201556,0.168108,0.235968
+A_discrimination,S4_mixte,auc_raw_logSigma,M exacte,,1.000000,1.000000,1.000000
+A_discrimination,S4_mixte,auc_residual,M exacte,,0.544589,0.497641,0.588806
+A_discrimination,S4_mixte,auc_covariates_only,M exacte,,1.000000,,
+A_discrimination,S4_mixte,auc_covariates_plus_logSigma,M exacte,,1.000000,,
+A_discrimination,S4_mixte,delta_auc_incremental,M exacte,,0.000000,-0.000000,0.000000
+A_discrimination,controle_factoriel_mixte/etiquette_gamma,auc_raw_logSigma,M exacte,,0.999983,0.999944,1.000000
+A_discrimination,controle_factoriel_mixte/etiquette_gamma,auc_residual,M exacte,,0.999906,0.999700,1.000000
+A_discrimination,controle_factoriel_mixte/etiquette_gamma,auc_covariates_only,M exacte,,0.623631,,
+A_discrimination,controle_factoriel_mixte/etiquette_gamma,auc_covariates_plus_logSigma,M exacte,,1.000000,,
+A_discrimination,controle_factoriel_mixte/etiquette_gamma,delta_auc_incremental,M exacte,,0.376369,0.349035,0.408241
+A_discrimination,controle_factoriel_mixte/etiquette_eps,auc_raw_logSigma,M exacte,,0.750017,0.720575,0.777019
+A_discrimination,controle_factoriel_mixte/etiquette_eps,auc_residual,M exacte,,0.491544,0.460248,0.522313
+A_discrimination,controle_factoriel_mixte/etiquette_eps,auc_covariates_only,M exacte,,1.000000,,
+A_discrimination,controle_factoriel_mixte/etiquette_eps,auc_covariates_plus_logSigma,M exacte,,1.000000,,
+A_discrimination,controle_factoriel_mixte/etiquette_eps,delta_auc_incremental,M exacte,,0.000000,-0.000000,0.000000
+A_discrimination,controle_factoriel_mixte,auc_residuelle_gamma_a_eps_0.30,M exacte,,1.000000,,
+A_discrimination,controle_factoriel_mixte,auc_residuelle_gamma_a_eps_0.15,M exacte,,0.999689,,
+B_COM0012,chaine_A,H_bits,exact,,1.584963,,
+B_COM0012,chaine_A,R_bits,exact,,0.000000,,
+B_COM0012,chaine_A,densite_evenements,exact,,0.666667,,
+B_COM0012,chaine_B,H_bits,exact,,0.161441,,
+B_COM0012,chaine_B,R_bits,exact,,6.416269,,
+B_COM0012,chaine_B,densite_evenements,exact,,0.990000,,
+B_COM0012,chaine_C,H_bits,exact,,0.161441,,
+B_COM0012,chaine_C,R_bits,exact,,0.000000,,
+B_COM0012,chaine_C,densite_evenements,exact,,0.020000,,
+B_dissociation,etiquette_densite (d > mediane),auc_densite,exact,,1.000000,,
+B_dissociation,etiquette_densite (d > mediane),auc_surprise_H,exact,,0.800875,,
+B_dissociation,etiquette_densite (d > mediane),auc_surprise_moins_H,exact,,0.199126,,
+B_dissociation,etiquette_densite (d > mediane),auc_irreversibilite_R,exact,,0.691764,,
+B_dissociation,etiquette_densite (d > mediane),auc_R_residuel_sur_densite_et_H,exact,,0.462983,0.444214,0.481447
+B_dissociation,etiquette_densite (d > mediane),auc_H_residuel_sur_densite_et_R,exact,,0.506549,,
+B_dissociation,etiquette_densite (d > mediane),auc_densite_residuelle_sur_H_et_R,exact,,0.850023,,
+B_dissociation,etiquette_asymetrie (|s-0.5| > mediane),auc_densite,exact,,0.506796,,
+B_dissociation,etiquette_asymetrie (|s-0.5| > mediane),auc_surprise_H,exact,,0.280344,,
+B_dissociation,etiquette_asymetrie (|s-0.5| > mediane),auc_surprise_moins_H,exact,,0.719656,,
+B_dissociation,etiquette_asymetrie (|s-0.5| > mediane),auc_irreversibilite_R,exact,,0.946858,,
+B_dissociation,etiquette_asymetrie (|s-0.5| > mediane),auc_R_residuel_sur_densite_et_H,exact,,0.794669,0.780898,0.809102
+B_dissociation,etiquette_asymetrie (|s-0.5| > mediane),auc_H_residuel_sur_densite_et_R,exact,,0.430103,,
+B_dissociation,etiquette_asymetrie (|s-0.5| > mediane),auc_densite_residuelle_sur_H_et_R,exact,,0.431017,,
+B_dissociation,correlations,pearson_dens_H,exact,,0.581738,,
+B_dissociation,correlations,pearson_dens_R,exact,,0.374702,,
+B_dissociation,correlations,pearson_H_R,exact,,-0.177792,,
+B_dissociation,correlations,spearman_dens_H,exact,,0.542315,,
+B_dissociation,correlations,spearman_dens_R,exact,,0.394053,,
+B_dissociation,correlations,spearman_H_R,exact,,-0.133315,,
+B_dissociation,correlations,R2_R_explique_par_densite_et_H,exact,,0.377159,,
+C_T_fini,S1_heterogeneite_pure,auc_raw_logSigma,T=500,alpha=0.001,0.943567,,
+C_T_fini,S1_heterogeneite_pure,auc_residual,T=500,alpha=0.001,0.542500,,
+C_T_fini,S1_heterogeneite_pure,delta_auc_incremental,T=500,alpha=0.001,0.000000,,
+C_T_fini,S1_heterogeneite_pure,auc_raw_logSigma,T=500,alpha=0.01,0.971811,,
+C_T_fini,S1_heterogeneite_pure,auc_residual,T=500,alpha=0.01,0.547244,0.499776,0.589904
+C_T_fini,S1_heterogeneite_pure,delta_auc_incremental,T=500,alpha=0.01,0.000000,-0.000000,0.000000
+C_T_fini,S1_heterogeneite_pure,auc_raw_logSigma,T=500,alpha=0.1,0.981044,,
+C_T_fini,S1_heterogeneite_pure,auc_residual,T=500,alpha=0.1,0.550033,,
+C_T_fini,S1_heterogeneite_pure,delta_auc_incremental,T=500,alpha=0.1,0.000000,,
+C_T_fini,S1_heterogeneite_pure,auc_raw_logSigma,T=500,alpha=1,0.993344,,
+C_T_fini,S1_heterogeneite_pure,auc_residual,T=500,alpha=1,0.523511,,
+C_T_fini,S1_heterogeneite_pure,delta_auc_incremental,T=500,alpha=1,0.000000,,
+C_T_fini,S1_heterogeneite_pure,auc_raw_logSigma,T=2000,alpha=0.001,0.992733,,
+C_T_fini,S1_heterogeneite_pure,auc_residual,T=2000,alpha=0.001,0.512100,,
+C_T_fini,S1_heterogeneite_pure,delta_auc_incremental,T=2000,alpha=0.001,0.000000,,
+C_T_fini,S1_heterogeneite_pure,auc_raw_logSigma,T=2000,alpha=0.01,0.996044,,
+C_T_fini,S1_heterogeneite_pure,auc_residual,T=2000,alpha=0.01,0.516522,0.467351,0.564916
+C_T_fini,S1_heterogeneite_pure,delta_auc_incremental,T=2000,alpha=0.01,0.000000,-0.000000,0.000000
+C_T_fini,S1_heterogeneite_pure,auc_raw_logSigma,T=2000,alpha=0.1,0.997667,,
+C_T_fini,S1_heterogeneite_pure,auc_residual,T=2000,alpha=0.1,0.533378,,
+C_T_fini,S1_heterogeneite_pure,delta_auc_incremental,T=2000,alpha=0.1,0.000000,,
+C_T_fini,S1_heterogeneite_pure,auc_raw_logSigma,T=2000,alpha=1,0.999989,,
+C_T_fini,S1_heterogeneite_pure,auc_residual,T=2000,alpha=1,0.539100,,
+C_T_fini,S1_heterogeneite_pure,delta_auc_incremental,T=2000,alpha=1,0.000000,,
+C_T_fini,S1_heterogeneite_pure,auc_raw_logSigma,T=10000,alpha=0.001,1.000000,,
+C_T_fini,S1_heterogeneite_pure,auc_residual,T=10000,alpha=0.001,0.526633,,
+C_T_fini,S1_heterogeneite_pure,delta_auc_incremental,T=10000,alpha=0.001,0.000000,,
+C_T_fini,S1_heterogeneite_pure,auc_raw_logSigma,T=10000,alpha=0.01,1.000000,,
+C_T_fini,S1_heterogeneite_pure,auc_residual,T=10000,alpha=0.01,0.526000,0.480132,0.576079
+C_T_fini,S1_heterogeneite_pure,delta_auc_incremental,T=10000,alpha=0.01,0.000000,-0.000000,0.000000
+C_T_fini,S1_heterogeneite_pure,auc_raw_logSigma,T=10000,alpha=0.1,1.000000,,
+C_T_fini,S1_heterogeneite_pure,auc_residual,T=10000,alpha=0.1,0.526567,,
+C_T_fini,S1_heterogeneite_pure,delta_auc_incremental,T=10000,alpha=0.1,0.000000,,
+C_T_fini,S1_heterogeneite_pure,auc_raw_logSigma,T=10000,alpha=1,1.000000,,
+C_T_fini,S1_heterogeneite_pure,auc_residual,T=10000,alpha=1,0.525389,,
+C_T_fini,S1_heterogeneite_pure,delta_auc_incremental,T=10000,alpha=1,0.000000,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_raw_logSigma,T=500,alpha=0.001,1.000000,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_residual,T=500,alpha=0.001,1.000000,,
+C_T_fini,S2_asymetrie_loin_criticite,delta_auc_incremental,T=500,alpha=0.001,0.444756,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_raw_logSigma,T=500,alpha=0.01,1.000000,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_residual,T=500,alpha=0.01,1.000000,1.000000,1.000000
+C_T_fini,S2_asymetrie_loin_criticite,delta_auc_incremental,T=500,alpha=0.01,0.433811,0.387276,0.478601
+C_T_fini,S2_asymetrie_loin_criticite,auc_raw_logSigma,T=500,alpha=0.1,1.000000,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_residual,T=500,alpha=0.1,1.000000,,
+C_T_fini,S2_asymetrie_loin_criticite,delta_auc_incremental,T=500,alpha=0.1,0.417156,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_raw_logSigma,T=500,alpha=1,1.000000,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_residual,T=500,alpha=1,1.000000,,
+C_T_fini,S2_asymetrie_loin_criticite,delta_auc_incremental,T=500,alpha=1,0.411189,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_raw_logSigma,T=2000,alpha=0.001,1.000000,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_residual,T=2000,alpha=0.001,0.996644,,
+C_T_fini,S2_asymetrie_loin_criticite,delta_auc_incremental,T=2000,alpha=0.001,0.281656,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_raw_logSigma,T=2000,alpha=0.01,1.000000,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_residual,T=2000,alpha=0.01,0.997000,0.991765,0.999856
+C_T_fini,S2_asymetrie_loin_criticite,delta_auc_incremental,T=2000,alpha=0.01,0.279022,0.237511,0.322090
+C_T_fini,S2_asymetrie_loin_criticite,auc_raw_logSigma,T=2000,alpha=0.1,1.000000,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_residual,T=2000,alpha=0.1,0.999300,,
+C_T_fini,S2_asymetrie_loin_criticite,delta_auc_incremental,T=2000,alpha=0.1,0.273056,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_raw_logSigma,T=2000,alpha=1,1.000000,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_residual,T=2000,alpha=1,0.998222,,
+C_T_fini,S2_asymetrie_loin_criticite,delta_auc_incremental,T=2000,alpha=1,0.284500,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_raw_logSigma,T=10000,alpha=0.001,1.000000,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_residual,T=10000,alpha=0.001,0.997133,,
+C_T_fini,S2_asymetrie_loin_criticite,delta_auc_incremental,T=10000,alpha=0.001,0.253978,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_raw_logSigma,T=10000,alpha=0.01,1.000000,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_residual,T=10000,alpha=0.01,0.997300,0.994967,0.999167
+C_T_fini,S2_asymetrie_loin_criticite,delta_auc_incremental,T=10000,alpha=0.01,0.254744,0.216430,0.293970
+C_T_fini,S2_asymetrie_loin_criticite,auc_raw_logSigma,T=10000,alpha=0.1,1.000000,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_residual,T=10000,alpha=0.1,0.997556,,
+C_T_fini,S2_asymetrie_loin_criticite,delta_auc_incremental,T=10000,alpha=0.1,0.255000,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_raw_logSigma,T=10000,alpha=1,1.000000,,
+C_T_fini,S2_asymetrie_loin_criticite,auc_residual,T=10000,alpha=1,0.995600,,
+C_T_fini,S2_asymetrie_loin_criticite,delta_auc_incremental,T=10000,alpha=1,0.246956,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_raw_logSigma,T=500,alpha=0.001,1.000000,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_residual,T=500,alpha=0.001,0.991767,,
+C_T_fini,S3_asymetrie_pres_criticite,delta_auc_incremental,T=500,alpha=0.001,0.279244,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_raw_logSigma,T=500,alpha=0.01,1.000000,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_residual,T=500,alpha=0.01,0.991667,0.982461,0.998968
+C_T_fini,S3_asymetrie_pres_criticite,delta_auc_incremental,T=500,alpha=0.01,0.284944,0.243481,0.325989
+C_T_fini,S3_asymetrie_pres_criticite,auc_raw_logSigma,T=500,alpha=0.1,1.000000,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_residual,T=500,alpha=0.1,0.990233,,
+C_T_fini,S3_asymetrie_pres_criticite,delta_auc_incremental,T=500,alpha=0.1,0.275900,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_raw_logSigma,T=500,alpha=1,1.000000,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_residual,T=500,alpha=1,0.990489,,
+C_T_fini,S3_asymetrie_pres_criticite,delta_auc_incremental,T=500,alpha=1,0.267200,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_raw_logSigma,T=2000,alpha=0.001,1.000000,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_residual,T=2000,alpha=0.001,0.983600,,
+C_T_fini,S3_asymetrie_pres_criticite,delta_auc_incremental,T=2000,alpha=0.001,0.219133,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_raw_logSigma,T=2000,alpha=0.01,1.000000,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_residual,T=2000,alpha=0.01,0.983533,0.970896,0.994212
+C_T_fini,S3_asymetrie_pres_criticite,delta_auc_incremental,T=2000,alpha=0.01,0.215067,0.180286,0.249521
+C_T_fini,S3_asymetrie_pres_criticite,auc_raw_logSigma,T=2000,alpha=0.1,1.000000,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_residual,T=2000,alpha=0.1,0.976922,,
+C_T_fini,S3_asymetrie_pres_criticite,delta_auc_incremental,T=2000,alpha=0.1,0.181022,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_raw_logSigma,T=2000,alpha=1,1.000000,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_residual,T=2000,alpha=1,0.979289,,
+C_T_fini,S3_asymetrie_pres_criticite,delta_auc_incremental,T=2000,alpha=1,0.191567,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_raw_logSigma,T=10000,alpha=0.001,1.000000,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_residual,T=10000,alpha=0.001,0.976967,,
+C_T_fini,S3_asymetrie_pres_criticite,delta_auc_incremental,T=10000,alpha=0.001,0.177111,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_raw_logSigma,T=10000,alpha=0.01,1.000000,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_residual,T=10000,alpha=0.01,0.976011,0.963490,0.987211
+C_T_fini,S3_asymetrie_pres_criticite,delta_auc_incremental,T=10000,alpha=0.01,0.174844,0.143129,0.208184
+C_T_fini,S3_asymetrie_pres_criticite,auc_raw_logSigma,T=10000,alpha=0.1,1.000000,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_residual,T=10000,alpha=0.1,0.974633,,
+C_T_fini,S3_asymetrie_pres_criticite,delta_auc_incremental,T=10000,alpha=0.1,0.170544,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_raw_logSigma,T=10000,alpha=1,1.000000,,
+C_T_fini,S3_asymetrie_pres_criticite,auc_residual,T=10000,alpha=1,0.973889,,
+C_T_fini,S3_asymetrie_pres_criticite,delta_auc_incremental,T=10000,alpha=1,0.172256,,
+C_coarse_graining,S1_heterogeneite_pure,auc_raw_logSigma,"K=8, aleatoire, T=10000",alpha=0.01,0.999967,,
+C_coarse_graining,S1_heterogeneite_pure,auc_residual,"K=8, aleatoire, T=10000",alpha=0.01,0.605489,0.561384,0.653122
+C_coarse_graining,S1_heterogeneite_pure,delta_auc_incremental,"K=8, aleatoire, T=10000",alpha=0.01,0.000000,-0.000000,0.000000
+C_coarse_graining,S1_heterogeneite_pure,auc_raw_logSigma,"K=8, aleatoire, T=10000",alpha=0.1,0.999967,,
+C_coarse_graining,S1_heterogeneite_pure,auc_residual,"K=8, aleatoire, T=10000",alpha=0.1,0.605322,,
+C_coarse_graining,S1_heterogeneite_pure,delta_auc_incremental,"K=8, aleatoire, T=10000",alpha=0.1,0.000000,,
+C_coarse_graining,S1_heterogeneite_pure,auc_raw_logSigma,"K=8, rang_pi, T=10000",alpha=0.01,0.996556,,
+C_coarse_graining,S1_heterogeneite_pure,auc_residual,"K=8, rang_pi, T=10000",alpha=0.01,0.546533,0.500744,0.594526
+C_coarse_graining,S1_heterogeneite_pure,delta_auc_incremental,"K=8, rang_pi, T=10000",alpha=0.01,0.000000,-0.000000,0.000000
+C_coarse_graining,S1_heterogeneite_pure,auc_raw_logSigma,"K=8, rang_pi, T=10000",alpha=0.1,0.996556,,
+C_coarse_graining,S1_heterogeneite_pure,auc_residual,"K=8, rang_pi, T=10000",alpha=0.1,0.546333,,
+C_coarse_graining,S1_heterogeneite_pure,delta_auc_incremental,"K=8, rang_pi, T=10000",alpha=0.1,0.000000,,
+C_coarse_graining,S1_heterogeneite_pure,auc_raw_logSigma,"K=16, aleatoire, T=10000",alpha=0.01,1.000000,,
+C_coarse_graining,S1_heterogeneite_pure,auc_residual,"K=16, aleatoire, T=10000",alpha=0.01,0.598500,0.554169,0.646834
+C_coarse_graining,S1_heterogeneite_pure,delta_auc_incremental,"K=16, aleatoire, T=10000",alpha=0.01,0.000000,-0.000000,0.000000
+C_coarse_graining,S1_heterogeneite_pure,auc_raw_logSigma,"K=16, aleatoire, T=10000",alpha=0.1,1.000000,,
+C_coarse_graining,S1_heterogeneite_pure,auc_residual,"K=16, aleatoire, T=10000",alpha=0.1,0.578356,,
+C_coarse_graining,S1_heterogeneite_pure,delta_auc_incremental,"K=16, aleatoire, T=10000",alpha=0.1,0.000000,,
+C_coarse_graining,S1_heterogeneite_pure,auc_raw_logSigma,"K=16, rang_pi, T=10000",alpha=0.01,1.000000,,
+C_coarse_graining,S1_heterogeneite_pure,auc_residual,"K=16, rang_pi, T=10000",alpha=0.01,0.587144,0.540596,0.634847
+C_coarse_graining,S1_heterogeneite_pure,delta_auc_incremental,"K=16, rang_pi, T=10000",alpha=0.01,0.000000,-0.000000,0.000000
+C_coarse_graining,S1_heterogeneite_pure,auc_raw_logSigma,"K=16, rang_pi, T=10000",alpha=0.1,1.000000,,
+C_coarse_graining,S1_heterogeneite_pure,auc_residual,"K=16, rang_pi, T=10000",alpha=0.1,0.569644,,
+C_coarse_graining,S1_heterogeneite_pure,delta_auc_incremental,"K=16, rang_pi, T=10000",alpha=0.1,0.000000,,
+C_coarse_graining,S2_asymetrie_loin_criticite,auc_raw_logSigma,"K=8, aleatoire, T=10000",alpha=0.01,0.958544,,
+C_coarse_graining,S2_asymetrie_loin_criticite,auc_residual,"K=8, aleatoire, T=10000",alpha=0.01,0.939667,0.920978,0.956880
+C_coarse_graining,S2_asymetrie_loin_criticite,delta_auc_incremental,"K=8, aleatoire, T=10000",alpha=0.01,0.280044,0.239484,0.323245
+C_coarse_graining,S2_asymetrie_loin_criticite,auc_raw_logSigma,"K=8, aleatoire, T=10000",alpha=0.1,0.958544,,
+C_coarse_graining,S2_asymetrie_loin_criticite,auc_residual,"K=8, aleatoire, T=10000",alpha=0.1,0.939678,,
+C_coarse_graining,S2_asymetrie_loin_criticite,delta_auc_incremental,"K=8, aleatoire, T=10000",alpha=0.1,0.280022,,
+C_coarse_graining,S2_asymetrie_loin_criticite,auc_raw_logSigma,"K=8, rang_pi, T=10000",alpha=0.01,0.933733,,
+C_coarse_graining,S2_asymetrie_loin_criticite,auc_residual,"K=8, rang_pi, T=10000",alpha=0.01,0.927433,0.907110,0.945461
+C_coarse_graining,S2_asymetrie_loin_criticite,delta_auc_incremental,"K=8, rang_pi, T=10000",alpha=0.01,0.239456,0.200208,0.280584
+C_coarse_graining,S2_asymetrie_loin_criticite,auc_raw_logSigma,"K=8, rang_pi, T=10000",alpha=0.1,0.933722,,
+C_coarse_graining,S2_asymetrie_loin_criticite,auc_residual,"K=8, rang_pi, T=10000",alpha=0.1,0.927411,,
+C_coarse_graining,S2_asymetrie_loin_criticite,delta_auc_incremental,"K=8, rang_pi, T=10000",alpha=0.1,0.239478,,
+C_coarse_graining,S2_asymetrie_loin_criticite,auc_raw_logSigma,"K=16, aleatoire, T=10000",alpha=0.01,0.999989,,
+C_coarse_graining,S2_asymetrie_loin_criticite,auc_residual,"K=16, aleatoire, T=10000",alpha=0.01,0.995911,0.992466,0.998434
+C_coarse_graining,S2_asymetrie_loin_criticite,delta_auc_incremental,"K=16, aleatoire, T=10000",alpha=0.01,0.288078,0.248405,0.333594
+C_coarse_graining,S2_asymetrie_loin_criticite,auc_raw_logSigma,"K=16, aleatoire, T=10000",alpha=0.1,0.999989,,
+C_coarse_graining,S2_asymetrie_loin_criticite,auc_residual,"K=16, aleatoire, T=10000",alpha=0.1,0.995900,,
+C_coarse_graining,S2_asymetrie_loin_criticite,delta_auc_incremental,"K=16, aleatoire, T=10000",alpha=0.1,0.288089,,
+C_coarse_graining,S2_asymetrie_loin_criticite,auc_raw_logSigma,"K=16, rang_pi, T=10000",alpha=0.01,0.999922,,
+C_coarse_graining,S2_asymetrie_loin_criticite,auc_residual,"K=16, rang_pi, T=10000",alpha=0.01,0.994389,0.988400,0.998200
+C_coarse_graining,S2_asymetrie_loin_criticite,delta_auc_incremental,"K=16, rang_pi, T=10000",alpha=0.01,0.297267,0.253995,0.342602
+C_coarse_graining,S2_asymetrie_loin_criticite,auc_raw_logSigma,"K=16, rang_pi, T=10000",alpha=0.1,0.999922,,
+C_coarse_graining,S2_asymetrie_loin_criticite,auc_residual,"K=16, rang_pi, T=10000",alpha=0.1,0.994344,,
+C_coarse_graining,S2_asymetrie_loin_criticite,delta_auc_incremental,"K=16, rang_pi, T=10000",alpha=0.1,0.297000,,
+C_coarse_graining,S3_asymetrie_pres_criticite,auc_raw_logSigma,"K=8, aleatoire, T=10000",alpha=0.01,0.932233,,
+C_coarse_graining,S3_asymetrie_pres_criticite,auc_residual,"K=8, aleatoire, T=10000",alpha=0.01,0.913133,0.887841,0.935525
+C_coarse_graining,S3_asymetrie_pres_criticite,delta_auc_incremental,"K=8, aleatoire, T=10000",alpha=0.01,0.217456,0.183182,0.257959
+C_coarse_graining,S3_asymetrie_pres_criticite,auc_raw_logSigma,"K=8, aleatoire, T=10000",alpha=0.1,0.932233,,
+C_coarse_graining,S3_asymetrie_pres_criticite,auc_residual,"K=8, aleatoire, T=10000",alpha=0.1,0.913122,,
+C_coarse_graining,S3_asymetrie_pres_criticite,delta_auc_incremental,"K=8, aleatoire, T=10000",alpha=0.1,0.217478,,
+C_coarse_graining,S3_asymetrie_pres_criticite,auc_raw_logSigma,"K=8, rang_pi, T=10000",alpha=0.01,0.882244,,
+C_coarse_graining,S3_asymetrie_pres_criticite,auc_residual,"K=8, rang_pi, T=10000",alpha=0.01,0.838533,0.804389,0.867668
+C_coarse_graining,S3_asymetrie_pres_criticite,delta_auc_incremental,"K=8, rang_pi, T=10000",alpha=0.01,0.151856,0.121834,0.181202
+C_coarse_graining,S3_asymetrie_pres_criticite,auc_raw_logSigma,"K=8, rang_pi, T=10000",alpha=0.1,0.882233,,
+C_coarse_graining,S3_asymetrie_pres_criticite,auc_residual,"K=8, rang_pi, T=10000",alpha=0.1,0.838522,,
+C_coarse_graining,S3_asymetrie_pres_criticite,delta_auc_incremental,"K=8, rang_pi, T=10000",alpha=0.1,0.151844,,
+C_coarse_graining,S3_asymetrie_pres_criticite,auc_raw_logSigma,"K=16, aleatoire, T=10000",alpha=0.01,0.999500,,
+C_coarse_graining,S3_asymetrie_pres_criticite,auc_residual,"K=16, aleatoire, T=10000",alpha=0.01,0.978522,0.967009,0.989169
+C_coarse_graining,S3_asymetrie_pres_criticite,delta_auc_incremental,"K=16, aleatoire, T=10000",alpha=0.01,0.267867,0.228565,0.308212
+C_coarse_graining,S3_asymetrie_pres_criticite,auc_raw_logSigma,"K=16, aleatoire, T=10000",alpha=0.1,0.999500,,
+C_coarse_graining,S3_asymetrie_pres_criticite,auc_residual,"K=16, aleatoire, T=10000",alpha=0.1,0.977767,,
+C_coarse_graining,S3_asymetrie_pres_criticite,delta_auc_incremental,"K=16, aleatoire, T=10000",alpha=0.1,0.266411,,
+C_coarse_graining,S3_asymetrie_pres_criticite,auc_raw_logSigma,"K=16, rang_pi, T=10000",alpha=0.01,0.996267,,
+C_coarse_graining,S3_asymetrie_pres_criticite,auc_residual,"K=16, rang_pi, T=10000",alpha=0.01,0.956433,0.937753,0.972168
+C_coarse_graining,S3_asymetrie_pres_criticite,delta_auc_incremental,"K=16, rang_pi, T=10000",alpha=0.01,0.199811,0.165443,0.234484
+C_coarse_graining,S3_asymetrie_pres_criticite,auc_raw_logSigma,"K=16, rang_pi, T=10000",alpha=0.1,0.996367,,
+C_coarse_graining,S3_asymetrie_pres_criticite,auc_residual,"K=16, rang_pi, T=10000",alpha=0.1,0.957733,,
+C_coarse_graining,S3_asymetrie_pres_criticite,delta_auc_incremental,"K=16, rang_pi, T=10000",alpha=0.1,0.197711,,

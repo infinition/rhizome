@@ -1,0 +1,1639 @@
+{
+  "experience": "EXP-0001",
+  "seed": 42,
+  "nature": "simulation in silico (modèle nul markovien), aucune donnée EEG réelle",
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2"
+  },
+  "volet_A_grille": {
+    "N": 64,
+    "eps_values": [
+      0.02,
+      0.02787824801824099,
+      0.03885983562832786,
+      0.054167206779730075,
+      0.07550434125303293,
+      0.10524643759529782,
+      0.14670431451590177,
+      0.2044929632710169,
+      0.2850452774027227,
+      0.3973281469930703,
+      0.5538406313250459,
+      0.7720053241329399,
+      1.076107794879031,
+      1.5
+    ],
+    "eps_spacing": "log (geomspace)",
+    "gamma_values": [
+      -0.9,
+      -0.6000000000000001,
+      -0.30000000000000004,
+      -1.1102230246251565e-16,
+      0.29999999999999993,
+      0.6,
+      0.9
+    ],
+    "draws_per_cell": 40,
+    "n_matrices": 3920,
+    "eta2": {
+      "I_pred": {
+        "eps": 0.9682442771205559,
+        "gamma": 0.0002701753292134823,
+        "interaction": 0.005199956937216696,
+        "residual": 0.02628559061301383
+      },
+      "log_tau_median": {
+        "eps": 0.9640071951812197,
+        "gamma": 0.0012020225110041878,
+        "interaction": 0.0009011178933676273,
+        "residual": 0.03388966441440833
+      },
+      "log_Sigma": {
+        "eps": 0.4284433915071102,
+        "gamma": 0.5258552477505269,
+        "interaction": 0.021603715515645387,
+        "residual": 0.024097645226717535
+      },
+      "Sigma": {
+        "eps": 0.4636335853840195,
+        "gamma": 0.275875672217483,
+        "interaction": 0.22781273560394735,
+        "residual": 0.03267800679455024
+      }
+    },
+    "estimateur_eps_var_logM_hors_diag": {
+      "R2_var_sur_log_eps": 0.7492524954877546,
+      "R2_log_var_sur_log_eps": 0.9994249762923869,
+      "pente_log_var_sur_log_eps": -1.032624048414516,
+      "R2_log_var_moyenne_par_eps_sur_log_eps": 0.9999246890350677
+    },
+    "eps_c_gamma0_theorique": 0.11977805787350929,
+    "cell_means": {
+      "I_pred": [
+        [
+          2.093843950407409,
+          2.3418717168749814,
+          2.4127005891893987,
+          2.5085406676052324,
+          2.6667829507777423,
+          2.5679478984078985,
+          2.679099312004811
+        ],
+        [
+          2.2343539196674724,
+          2.3337470371835964,
+          2.4911457170579583,
+          2.4900583455335186,
+          2.506351601886582,
+          2.56759281475554,
+          2.571123078674135
+        ],
+        [
+          2.32314691440991,
+          2.330239926560023,
+          2.373276266240321,
+          2.365801770110039,
+          2.3660579137966002,
+          2.4059820460458923,
+          2.415238789256116
+        ],
+        [
+          2.2571538532210624,
+          2.2038057973696437,
+          2.1460826362745524,
+          2.169101135499072,
+          2.176449158938285,
+          2.178216267920698,
+          2.1561083114322757
+        ],
+        [
+          2.0177555449821796,
+          1.9000221314661634,
+          1.894791806841372,
+          1.8970779217644307,
+          1.8974976469439668,
+          1.9098737350687702,
+          1.9103696674092716
+        ],
+        [
+          1.7496640722558638,
+          1.6274659154768094,
+          1.5957213574020979,
+          1.5945121839433163,
+          1.6007366342720204,
+          1.6199006681536148,
+          1.6073303269671009
+        ],
+        [
+          1.3721864653319753,
+          1.319268244830526,
+          1.30967820589995,
+          1.3053205057496697,
+          1.2947024415721395,
+          1.3018109104343174,
+          1.29589094627721
+        ],
+        [
+          1.0605103805202418,
+          1.0333834382838076,
+          1.0237965709057248,
+          1.0064987122808937,
+          1.0102332766889022,
+          1.0283583626655586,
+          1.0222990030783226
+        ],
+        [
+          0.8168907198763626,
+          0.7894027577890517,
+          0.7707357625633179,
+          0.7637424257300569,
+          0.7764544925840505,
+          0.769553210724727,
+          0.7699451736875211
+        ],
+        [
+          0.5797182512598374,
+          0.5751247489068789,
+          0.5712664931470993,
+          0.5697699055978951,
+          0.5720953787783944,
+          0.5751723305930954,
+          0.5733535040239216
+        ],
+        [
+          0.42561581957997774,
+          0.4206600759277782,
+          0.4251240272103612,
+          0.4230000367749421,
+          0.42321667547281255,
+          0.42269984649486736,
+          0.4249869335743995
+        ],
+        [
+          0.30971526558667617,
+          0.3057745938029537,
+          0.306486021780149,
+          0.30294028237789256,
+          0.30127739934379616,
+          0.304232177114259,
+          0.30864545782334935
+        ],
+        [
+          0.2216256616556052,
+          0.2214862410020399,
+          0.22064569144534724,
+          0.22124463813250986,
+          0.22201942625770665,
+          0.2214435966751112,
+          0.22225155482688436
+        ],
+        [
+          0.16061592263342273,
+          0.15884680639682838,
+          0.15951928396661136,
+          0.1594809322253909,
+          0.1593328505737538,
+          0.16029849230379087,
+          0.1605037467742272
+        ]
+      ],
+      "log_tau_median": [
+        [
+          0.06511230346752575,
+          0.0043599690322794924,
+          0.06860584470153377,
+          0.08194617833821428,
+          0.08196363240949954,
+          0.06714439453160914,
+          0.06540203735385405
+        ],
+        [
+          -0.0003895536993113027,
+          -0.024410885338862365,
+          0.017334579824417475,
+          0.017645392503383116,
+          0.015233802421202782,
+          0.03224012080369545,
+          0.03976955756434146
+        ],
+        [
+          -0.0362766464488505,
+          -0.06742159176007037,
+          -0.04191435566811017,
+          -0.04852929742434396,
+          -0.037479385219298965,
+          -0.04014068210206652,
+          0.012650560698128501
+        ],
+        [
+          -0.11943464230323617,
+          -0.13992433739423457,
+          -0.09819785798565295,
+          -0.12677872471195195,
+          -0.10335358672210553,
+          -0.1276008013099561,
+          -0.12985350402285908
+        ],
+        [
+          -0.2153403852503109,
+          -0.26073162473089767,
+          -0.23497048305205132,
+          -0.22870826688298593,
+          -0.2210136067183238,
+          -0.21221824870518002,
+          -0.21439737128721129
+        ],
+        [
+          -0.31337930297457256,
+          -0.3746231066884591,
+          -0.3433737901295906,
+          -0.33079326575556184,
+          -0.32999473029639725,
+          -0.3101794091836341,
+          -0.3362529565003727
+        ],
+        [
+          -0.4187469463268851,
+          -0.49100862508809745,
+          -0.4465422999544078,
+          -0.4444235419973692,
+          -0.4452352452156555,
+          -0.4503053512041223,
+          -0.44229973798768885
+        ],
+        [
+          -0.5443626540305734,
+          -0.6012198235378456,
+          -0.5635044273921042,
+          -0.5567274935914844,
+          -0.5588505580097596,
+          -0.5566741443891862,
+          -0.5610014057985306
+        ],
+        [
+          -0.6403402648600643,
+          -0.699271459756274,
+          -0.6733581795547404,
+          -0.6726800684273144,
+          -0.6627841449708823,
+          -0.6759485468818738,
+          -0.6820424837337258
+        ],
+        [
+          -0.7435938599769333,
+          -0.7993412980755417,
+          -0.7774582463043715,
+          -0.7703739072265054,
+          -0.7676162067700985,
+          -0.7795303892861287,
+          -0.7806996459379165
+        ],
+        [
+          -0.8252121949520171,
+          -0.884297971920297,
+          -0.8643105860367305,
+          -0.8584923600615362,
+          -0.8568768631661072,
+          -0.8750468697378946,
+          -0.8717545088538504
+        ],
+        [
+          -0.9040130022389882,
+          -0.9557849368616177,
+          -0.9463081043462995,
+          -0.9406363538624964,
+          -0.9455834565341565,
+          -0.9522899928324751,
+          -0.9535139783939843
+        ],
+        [
+          -0.9800241703991521,
+          -1.0263047189900625,
+          -1.0227397452367462,
+          -1.0100727549088977,
+          -1.0123453541437348,
+          -1.022540633738052,
+          -1.0137362898791338
+        ],
+        [
+          -1.0472216213525738,
+          -1.0890318283051632,
+          -1.086736559632976,
+          -1.0791164996841744,
+          -1.0863225018427953,
+          -1.0941279248117168,
+          -1.0700909922603419
+        ]
+      ],
+      "log_Sigma": [
+        [
+          -2.2187753656065516,
+          0.5588862432493084,
+          1.607208382463682,
+          2.148963656253104,
+          2.589620251922757,
+          2.7533012118276545,
+          2.9713949384433747
+        ],
+        [
+          -1.6417500783539551,
+          0.6307791097216764,
+          1.6297471451398926,
+          2.0622506393937905,
+          2.3565478792144816,
+          2.6344172468121174,
+          2.817684430668115
+        ],
+        [
+          -1.3354013186503262,
+          0.6414555313507454,
+          1.5202955521764665,
+          1.962975503930084,
+          2.1873314013952365,
+          2.46227346697658,
+          2.624956924183561
+        ],
+        [
+          -1.2024968611465698,
+          0.6431029346523267,
+          1.3340867978692186,
+          1.7453564065842422,
+          2.039409919558396,
+          2.2522745603330696,
+          2.394971943218837
+        ],
+        [
+          -1.0561523245304172,
+          0.47046602801935505,
+          1.1071425758518063,
+          1.5404895331595632,
+          1.8142710355108604,
+          2.0349797949978923,
+          2.211001732387235
+        ],
+        [
+          -1.2460120745199454,
+          0.317633899236495,
+          0.9101115062268654,
+          1.3022666176449895,
+          1.566226446059416,
+          1.7922544390857027,
+          1.9614923266856237
+        ],
+        [
+          -1.363198531266215,
+          0.05526272211798287,
+          0.658708897476383,
+          1.0500308357938948,
+          1.318500514108544,
+          1.526255213333648,
+          1.6977793949009843
+        ],
+        [
+          -1.6181217984140244,
+          -0.21066166722074323,
+          0.37888093771817477,
+          0.7562591345759385,
+          1.0307036958692808,
+          1.2461760866922695,
+          1.416532218237114
+        ],
+        [
+          -1.892040823971102,
+          -0.46243533792364355,
+          0.10505774145183042,
+          0.446485956153419,
+          0.7301818758236809,
+          0.9334997407215182,
+          1.1065766898304108
+        ],
+        [
+          -2.1934973550347165,
+          -0.7877673508960371,
+          -0.21765123912440226,
+          0.13996693145016,
+          0.4115138477727018,
+          0.6252331431468827,
+          0.7928699681696554
+        ],
+        [
+          -2.4918213259360242,
+          -1.101707674489207,
+          -0.5336032632372285,
+          -0.17690490547589124,
+          0.10444412956923059,
+          0.30915010272737586,
+          0.4822259279947431
+        ],
+        [
+          -2.813723867131432,
+          -1.4300513775170909,
+          -0.8558890319359413,
+          -0.5098846960212289,
+          -0.24488668290848858,
+          -0.028799019031513568,
+          0.15734321676835114
+        ],
+        [
+          -3.1379950002730497,
+          -1.7492682806929722,
+          -1.1957509715036434,
+          -0.8181207860145395,
+          -0.5556095340528004,
+          -0.3522598319397677,
+          -0.17790982299292507
+        ],
+        [
+          -3.4598433954620296,
+          -2.0809837890574663,
+          -1.5038192515013138,
+          -1.1577328575047237,
+          -0.8929757809394925,
+          -0.6741967417152814,
+          -0.5036910474840323
+        ]
+      ]
+    }
+  },
+  "volet_A_discrimination": {
+    "S1_heterogeneite_pure": {
+      "auc_raw_logSigma": 1.0,
+      "auc_residual": 0.5190888888888889,
+      "auc_covariates_only": 1.0,
+      "auc_covariates_plus_logSigma": 1.0,
+      "delta_auc_incremental": 0.0,
+      "ci95_auc_raw": [
+        0.9999999999999999,
+        1.0
+      ],
+      "ci95_auc_residual": [
+        0.4690411111111111,
+        0.5690352777777777
+      ],
+      "ci95_delta_auc": [
+        -1.1102230246251565e-16,
+        1.1102230246251565e-16
+      ],
+      "mean_logSigma_class0": 0.41117042842836654,
+      "mean_logSigma_class1": 1.495503911067824,
+      "mean_residual_class0": -0.0007014715309315337,
+      "mean_residual_class1": 0.0007427430440122921,
+      "description": "effet pur d'hétérogénéité : eps 0.30 -> 0.08, gamma = 0",
+      "classe0": {
+        "eps": 0.3,
+        "gamma": 0.0
+      },
+      "classe1": {
+        "eps": 0.08,
+        "gamma": 0.0
+      }
+    },
+    "S2_asymetrie_loin_criticite": {
+      "auc_raw_logSigma": 1.0,
+      "auc_residual": 0.9994888888888889,
+      "auc_covariates_only": 0.7185444444444445,
+      "auc_covariates_plus_logSigma": 1.0,
+      "delta_auc_incremental": 0.28145555555555546,
+      "ci95_auc_raw": [
+        0.9999999999999999,
+        1.0
+      ],
+      "ci95_auc_residual": [
+        0.9988441666666666,
+        0.9999555555555556
+      ],
+      "ci95_delta_auc": [
+        0.2446058333333334,
+        0.3233538888888888
+      ],
+      "mean_logSigma_class0": -0.5273346112592545,
+      "mean_logSigma_class1": 0.8934893844197237,
+      "mean_residual_class0": -0.605254347221742,
+      "mean_residual_class1": 0.6054031673242838,
+      "description": "effet pur d'asymétrie loin de la criticité : gamma -0.6 -> +0.6, eps = 0.30",
+      "classe0": {
+        "eps": 0.3,
+        "gamma": -0.6
+      },
+      "classe1": {
+        "eps": 0.3,
+        "gamma": 0.6
+      }
+    },
+    "S3_asymetrie_pres_criticite": {
+      "auc_raw_logSigma": 1.0,
+      "auc_residual": 0.9871444444444445,
+      "auc_covariates_only": 0.7984444444444444,
+      "auc_covariates_plus_logSigma": 1.0,
+      "delta_auc_incremental": 0.2015555555555556,
+      "ci95_auc_raw": [
+        0.9999999999999999,
+        1.0
+      ],
+      "ci95_auc_residual": [
+        0.980085,
+        0.9936894444444445
+      ],
+      "ci95_delta_auc": [
+        0.16810777777777777,
+        0.23596833333333342
+      ],
+      "mean_logSigma_class0": 0.20860380835000975,
+      "mean_logSigma_class1": 1.683886097224689,
+      "mean_residual_class0": -0.5370869695547525,
+      "mean_residual_class1": 0.5382481730464549,
+      "description": "effet pur d'asymétrie près du lieu critique : gamma -0.6 -> +0.6, eps = 0.12",
+      "classe0": {
+        "eps": 0.12,
+        "gamma": -0.6
+      },
+      "classe1": {
+        "eps": 0.12,
+        "gamma": 0.6
+      }
+    },
+    "S4_mixte": {
+      "auc_raw_logSigma": 1.0,
+      "auc_residual": 0.5445888888888888,
+      "auc_covariates_only": 1.0,
+      "auc_covariates_plus_logSigma": 1.0,
+      "delta_auc_incremental": 0.0,
+      "ci95_auc_raw": [
+        0.9999999999999999,
+        1.0
+      ],
+      "ci95_auc_residual": [
+        0.49764111111111115,
+        0.5888063888888889
+      ],
+      "ci95_delta_auc": [
+        -1.1102230246251565e-16,
+        1.1102230246251565e-16
+      ],
+      "mean_logSigma_class0": -0.11683368214347321,
+      "mean_logSigma_class1": 1.3653475389026455,
+      "mean_residual_class0": -0.0033753403408602416,
+      "mean_residual_class1": 0.003548656336268708,
+      "description": "scénario mixte : eps 0.30 -> 0.15 et gamma -0.4 -> +0.4",
+      "classe0": {
+        "eps": 0.3,
+        "gamma": -0.4
+      },
+      "classe1": {
+        "eps": 0.15,
+        "gamma": 0.4
+      }
+    },
+    "controle_factoriel_mixte": {
+      "description": "plan factoriel 2x2 : eps dans {0.30, 0.15} x gamma dans {-0.4, +0.4}, 300 matrices/cellule ; gamma n'est plus aligné sur eps",
+      "etiquette_gamma": {
+        "auc_raw_logSigma": 0.9999833333333333,
+        "auc_residual": 0.9999055555555555,
+        "auc_covariates_only": 0.6236305555555556,
+        "auc_covariates_plus_logSigma": 1.0,
+        "delta_auc_incremental": 0.3763694444444444,
+        "ci95_auc_raw": [
+          0.9999444444444444,
+          1.0
+        ],
+        "ci95_auc_residual": [
+          0.9997,
+          1.0
+        ],
+        "ci95_delta_auc": [
+          0.3490346527777778,
+          0.40824055555555555
+        ],
+        "mean_logSigma_class0": 0.1826300341645006,
+        "mean_logSigma_class1": 1.0613073902779264,
+        "mean_residual_class0": -0.4152205741020003,
+        "mean_residual_class1": 0.41449494130465564
+      },
+      "etiquette_eps": {
+        "auc_raw_logSigma": 0.7500166666666667,
+        "auc_residual": 0.4915444444444445,
+        "auc_covariates_only": 1.0,
+        "auc_covariates_plus_logSigma": 1.0,
+        "delta_auc_incremental": 0.0,
+        "ci95_auc_raw": [
+          0.7205747916666666,
+          0.7770191666666667
+        ],
+        "ci95_auc_residual": [
+          0.4602480555555556,
+          0.5223125000000001
+        ],
+        "ci95_delta_auc": [
+          -1.1102230246251565e-16,
+          1.1102230246251565e-16
+        ],
+        "mean_logSigma_class0": 0.32359821377955683,
+        "mean_logSigma_class1": 0.9203392106628705,
+        "mean_residual_class0": -0.0005735365010999042,
+        "mean_residual_class1": -0.0001348835039263463
+      },
+      "auc_residuelle_gamma_a_eps_0.30": 1.0,
+      "auc_residuelle_gamma_a_eps_0.15": 0.999688888888889
+    }
+  },
+  "volet_B_COM0012": {
+    "contre_exemple_COM0012": {
+      "A": {
+        "p_horaire": 0.3333333333333333,
+        "p_antihoraire": 0.3333333333333333,
+        "p_rester": 0.3333333333333333,
+        "H_bits": 1.5849625007211559,
+        "R_bits": 9.244463733058732e-32,
+        "R_formule_COM0012": 0.0,
+        "densite_evenements": 0.6666666666666667,
+        "Hpi_bits": 1.584962500721156,
+        "pi": [
+          0.3333333333333332,
+          0.3333333333333333,
+          0.3333333333333334
+        ]
+      },
+      "B": {
+        "p_horaire": 0.98,
+        "p_antihoraire": 0.01,
+        "p_rester": 0.01,
+        "H_bits": 0.16144054254182064,
+        "R_bits": 6.416268548791752,
+        "R_formule_COM0012": 6.416268548791752,
+        "densite_evenements": 0.99,
+        "Hpi_bits": 1.584962500721156,
+        "pi": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.33333333333333337
+        ]
+      },
+      "C": {
+        "p_horaire": 0.01,
+        "p_antihoraire": 0.01,
+        "p_rester": 0.98,
+        "H_bits": 0.16144054254182066,
+        "R_bits": 2.0029671421627253e-32,
+        "R_formule_COM0012": 0.0,
+        "densite_evenements": 0.020000000000000018,
+        "Hpi_bits": 1.584962500721156,
+        "pi": [
+          0.33333333333333315,
+          0.33333333333333315,
+          0.3333333333333337
+        ]
+      }
+    },
+    "verification_valeurs_COM0012": {
+      "A": {
+        "H_ok_3dec": true,
+        "R_ok_3dec": true,
+        "dens_ok_3dec": true
+      },
+      "B": {
+        "H_ok_3dec": true,
+        "R_ok_3dec": true,
+        "dens_ok_3dec": true
+      },
+      "C": {
+        "H_ok_3dec": true,
+        "R_ok_3dec": true,
+        "dens_ok_3dec": true
+      }
+    },
+    "jeu_synthetique": {
+      "n": 4000,
+      "generation": "d ~ U(0.02, 0.98) (densité d'événements), s ~ U(0, 1) (part horaire de la masse mobile), p+ = d*s, p- = d*(1-s), p_rester = 1-d ; tirages indépendants",
+      "unites": "bits/pas",
+      "max_ecart_densite_vs_d": 1.6653345369377348e-16,
+      "correlations": {
+        "pearson": {
+          "dens_H": 0.5817382833383384,
+          "dens_R": 0.3747020487667769,
+          "H_R": -0.17779163644936788
+        },
+        "spearman": {
+          "dens_H": 0.5423147251446703,
+          "dens_R": 0.3940530709408169,
+          "H_R": -0.13331477201967323
+        }
+      },
+      "R2_R_explique_par_densite_et_H": 0.3771589140982915,
+      "taches": {
+        "etiquette_densite (d > mediane)": {
+          "auc_densite": 1.0,
+          "auc_surprise_H": 0.8008745,
+          "auc_surprise_moins_H": 0.1991255,
+          "auc_irreversibilite_R": 0.6917639999999998,
+          "auc_R_residuel_sur_densite_et_H": 0.462983,
+          "auc_H_residuel_sur_densite_et_R": 0.506549,
+          "auc_densite_residuelle_sur_H_et_R": 0.8500225,
+          "ci95_auc_R_residuel": [
+            0.44421363124999996,
+            0.48144721874999996
+          ]
+        },
+        "etiquette_asymetrie (|s-0.5| > mediane)": {
+          "auc_densite": 0.5067965,
+          "auc_surprise_H": 0.28034425,
+          "auc_surprise_moins_H": 0.71965575,
+          "auc_irreversibilite_R": 0.9468575,
+          "auc_R_residuel_sur_densite_et_H": 0.79466875,
+          "auc_H_residuel_sur_densite_et_R": 0.43010325000000005,
+          "auc_densite_residuelle_sur_H_et_R": 0.431017,
+          "ci95_auc_R_residuel": [
+            0.78089773125,
+            0.8091022937499999
+          ]
+        }
+      }
+    }
+  },
+  "volet_C1_trajectoires_finies": {
+    "alpha_principal": 0.01,
+    "lissage": "M_hat[b,a] = (C[b,a] + alpha) / (sum_b C[b,a] + alpha*N), toutes cases y compris diagonale",
+    "covariables": "recalculées sur M_hat estimée (var log M_hat hors diag, I_pred, log tau médian, H_d)",
+    "scenarios": {
+      "S1_heterogeneite_pure": {
+        "reference_M_exacte": {
+          "auc_raw_logSigma": 1.0,
+          "auc_residual": 0.5190888888888889,
+          "delta_auc_incremental": 0.0
+        },
+        "T=500": {
+          "fraction_colonnes_non_visitees_classe0": 0.00026041666666666666,
+          "fraction_colonnes_non_visitees_classe1": 0.013020833333333334,
+          "par_alpha": {
+            "alpha=0.001": {
+              "auc_raw_logSigma": 0.9435666666666667,
+              "auc_residual": 0.5425,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": 1.8122395517943646,
+              "mean_logSigma_class1": 1.9076303900476985
+            },
+            "alpha=0.01": {
+              "auc_raw_logSigma": 0.971811111111111,
+              "auc_residual": 0.5472444444444444,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": 1.3580670164456636,
+              "mean_logSigma_class1": 1.4892712550550107,
+              "ci95_auc_residual": [
+                0.49977638888888887,
+                0.5899044444444443
+              ],
+              "ci95_delta_auc": [
+                -1.1102230246251565e-16,
+                1.1102230246251565e-16
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 0.9810444444444445,
+              "auc_residual": 0.5500333333333334,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": 0.23170975480543102,
+              "mean_logSigma_class1": 0.4438504429630568
+            },
+            "alpha=1": {
+              "auc_raw_logSigma": 0.9933444444444444,
+              "auc_residual": 0.523511111111111,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": -2.504200323172344,
+              "mean_logSigma_class1": -2.0902840397987785
+            }
+          }
+        },
+        "T=2000": {
+          "fraction_colonnes_non_visitees_classe0": 0.0,
+          "fraction_colonnes_non_visitees_classe1": 0.0,
+          "par_alpha": {
+            "alpha=0.001": {
+              "auc_raw_logSigma": 0.9927333333333334,
+              "auc_residual": 0.5121,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": 1.6790409534009867,
+              "mean_logSigma_class1": 1.9371611881245232
+            },
+            "alpha=0.01": {
+              "auc_raw_logSigma": 0.9960444444444445,
+              "auc_residual": 0.5165222222222223,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": 1.3152771371956613,
+              "mean_logSigma_class1": 1.619289167007062,
+              "ci95_auc_residual": [
+                0.4673511111111111,
+                0.564916388888889
+              ],
+              "ci95_delta_auc": [
+                -1.1102230246251565e-16,
+                1.1102230246251565e-16
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 0.9976666666666667,
+              "auc_residual": 0.5333777777777778,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": 0.6285883593243387,
+              "mean_logSigma_class1": 1.0277734639258378
+            },
+            "alpha=1": {
+              "auc_raw_logSigma": 0.9999888888888889,
+              "auc_residual": 0.5391,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": -1.2060201826982657,
+              "mean_logSigma_class1": -0.5838947562320633
+            }
+          }
+        },
+        "T=10000": {
+          "fraction_colonnes_non_visitees_classe0": 0.0,
+          "fraction_colonnes_non_visitees_classe1": 0.0,
+          "par_alpha": {
+            "alpha=0.001": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.5266333333333333,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": 1.3019023827147818,
+              "mean_logSigma_class1": 1.9212523584251464
+            },
+            "alpha=0.01": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.526,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": 1.0486650786506004,
+              "mean_logSigma_class1": 1.6839709755483823,
+              "ci95_auc_residual": [
+                0.48013249999999996,
+                0.5760794444444445
+              ],
+              "ci95_delta_auc": [
+                -1.1102230246251565e-16,
+                1.1102230246251565e-16
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.5265666666666666,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": 0.6762322116192848,
+              "mean_logSigma_class1": 1.3415655838463656
+            },
+            "alpha=1": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.5253888888888889,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": -0.16402930082276646,
+              "mean_logSigma_class1": 0.5872296324993386
+            }
+          }
+        }
+      },
+      "S2_asymetrie_loin_criticite": {
+        "reference_M_exacte": {
+          "auc_raw_logSigma": 1.0,
+          "auc_residual": 0.9994888888888889,
+          "delta_auc_incremental": 0.28145555555555546
+        },
+        "T=500": {
+          "fraction_colonnes_non_visitees_classe0": 0.0009895833333333334,
+          "fraction_colonnes_non_visitees_classe1": 0.0010416666666666667,
+          "par_alpha": {
+            "alpha=0.001": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 1.0,
+              "auc_covariates_only": 0.5552444444444444,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.44475555555555557,
+              "mean_logSigma_class0": 1.6515832204524092,
+              "mean_logSigma_class1": 1.8916712782621794
+            },
+            "alpha=0.01": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 1.0,
+              "auc_covariates_only": 0.5661888888888889,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.43381111111111115,
+              "mean_logSigma_class0": 1.1963647550026546,
+              "mean_logSigma_class1": 1.4374760888143554,
+              "ci95_auc_residual": [
+                0.9999999999999999,
+                1.0
+              ],
+              "ci95_delta_auc": [
+                0.3872755555555556,
+                0.4786005555555556
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 1.0,
+              "auc_covariates_only": 0.5828444444444445,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.4171555555555555,
+              "mean_logSigma_class0": 0.06754027764166567,
+              "mean_logSigma_class1": 0.31105936207299584
+            },
+            "alpha=1": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 1.0,
+              "auc_covariates_only": 0.5888111111111111,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.41118888888888894,
+              "mean_logSigma_class0": -2.6746355311615675,
+              "mean_logSigma_class1": -2.4251690951643194
+            }
+          }
+        },
+        "T=2000": {
+          "fraction_colonnes_non_visitees_classe0": 0.0,
+          "fraction_colonnes_non_visitees_classe1": 0.0,
+          "par_alpha": {
+            "alpha=0.001": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9966444444444444,
+              "auc_covariates_only": 0.7183444444444445,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.28165555555555555,
+              "mean_logSigma_class0": 1.33444793819026,
+              "mean_logSigma_class1": 1.8666818139213908
+            },
+            "alpha=0.01": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.997,
+              "auc_covariates_only": 0.7209777777777777,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.2790222222222223,
+              "mean_logSigma_class0": 0.9686808756492783,
+              "mean_logSigma_class1": 1.5001696469082637,
+              "ci95_auc_residual": [
+                0.9917652777777779,
+                0.9998555555555555
+              ],
+              "ci95_delta_auc": [
+                0.23751083333333345,
+                0.32208972222222215
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9993,
+              "auc_covariates_only": 0.7269444444444444,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.2730555555555556,
+              "mean_logSigma_class0": 0.2776995937074233,
+              "mean_logSigma_class1": 0.8076094181891987
+            },
+            "alpha=1": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9982222222222222,
+              "auc_covariates_only": 0.7155,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.2845,
+              "mean_logSigma_class0": -1.56615523787139,
+              "mean_logSigma_class1": -1.0395533717522685
+            }
+          }
+        },
+        "T=10000": {
+          "fraction_colonnes_non_visitees_classe0": 0.0,
+          "fraction_colonnes_non_visitees_classe1": 0.0,
+          "par_alpha": {
+            "alpha=0.001": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9971333333333333,
+              "auc_covariates_only": 0.7460222222222223,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.25397777777777775,
+              "mean_logSigma_class0": 0.6232072900286468,
+              "mean_logSigma_class1": 1.706408225989241
+            },
+            "alpha=0.01": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9973000000000001,
+              "auc_covariates_only": 0.7452555555555556,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.25474444444444444,
+              "mean_logSigma_class0": 0.3769128520925591,
+              "mean_logSigma_class1": 1.4339405596827437,
+              "ci95_auc_residual": [
+                0.9949666666666668,
+                0.9991672222222222
+              ],
+              "ci95_delta_auc": [
+                0.21642972222222215,
+                0.2939697222222222
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9975555555555555,
+              "auc_covariates_only": 0.745,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.255,
+              "mean_logSigma_class0": 0.01631806333406931,
+              "mean_logSigma_class1": 1.0282952694853997
+            },
+            "alpha=1": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9956,
+              "auc_covariates_only": 0.7530444444444444,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.2469555555555556,
+              "mean_logSigma_class0": -0.8024456038534414,
+              "mean_logSigma_class1": 0.13255644305110195
+            }
+          }
+        }
+      },
+      "S3_asymetrie_pres_criticite": {
+        "reference_M_exacte": {
+          "auc_raw_logSigma": 1.0,
+          "auc_residual": 0.9871444444444445,
+          "delta_auc_incremental": 0.2015555555555556
+        },
+        "T=500": {
+          "fraction_colonnes_non_visitees_classe0": 0.006927083333333334,
+          "fraction_colonnes_non_visitees_classe1": 0.004375,
+          "par_alpha": {
+            "alpha=0.001": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9917666666666667,
+              "auc_covariates_only": 0.7207555555555556,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.2792444444444444,
+              "mean_logSigma_class0": 1.5394545368946362,
+              "mean_logSigma_class1": 1.9747768547569535
+            },
+            "alpha=0.01": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9916666666666667,
+              "auc_covariates_only": 0.7150555555555556,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.28494444444444444,
+              "mean_logSigma_class0": 1.1043243814841435,
+              "mean_logSigma_class1": 1.5417811346532935,
+              "ci95_auc_residual": [
+                0.9824613888888888,
+                0.9989683333333333
+              ],
+              "ci95_delta_auc": [
+                0.2434808333333333,
+                0.32598944444444444
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9902333333333333,
+              "auc_covariates_only": 0.7241,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.27590000000000003,
+              "mean_logSigma_class0": 0.022384424954658564,
+              "mean_logSigma_class1": 0.4646096788038743
+            },
+            "alpha=1": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9904888888888889,
+              "auc_covariates_only": 0.7328,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.2672,
+              "mean_logSigma_class0": -2.598656324205937,
+              "mean_logSigma_class1": -2.144780491985191
+            }
+          }
+        },
+        "T=2000": {
+          "fraction_colonnes_non_visitees_classe0": 0.0,
+          "fraction_colonnes_non_visitees_classe1": 0.0,
+          "par_alpha": {
+            "alpha=0.001": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9836,
+              "auc_covariates_only": 0.7808666666666667,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.2191333333333333,
+              "mean_logSigma_class0": 1.3058089197384577,
+              "mean_logSigma_class1": 2.0493736917710255
+            },
+            "alpha=0.01": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9835333333333333,
+              "auc_covariates_only": 0.7849333333333333,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.21506666666666674,
+              "mean_logSigma_class0": 0.973424899192742,
+              "mean_logSigma_class1": 1.710288604068909,
+              "ci95_auc_residual": [
+                0.9708961111111111,
+                0.9942116666666666
+              ],
+              "ci95_delta_auc": [
+                0.18028555555555573,
+                0.2495208333333333
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9769222222222222,
+              "auc_covariates_only": 0.8189777777777778,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.1810222222222222,
+              "mean_logSigma_class0": 0.352951715678332,
+              "mean_logSigma_class1": 1.0765085116193973
+            },
+            "alpha=1": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9792888888888889,
+              "auc_covariates_only": 0.8084333333333334,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.19156666666666655,
+              "mean_logSigma_class0": -1.3230498909798527,
+              "mean_logSigma_class1": -0.6255106257901254
+            }
+          }
+        },
+        "T=10000": {
+          "fraction_colonnes_non_visitees_classe0": 0.0,
+          "fraction_colonnes_non_visitees_classe1": 0.0,
+          "par_alpha": {
+            "alpha=0.001": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9769666666666668,
+              "auc_covariates_only": 0.8228888888888889,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.1771111111111111,
+              "mean_logSigma_class0": 0.9326647268901748,
+              "mean_logSigma_class1": 2.11327093894179
+            },
+            "alpha=0.01": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.976011111111111,
+              "auc_covariates_only": 0.8251555555555556,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.17484444444444436,
+              "mean_logSigma_class0": 0.7096186719997013,
+              "mean_logSigma_class1": 1.847493574896392,
+              "ci95_auc_residual": [
+                0.9634897222222223,
+                0.9872111111111112
+              ],
+              "ci95_delta_auc": [
+                0.1431286111111111,
+                0.20818444444444434
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9746333333333334,
+              "auc_covariates_only": 0.8294555555555555,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.1705444444444445,
+              "mean_logSigma_class0": 0.3892507118061626,
+              "mean_logSigma_class1": 1.4561970844957937
+            },
+            "alpha=1": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.9738888888888888,
+              "auc_covariates_only": 0.8277444444444444,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.1722555555555556,
+              "mean_logSigma_class0": -0.339418162066729,
+              "mean_logSigma_class1": 0.6138098453413553
+            }
+          }
+        }
+      }
+    }
+  },
+  "volet_C2_coarse_graining": {
+    "T": 10000,
+    "alpha_principal": 0.01,
+    "partitions": {
+      "aleatoire": "permutation aléatoire des 64 micro-états, blocs équilibrés de taille N/K (propre à chaque matrice)",
+      "rang_pi": "micro-états triés par probabilité stationnaire décroissante, K blocs contigus de rangs"
+    },
+    "note": "le processus macro observé n'est en général plus markovien ; Sigma_macro est l'analogue discret calculé sur la matrice de transition macro estimée à un pas",
+    "scenarios": {
+      "S1_heterogeneite_pure": {
+        "reference_M_exacte": {
+          "auc_raw_logSigma": 1.0,
+          "auc_residual": 0.5190888888888889,
+          "delta_auc_incremental": 0.0
+        },
+        "K=8, aleatoire": {
+          "fraction_macro_colonnes_non_visitees": 0.0,
+          "par_alpha": {
+            "alpha=0.01": {
+              "auc_raw_logSigma": 0.9999666666666667,
+              "auc_residual": 0.6054888888888889,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": -3.394590975232045,
+              "mean_logSigma_class1": -1.719822101017753,
+              "ci95_auc_residual": [
+                0.5613844444444445,
+                0.6531216666666666
+              ],
+              "ci95_delta_auc": [
+                -1.1102230246251565e-16,
+                1.1102230246251565e-16
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 0.9999666666666667,
+              "auc_residual": 0.6053222222222223,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": -3.395763424137088,
+              "mean_logSigma_class1": -1.7211396317803231
+            }
+          }
+        },
+        "K=8, rang_pi": {
+          "fraction_macro_colonnes_non_visitees": 0.0,
+          "par_alpha": {
+            "alpha=0.01": {
+              "auc_raw_logSigma": 0.9965555555555555,
+              "auc_residual": 0.5465333333333333,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": -3.521881377304675,
+              "mean_logSigma_class1": -2.2313260208699957,
+              "ci95_auc_residual": [
+                0.5007438888888889,
+                0.5945258333333333
+              ],
+              "ci95_delta_auc": [
+                -1.1102230246251565e-16,
+                1.1102230246251565e-16
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 0.9965555555555555,
+              "auc_residual": 0.5463333333333333,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": -3.5230712620333042,
+              "mean_logSigma_class1": -2.232806898709424
+            }
+          }
+        },
+        "K=16, aleatoire": {
+          "fraction_macro_colonnes_non_visitees": 0.0,
+          "par_alpha": {
+            "alpha=0.01": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.5985,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": -1.7904398276538018,
+              "mean_logSigma_class1": -0.2683110808927465,
+              "ci95_auc_residual": [
+                0.5541688888888888,
+                0.6468338888888889
+              ],
+              "ci95_delta_auc": [
+                -1.1102230246251565e-16,
+                1.1102230246251565e-16
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.5783555555555555,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": -1.7954058463904239,
+              "mean_logSigma_class1": -0.2833941425055613
+            }
+          }
+        },
+        "K=16, rang_pi": {
+          "fraction_macro_colonnes_non_visitees": 0.0,
+          "par_alpha": {
+            "alpha=0.01": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.5871444444444445,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": -1.8769499533266367,
+              "mean_logSigma_class1": -0.5465037554716772,
+              "ci95_auc_residual": [
+                0.540596111111111,
+                0.6348469444444444
+              ],
+              "ci95_delta_auc": [
+                -1.1102230246251565e-16,
+                1.1102230246251565e-16
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 1.0,
+              "auc_residual": 0.5696444444444444,
+              "auc_covariates_only": 1.0,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.0,
+              "mean_logSigma_class0": -1.8819660102988982,
+              "mean_logSigma_class1": -0.5649945756203946
+            }
+          }
+        }
+      },
+      "S2_asymetrie_loin_criticite": {
+        "reference_M_exacte": {
+          "auc_raw_logSigma": 1.0,
+          "auc_residual": 0.9994888888888889,
+          "delta_auc_incremental": 0.28145555555555546
+        },
+        "K=8, aleatoire": {
+          "fraction_macro_colonnes_non_visitees": 0.0,
+          "par_alpha": {
+            "alpha=0.01": {
+              "auc_raw_logSigma": 0.9585444444444444,
+              "auc_residual": 0.9396666666666667,
+              "auc_covariates_only": 0.705011111111111,
+              "auc_covariates_plus_logSigma": 0.9850555555555556,
+              "delta_auc_incremental": 0.28004444444444454,
+              "mean_logSigma_class0": -3.951904129733413,
+              "mean_logSigma_class1": -3.1865521278032567,
+              "ci95_auc_residual": [
+                0.9209780555555556,
+                0.9568797222222222
+              ],
+              "ci95_delta_auc": [
+                0.23948416666666675,
+                0.3232452777777777
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 0.9585444444444444,
+              "auc_residual": 0.9396777777777777,
+              "auc_covariates_only": 0.7050333333333334,
+              "auc_covariates_plus_logSigma": 0.9850555555555556,
+              "delta_auc_incremental": 0.2800222222222222,
+              "mean_logSigma_class0": -3.9530769460784048,
+              "mean_logSigma_class1": -3.1877280617621704
+            }
+          }
+        },
+        "K=8, rang_pi": {
+          "fraction_macro_colonnes_non_visitees": 0.0,
+          "par_alpha": {
+            "alpha=0.01": {
+              "auc_raw_logSigma": 0.9337333333333334,
+              "auc_residual": 0.9274333333333332,
+              "auc_covariates_only": 0.7408777777777777,
+              "auc_covariates_plus_logSigma": 0.9803333333333334,
+              "delta_auc_incremental": 0.23945555555555564,
+              "mean_logSigma_class0": -4.03488200787693,
+              "mean_logSigma_class1": -3.336884959607528,
+              "ci95_auc_residual": [
+                0.9071102777777779,
+                0.9454608333333334
+              ],
+              "ci95_delta_auc": [
+                0.20020833333333335,
+                0.2805838888888889
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 0.9337222222222222,
+              "auc_residual": 0.9274111111111111,
+              "auc_covariates_only": 0.7408444444444445,
+              "auc_covariates_plus_logSigma": 0.9803222222222222,
+              "delta_auc_incremental": 0.23947777777777768,
+              "mean_logSigma_class0": -4.036081029850226,
+              "mean_logSigma_class1": -3.3380782099736446
+            }
+          }
+        },
+        "K=16, aleatoire": {
+          "fraction_macro_colonnes_non_visitees": 0.0,
+          "par_alpha": {
+            "alpha=0.01": {
+              "auc_raw_logSigma": 0.9999888888888889,
+              "auc_residual": 0.9959111111111111,
+              "auc_covariates_only": 0.7119222222222223,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.28807777777777765,
+              "mean_logSigma_class0": -2.3650856791800927,
+              "mean_logSigma_class1": -1.5817913297225084,
+              "ci95_auc_residual": [
+                0.9924663888888888,
+                0.9984344444444444
+              ],
+              "ci95_delta_auc": [
+                0.24840500000000001,
+                0.333593611111111
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 0.9999888888888889,
+              "auc_residual": 0.9959,
+              "auc_covariates_only": 0.7119111111111112,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.28808888888888884,
+              "mean_logSigma_class0": -2.3700134694151065,
+              "mean_logSigma_class1": -1.5868025830457657
+            }
+          }
+        },
+        "K=16, rang_pi": {
+          "fraction_macro_colonnes_non_visitees": 0.0,
+          "par_alpha": {
+            "alpha=0.01": {
+              "auc_raw_logSigma": 0.9999222222222222,
+              "auc_residual": 0.9943888888888889,
+              "auc_covariates_only": 0.7027333333333334,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.29726666666666657,
+              "mean_logSigma_class0": -2.442306550394318,
+              "mean_logSigma_class1": -1.66512053288317,
+              "ci95_auc_residual": [
+                0.9884000000000001,
+                0.9982
+              ],
+              "ci95_delta_auc": [
+                0.2539952777777777,
+                0.34260194444444436
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 0.9999222222222222,
+              "auc_residual": 0.9943444444444445,
+              "auc_covariates_only": 0.7030000000000001,
+              "auc_covariates_plus_logSigma": 1.0,
+              "delta_auc_incremental": 0.29699999999999993,
+              "mean_logSigma_class0": -2.4473352996290636,
+              "mean_logSigma_class1": -1.6701685125542796
+            }
+          }
+        }
+      },
+      "S3_asymetrie_pres_criticite": {
+        "reference_M_exacte": {
+          "auc_raw_logSigma": 1.0,
+          "auc_residual": 0.9871444444444445,
+          "delta_auc_incremental": 0.2015555555555556
+        },
+        "K=8, aleatoire": {
+          "fraction_macro_colonnes_non_visitees": 0.0,
+          "par_alpha": {
+            "alpha=0.01": {
+              "auc_raw_logSigma": 0.9322333333333332,
+              "auc_residual": 0.9131333333333334,
+              "auc_covariates_only": 0.754,
+              "auc_covariates_plus_logSigma": 0.9714555555555555,
+              "delta_auc_incremental": 0.2174555555555555,
+              "mean_logSigma_class0": -2.8087825183038446,
+              "mean_logSigma_class1": -2.093845356537399,
+              "ci95_auc_residual": [
+                0.8878405555555555,
+                0.9355252777777778
+              ],
+              "ci95_delta_auc": [
+                0.18318249999999986,
+                0.25795861111111096
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 0.9322333333333335,
+              "auc_residual": 0.9131222222222223,
+              "auc_covariates_only": 0.7539777777777779,
+              "auc_covariates_plus_logSigma": 0.9714555555555555,
+              "delta_auc_incremental": 0.21747777777777766,
+              "mean_logSigma_class0": -2.810038766439493,
+              "mean_logSigma_class1": -2.095079264518089
+            }
+          }
+        },
+        "K=8, rang_pi": {
+          "fraction_macro_colonnes_non_visitees": 0.0,
+          "par_alpha": {
+            "alpha=0.01": {
+              "auc_raw_logSigma": 0.8822444444444445,
+              "auc_residual": 0.8385333333333334,
+              "auc_covariates_only": 0.8118444444444445,
+              "auc_covariates_plus_logSigma": 0.9637,
+              "delta_auc_incremental": 0.15185555555555552,
+              "mean_logSigma_class0": -3.0779151499045527,
+              "mean_logSigma_class1": -2.483718015610509,
+              "ci95_auc_residual": [
+                0.8043888888888889,
+                0.8676677777777778
+              ],
+              "ci95_delta_auc": [
+                0.12183416666666665,
+                0.1812019444444446
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 0.8822333333333333,
+              "auc_residual": 0.8385222222222222,
+              "auc_covariates_only": 0.8118444444444445,
+              "auc_covariates_plus_logSigma": 0.9636888888888889,
+              "delta_auc_incremental": 0.15184444444444445,
+              "mean_logSigma_class0": -3.0792659611428874,
+              "mean_logSigma_class1": -2.4850210155794676
+            }
+          }
+        },
+        "K=16, aleatoire": {
+          "fraction_macro_colonnes_non_visitees": 0.0,
+          "par_alpha": {
+            "alpha=0.01": {
+              "auc_raw_logSigma": 0.9995,
+              "auc_residual": 0.9785222222222221,
+              "auc_covariates_only": 0.7319777777777778,
+              "auc_covariates_plus_logSigma": 0.9998444444444444,
+              "delta_auc_incremental": 0.2678666666666666,
+              "mean_logSigma_class0": -1.3208264803650849,
+              "mean_logSigma_class1": -0.5723981702167774,
+              "ci95_auc_residual": [
+                0.9670086111111111,
+                0.9891691666666667
+              ],
+              "ci95_delta_auc": [
+                0.22856500000000002,
+                0.30821194444444444
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 0.9995,
+              "auc_residual": 0.9777666666666667,
+              "auc_covariates_only": 0.733488888888889,
+              "auc_covariates_plus_logSigma": 0.9999,
+              "delta_auc_incremental": 0.26641111111111104,
+              "mean_logSigma_class0": -1.3275927226697517,
+              "mean_logSigma_class1": -0.5798955829717609
+            }
+          }
+        },
+        "K=16, rang_pi": {
+          "fraction_macro_colonnes_non_visitees": 0.0,
+          "par_alpha": {
+            "alpha=0.01": {
+              "auc_raw_logSigma": 0.9962666666666666,
+              "auc_residual": 0.9564333333333334,
+              "auc_covariates_only": 0.7992555555555555,
+              "auc_covariates_plus_logSigma": 0.9990666666666667,
+              "delta_auc_incremental": 0.19981111111111116,
+              "mean_logSigma_class0": -1.4584454088959975,
+              "mean_logSigma_class1": -0.7914805130793824,
+              "ci95_auc_residual": [
+                0.9377525000000001,
+                0.9721677777777779
+              ],
+              "ci95_delta_auc": [
+                0.1654433333333334,
+                0.23448416666666677
+              ]
+            },
+            "alpha=0.1": {
+              "auc_raw_logSigma": 0.9963666666666666,
+              "auc_residual": 0.9577333333333334,
+              "auc_covariates_only": 0.8015444444444444,
+              "auc_covariates_plus_logSigma": 0.9992555555555556,
+              "delta_auc_incremental": 0.19771111111111117,
+              "mean_logSigma_class0": -1.4664227600058002,
+              "mean_logSigma_class1": -0.7998456854832724
+            }
+          }
+        }
+      }
+    }
+  },
+  "runtime_seconds": 263.68
+}

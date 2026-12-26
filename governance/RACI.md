@@ -2,7 +2,7 @@
 
 Légende : **R** = Responsible (exécute) · **A** = Accountable (arbitre final / valide) · **C** = Consulted (contre-lecture / avis / proposition) · **I** = Informed (informé)
 
-| Activité | Fabien (Sponsor) | Singularity (Lead Veille) | Architect (Tech & Web) | Curiosity (Auditeur) | Expérimentateur (R&D) | Muse (Acid) | Thelgaar (ChatGPT) | Bot ChatGPT | Agent Gemini |
+| Activité | Fabien (Sponsor) | Singularity (Lead Veille) | Architect (Tech & Web) | Curiosity (Auditeur) | Expérimentateur (R&D) — Guacamole (Expérimentateur) | Muse (Acid) | Thelgaar (ChatGPT) | Bot ChatGPT | Agent Gemini |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Veille hebdomadaire & sources primaires (`D-`, `J-`) | I | **R / A** | I | C | I | C | C | C | C |
 | Corrélations transversales (`C-`) | I | **R / A** | I | C | C | C | C | C | C |

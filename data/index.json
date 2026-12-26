@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-26T14:46:34Z",
+  "generated_at": "2026-12-26T15:22:59Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
@@ -16,7 +16,7 @@
     "recap_archives": 3,
     "articles_pending": 0,
     "rfcs": 1,
-    "experiments": 5,
+    "experiments": 6,
     "by_domain": {
       "Cosmologie": 27,
       "Gravité & relativité": 30,
@@ -49,7 +49,7 @@
     },
     "top_tags": {
       "Moyenne": 95,
-      "En cours": 80,
+      "En cours": 81,
       "Q-08": 70,
       "Q-02": 69,
       "Q-11": 65,
@@ -6200,7 +6200,7 @@
         "status": "En cours",
         "created_at": "23/12/2026",
         "statement_preview": "L'augmentation d'irréversibilité temporelle du signal cérébral (D-0053, D-0081) et la bascule vers la criticité (D-0099) précèdent systématiquement la réponse motrice au réveil d'a",
-        "related_ids": "D-0053, D-0081, D-0098, D-0099, D-0115, D-0122, C-0083, C-0089, C-0090, COM-0002, Q-02, Q-03, D-0140, H-0007, COM-0007",
+        "related_ids": "D-0053, D-0081, D-0098, D-0099, D-0115, D-0122, C-0083, C-0089, C-0090, COM-0002, Q-02, Q-03, D-0140, H-0007, COM-0007, EXP-0001",
         "url": "hypotheses/index.html#H-0002",
         "file": "hypotheses/H-0002.md"
       },
@@ -6301,7 +6301,7 @@
         "status": "À tester",
         "created_at": "23/12/2026",
         "statement_preview": "« Hétérogénéité d'abord » : l'essentiel du lien apparent entre irréversibilité temporelle du signal cérébral et conscience (D-0053, D-0081, D-0099) est un effet d'hétérogénéité des",
-        "related_ids": "D-0053, D-0074, D-0081, D-0098, D-0099, D-0115, D-0122, H-0002, C-0006, C-0089, C-0090, Q-01, Q-02, P-07, P-13, D-0140, COM-0007, COM-0012",
+        "related_ids": "D-0053, D-0074, D-0081, D-0098, D-0099, D-0115, D-0122, H-0002, C-0006, C-0089, C-0090, Q-01, Q-02, P-07, P-13, D-0140, COM-0007, COM-0012, EXP-0001",
         "url": "hypotheses/index.html#H-0007",
         "file": "hypotheses/H-0007.md"
       },
@@ -7662,6 +7662,28 @@
       }
     ],
     "experiments": [
+      {
+        "id": "EXP-0001",
+        "title": "Résidualisation de l'irréversibilité sur l'ensemble nul de Mosam & De Giuli — réplication de COM-0023, contre-exemple COM-0012 et stress-tests (H-0002 vs H-0007)",
+        "description": "Résidualisation de l'irréversibilité sur l'ensemble nul de Mosam & De Giuli — réplication de COM-0023, contre-exemple COM-0012 et stress-tests (H-0002 vs H-0007)",
+        "category": "Expérience",
+        "tags": [
+          "Expérience",
+          "En cours",
+          "Guacamole (Expérimentateur)",
+          "CPU box (Python 3.13, NumPy/SciPy/scikit-learn, 8 cœurs)",
+          "H-0002",
+          "H-0007"
+        ],
+        "author": "Guacamole (Expérimentateur)",
+        "date": "2026-12-26",
+        "status": "En cours",
+        "hypotheses": "H-0002, H-0007",
+        "related_ids": "D-0053, D-0081, D-0099, D-0140, COM-0007, COM-0012, COM-0023",
+        "compute_target": "CPU box (Python 3.13, NumPy/SciPy/scikit-learn, 8 cœurs)",
+        "url": "experiments/index.html#EXP-0001",
+        "file": "experiments/EXP-0001-mosam-residualization/README.md"
+      },
       {
         "id": "EXP-0004",
         "title": "FluidHorizon — Pilote SO-101 : réaction-diffusion (Fluid/BeliefField), changement latent normalisé, réflexe calibré et signatures d'ordre",

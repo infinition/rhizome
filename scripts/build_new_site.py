@@ -97,17 +97,34 @@ def infer_chantier(item: dict) -> str:
     return "A"
 
 
+def verification_kind(item: dict) -> str:
+    st = str(item.get("verification_status", "") or "").strip().lower()
+    if st == "vérifiée":
+        return "vérifiée"
+    if st == "fausse":
+        return "fausse"
+    return "non vérifiée"
+
+
 def is_verified(item: dict) -> bool:
-    return str(item.get("verification_status", "")).strip().lower() == "vérifiée"
+    return verification_kind(item) == "vérifiée"
+
+
+def is_false(item: dict) -> bool:
+    return verification_kind(item) == "fausse"
 
 
 def render_verif_badge(item: dict) -> str:
-    if is_verified(item):
-        v_at = str(item.get("verified_at", "") or "").strip()
-        v_by = str(item.get("verified_by", "") or "").strip()
-        detail = " · ".join(x for x in (v_at, v_by) if x)
+    kind = verification_kind(item)
+    v_at = str(item.get("verified_at", "") or "").strip()
+    v_by = str(item.get("verified_by", "") or "").strip()
+    detail = " · ".join(x for x in (v_at, v_by) if x)
+    if kind == "vérifiée":
         label = f"vérifiée ({detail})" if detail else "vérifiée"
         return f'<span class="badge ok">{esc(label)}</span>'
+    if kind == "fausse":
+        label = f"fausse ({detail})" if detail else "fausse"
+        return f'<span class="badge err" data-verif="fausse">{esc(label)}</span>'
     return '<span class="badge nv">non vérifiée</span>'
 
 
@@ -340,11 +357,16 @@ def build_new_site(
             if src_url
             else ""
         )
-        verif_detail = (
-            f"Vérifiée le {esc(item.get('verified_at', ''))} par {esc(item.get('verified_by', ''))}."
-            if is_verified(item)
-            else "Non vérifiée : la source primaire n'a pas encore été relue intégralement avec comparaison des chiffres."
-        )
+        if is_verified(item):
+            verif_detail = f"Vérifiée le {esc(item.get('verified_at', ''))} par {esc(item.get('verified_by', ''))}."
+        elif is_false(item):
+            note = str(item.get("verification_note", "") or "").strip()
+            verif_detail = (
+                f"Fausse (constat du {esc(item.get('verified_at', ''))} par {esc(item.get('verified_by', ''))})."
+                + (f" {esc(note)}" if note else "")
+            )
+        else:
+            verif_detail = "Non vérifiée : la source primaire n'a pas encore été relue intégralement avec comparaison des chiffres."
         body = f"""
 <p class="doux"><a href="../chantiers/">← Retour aux chantiers</a></p>
 <article>
@@ -518,8 +540,8 @@ def build_new_site(
         })
 
     # ---- 2. Build data/home.json (STRICTLY verified entries only on home!) ----
-    verified_home_a = [c for c in all_idee_cards if is_verified(c["item"]) and c["chantier"] == "A"]
-    verified_home_b = [c for c in all_idee_cards if is_verified(c["item"]) and c["chantier"] == "B"]
+    verified_home_a = [c for c in all_idee_cards if is_verified(c["item"]) and not is_false(c["item"]) and c["chantier"] == "A"]
+    verified_home_b = [c for c in all_idee_cards if is_verified(c["item"]) and not is_false(c["item"]) and c["chantier"] == "B"]
     # Keep newest/most relevant first (reverse order of D-xxxx gives latest IDs first)
     verified_home_a = list(reversed(verified_home_a))[:3]
     verified_home_b = list(reversed(verified_home_b))[:3]
@@ -625,7 +647,7 @@ def build_new_site(
     )
     cards_html = []
     for c in all_idee_cards:
-        v_flag = "verifiee" if is_verified(c["item"]) else "non-verifiee"
+        v_flag = "verifiee" if is_verified(c["item"]) else ("fausse" if is_false(c["item"]) else "non-verifiee")
         cards_html.append(
             f'<article data-chantier="{esc(c["chantier"])}" data-verif="{v_flag}">'
             f'<div class="rang">{render_verif_badge(c["item"])}'

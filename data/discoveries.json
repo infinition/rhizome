@@ -249,7 +249,9 @@
     "related_ids": "D-0015, D-0016, D-0017",
     "added_date": "23/10/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0015",
@@ -411,7 +413,9 @@
     "related_ids": "D-0009",
     "added_date": "23/10/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0024",
@@ -593,7 +597,9 @@
     "related_ids": "D-0026, D-0017",
     "added_date": "23/10/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0034",
@@ -901,7 +907,9 @@
     "related_ids": "D-0051, D-0053, D-0137, D-0138",
     "added_date": "23/10/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0051",
@@ -1029,7 +1037,10 @@
     "related_ids": "D-0054, D-0030",
     "added_date": "23/10/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "fausse",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity",
+    "verification_note": "Contresens direct avec la source primaire (Kerskens & López Pérez, 2022) : les auteurs empruntent le protocole à la gravité quantique mais postulent des fonctions cérébrales non classiques liées à la conscience comme médiateur, pas la gravité quantique."
   },
   {
     "id": "D-0058",
@@ -1047,7 +1058,9 @@
     "related_ids": "D-0050, D-0048, D-0137, D-0138, D-0139",
     "added_date": "23/10/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0059",
@@ -1407,7 +1420,9 @@
     "related_ids": "D-0043, D-0071, D-0035, D-0031",
     "added_date": "30/11/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0079",
@@ -1481,7 +1496,9 @@
     "related_ids": "D-0048, D-0071, D-0058",
     "added_date": "30/11/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0083",
@@ -1715,7 +1732,9 @@
     "related_ids": "D-0049, D-0094, D-0045",
     "added_date": "14/12/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0096",
@@ -1733,7 +1752,9 @@
     "related_ids": "D-0022, D-0070",
     "added_date": "14/12/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0097",
@@ -1989,7 +2010,9 @@
     "related_ids": "D-0083, D-0106, D-0111",
     "added_date": "21/12/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0111",
@@ -2337,7 +2360,9 @@
     "related_ids": "H-0010, D-0127, D-0128",
     "added_date": "23/12/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0130",

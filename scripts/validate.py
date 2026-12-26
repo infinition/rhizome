@@ -404,9 +404,22 @@ def main():
                 for it in json_data.get(col_name, []):
                     if str(it.get("verification_status", "")).strip().lower() == "vérifiée":
                         verified_slugs.add(f"idees/{it['id'].lower()}.html")
+            false_slugs = set()
+            for col_name in ("discoveries", "correlations", "hypotheses", "reviews", "questions", "phenomena", "journal"):
+                for it in json_data.get(col_name, []):
+                    if str(it.get("verification_status", "")).strip().lower() == "fausse":
+                        false_slugs.add(f"idees/{it['id'].lower()}.html")
+                        false_slugs.add(str(it["id"]).lower())
             for entry in home_obj.get("semaine", []):
-                if entry.get("url") not in verified_slugs:
+                url = str(entry.get("url") or "")
+                if url not in verified_slugs:
                     errors.append(f"data/home.json semaine entry is not verified: {entry.get('url')!r}")
+                if url in false_slugs or any(slug and slug in url.lower() for slug in false_slugs):
+                    errors.append(f"data/home.json semaine entry is marked fausse and must be excluded: {entry.get('url')!r}")
+            home_blob = json.dumps(home_obj, ensure_ascii=False).lower()
+            for slug in sorted(false_slugs):
+                if slug.startswith("idees/") and slug in home_blob:
+                    errors.append(f"data/home.json contains a fausse entry: {slug}")
         except Exception as exc:
             errors.append(f"Failed to validate data/home.json: {exc}")
 

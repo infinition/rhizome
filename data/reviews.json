@@ -29,7 +29,9 @@
     "response": "Relecture intégrée : D-0115 recadrée explicitement comme modélisation purement in silico (N = 34, aucun patient stimulé, liens neurorécepteurs exploratoires) et confiance de C-0083 abaissée de Élevée à Moyenne (distinction modèle simulé vs validation clinique, D-0099 restant prépublication). Intégré au suivi de H-0002.",
     "produced_ids": "D-0115, C-0083, H-0002",
     "decision_date": "23/12/2026",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "COM-0003",
@@ -189,7 +191,9 @@
     "response": "Appliqué. Contre-exemple markovien exact vérifié par recalcul : chaîne à trois états en anneau, A : H = 1,585 bit/pas, R = 0, événements = 0,667 ; B : H = 0,161, R = 6,416, événements = 0,99 ; C : H = 0,161, R = 0, événements = 0,02. Surprise statistique, irréversibilité et densité d'événements sont donc dissociables et doivent être des prédicteurs séparés : noté dans H-0007. H-0012 : rapports ordinaux de durée à modéliser séparément d'un classifieur de présence de rêve ; audit de la couverture des labels NEMAR nm001100 inscrit au suivi. Le calcul est un contre-exemple théorique, pas un modèle de conscience.",
     "produced_ids": "H-0007, H-0012",
     "decision_date": "23/12/2026",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "COM-0013",

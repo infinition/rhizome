@@ -61,15 +61,36 @@ def safe_url(url: str) -> str:
     return ""
 
 
-def render_verification_badge(item: dict) -> str:
+def verification_kind(item: dict) -> str:
     st = str(item.get("verification_status", "") or "").strip().lower()
     if st == "vérifiée":
-        v_at = str(item.get("verified_at", "") or "").strip()
-        v_by = str(item.get("verified_by", "") or "").strip()
-        detail = " · ".join(x for x in (v_at, v_by) if x)
+        return "vérifiée"
+    if st == "fausse":
+        return "fausse"
+    return "non vérifiée"
+
+
+def render_verification_badge(item: dict) -> str:
+    kind = verification_kind(item)
+    v_at = str(item.get("verified_at", "") or "").strip()
+    v_by = str(item.get("verified_by", "") or "").strip()
+    detail = " · ".join(x for x in (v_at, v_by) if x)
+    if kind == "vérifiée":
         label = f"✓ vérifiée ({detail})" if detail else "✓ vérifiée"
         return f'<span class="badge good" data-verif="vérifiée">{esc(label)}</span>'
+    if kind == "fausse":
+        label = f"fausse ({detail})" if detail else "fausse"
+        return f'<span class="badge bad" data-verif="fausse">{esc(label)}</span>'
     return '<span class="badge warn" data-verif="non vérifiée">non vérifiée</span>'
+
+
+def render_verification_note(item: dict) -> str:
+    if verification_kind(item) != "fausse":
+        return ""
+    note = str(item.get("verification_note", "") or "").strip()
+    if not note:
+        return ""
+    return f'<p class="verif-note"><strong>Note de vérification :</strong> {esc(note)}</p>'
 
 
 def norm_search(s: str) -> str:
@@ -958,6 +979,7 @@ def main():
           </div>
           <h3>{esc(d.get('title',''))}</h3>
           <p>{linkify_urls_and_ids(d.get('summary', ''), valid_ids, "../")}</p>
+          {render_verification_note(d)}
           {f'<div class="kv"><strong>Questions :</strong> {q_html}</div>' if q_html else ''}
           {f'<div class="kv"><strong>Phénomènes :</strong> {p_html}</div>' if p_html else ''}
           {f'<div class="kv"><strong>Liens associés :</strong> {rel_html}</div>' if rel_html else ''}

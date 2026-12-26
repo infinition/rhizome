@@ -2,12 +2,12 @@
   "maj": "2026-12-27",
   "semaine": [
     {
-      "titre": "Lien Analogie : Valeurs faibles et post-sélection : comme le « temps négatif » des photons transmis,…",
+      "titre": "Lien Analogie : Séparation d'échelles : relie une dynamique dopaminergique phasique sub-seco…",
       "chantier": "A",
-      "resume": "Valeurs faibles et post-sélection : comme le « temps négatif » des photons transmis (D-0042), la « gravité répulsive effective » d'une masse superposée (D-0114) repose sur une post-sélection conditio…",
-      "confiance": "Confiance Moyenne · vérifiée le 2026-12-27 (Curiosity)",
+      "resume": "Séparation d'échelles (COM-0009) : D-0131 relie une dynamique dopaminergique phasique sub-seconde (625–670 ms) au biais de durée et un niveau tonique multi-minute à la précision ; D-0090 décrit des a…",
+      "confiance": "Confiance Faible · vérifiée le 2026-12-27 (Curiosity)",
       "tombe_si": "Invalidation d'un des deux mécanismes comparés ou absence de portée au-delà de l'analogie formelle.",
-      "url": "idees/c-0088.html"
+      "url": "idees/c-0118.html"
     },
     {
       "titre": "Le J-space des entités (Entity J-Space) serait une interface de sortie, pas un code partagé indépendant du consommateur (O'Neill & Reid)",
@@ -18,12 +18,12 @@
       "url": "idees/d-0139.html"
     },
     {
-      "titre": "Criticité et irréversibilité enchevêtrées dans des dynamiques markoviennes aléatoires (Mosam & De Giuli)",
+      "titre": "Lien Complète : établit l'existence d'états contextuels non distillables (magie liée). montre qu…",
       "chantier": "A",
-      "resume": "Publié dans Phys. Rev. E 114, 014315 (2026). Ensemble de modèles de Markov aléatoires à temps discret et deux paramètres : l'hétérogénéité ε et l'asymétrie γ (corrélations entre taux de transition al…",
-      "confiance": "3 – Publié (une étude) · vérifiée le 2026-12-27 (Curiosity)",
-      "tombe_si": "Réplication négative indépendante ou réfutation des hypothèses du modèle publié.",
-      "url": "idees/d-0140.html"
+      "resume": "D-0141 établit l'existence d'états contextuels non distillables (magie liée). D-0142 montre qu'avec des ancillas non contextuelles considérées comme gratuites, la contextualité devient suffisante et…",
+      "confiance": "Confiance Élevée · vérifiée le 2026-12-27 (Curiosity)",
+      "tombe_si": "Invalidation d'un des deux mécanismes comparés ou absence de portée au-delà de l'analogie formelle.",
+      "url": "idees/c-0116.html"
     },
     {
       "titre": "Un modèle de langage peut-il perdre son espace de travail global sans changer de comportement ? (Zhang, Wang & Sheng)",
@@ -34,12 +34,20 @@
       "url": "idees/d-0138.html"
     },
     {
-      "titre": "Définition dynamique de l'observateur quantique : algèbre de connaissance commutative et faits relatifs (Laurens Walleghem)",
+      "titre": "Lien Analogie : Dopamine sub-seconde et tonique > minutes dissocie biais de durée et précision; ondes cortica…",
       "chantier": "A",
-      "resume": "Laurens Walleghem (arXiv:2612.24174) formalise un observateur quantique à partir d'algèbres de systèmes finis : pouvoir lire des faits dans sa mémoire tout en les conservant impose une algèbre de con…",
+      "resume": "Dopamine sub-seconde et tonique > minutes dissocie biais de durée et précision ; ondes corticales multi-secondes portent une autre échelle temporelle. Études et populations différentes, aucune identi…",
+      "confiance": "Confiance Faible · vérifiée le 2026-12-27 (Curiosity)",
+      "tombe_si": "Invalidation d'un des deux mécanismes comparés ou absence de portée au-delà de l'analogie formelle.",
+      "url": "idees/c-0103.html"
+    },
+    {
+      "titre": "CPG hiérarchiques : commande robotique transférable entre morphologies symétriques",
+      "chantier": "B",
+      "resume": "Godin-Dubois, Kononova & Yaman : oscillateurs bas niveau, commande intermédiaire αβ-CPG et politique haute niveau liée à la tâche. Tests sur morphologies évoluées, Ant, Go1 ; jeu de passes avec un hu…",
       "confiance": "2 – Prépublication · vérifiée le 2026-12-27 (Curiosity)",
       "tombe_si": "Réplication négative indépendante ou réfutation des hypothèses du modèle publié.",
-      "url": "idees/d-0120.html"
+      "url": "idees/d-0129.html"
     }
   ],
   "tests": [

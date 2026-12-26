@@ -1,14 +1,14 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-26T15:22:59Z",
+  "generated_at": "2026-12-26T21:44:23Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
     "discoveries": 145,
     "correlations": 133,
-    "hypotheses": 20,
-    "reviews": 24,
-    "open_reviews": 6,
+    "hypotheses": 21,
+    "reviews": 25,
+    "open_reviews": 7,
     "questions": 14,
     "phenomena": 16,
     "journal": 9,
@@ -41,7 +41,7 @@
       "2 – Prépublication": 43
     },
     "hypotheses_by_status": {
-      "À tester": 11,
+      "À tester": 12,
       "En cours": 5,
       "Étayée": 2,
       "Écartée dans le cadre testé": 1,
@@ -83,8 +83,8 @@
   "next_ids": {
     "discovery": "D-0146",
     "correlation": "C-0134",
-    "hypothesis": "H-0021",
-    "review": "COM-0025",
+    "hypothesis": "H-0022",
+    "review": "COM-0026",
     "journal": "J-0010",
     "question": "Q-15",
     "phenomenon": "P-17",
@@ -6552,6 +6552,23 @@
         "related_ids": "H-0008, H-0010, H-0017, H-0018, H-0019, EXP-0004, EXP-0006, EXP-0007, COM-0024, C-0130, D-0143, D-0144, D-0145",
         "url": "hypotheses/index.html#H-0020",
         "file": "hypotheses/H-0020.md"
+      },
+      {
+        "id": "H-0021",
+        "title": "Dans les bancs de Rhizome, l'information discriminante n'est pas portée par les quantités scalaires totales (production…",
+        "description": "Dans les bancs de Rhizome, l'information discriminante n'est pas portée par les quantités scalaires totales (production d'entropie Σ, violation FDT totale, part directionnelle ρ_brk, magnitude du changement, magie M2 se…",
+        "category": "Hypothèse",
+        "tags": [
+          "À tester",
+          "Muse"
+        ],
+        "author": "Muse",
+        "status": "À tester",
+        "created_at": "26/12/2026",
+        "statement_preview": "Dans les bancs de Rhizome, l'information discriminante n'est pas portée par\nles quantités scalaires totales (production d'entropie Σ, violation FDT\ntotale, part directionnelle ρ_br",
+        "related_ids": "H-0007, H-0008, H-0009, H-0019, H-0020, D-0053, D-0102, D-0120, D-0140, D-0145, EXP-0007, EXP-0008, EXP-0009, COM-0025",
+        "url": "hypotheses/index.html#H-0021",
+        "file": "hypotheses/H-0021.md"
       }
     ],
     "reviews": [
@@ -7034,6 +7051,26 @@
         "status": "Partiellement accepté",
         "url": "governance/index.html#COM-0024",
         "file": "reviews/COM-0024.md"
+      },
+      {
+        "id": "COM-0025",
+        "title": "1. Créer les fiches D-xxxx pour les prépublications primaires ci-dessous (Layton & Panella, Monti et al., Gadge & Jha,…",
+        "description": "# COM-0025 — Revue par Muse : passe multi-domaine du 26/12 (seconde passe) Demandée par Fabien le 26/12/2026 : recherche scientifique multi-domaine pour « chopper le truc qui changera tout » sur les corrélations et brea…",
+        "category": "Revue",
+        "tags": [
+          "Nouveau",
+          "Haute",
+          "Muse",
+          "Passe multi-domaine — corrélations nouvelles, breakthroughs candidats, test computationnel exécuté"
+        ],
+        "date": "26/12/2026",
+        "author": "Muse",
+        "review_type": "Passe multi-domaine — corrélations nouvelles, breakthroughs candidats, test computationnel exécuté",
+        "target_ids": "D-0030, D-0079, D-0049, D-0029, D-0052, D-0102, D-0138, D-0140, D-0145, H-0007, H-0008, H-0009, H-0020, EXP-0007, EXP-0009, COM-0018, COM-0023, COM-0024",
+        "priority": "Haute",
+        "status": "Nouveau",
+        "url": "governance/index.html#COM-0025",
+        "file": "reviews/COM-0025.md"
       }
     ],
     "questions": [

@@ -537,7 +537,9 @@
     "related_ids": "D-0029, D-0032",
     "added_date": "23/10/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0031",
@@ -753,7 +755,9 @@
     "related_ids": "D-0043, D-0039",
     "added_date": "23/10/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0043",
@@ -933,7 +937,9 @@
     "related_ids": "D-0050, D-0058",
     "added_date": "23/10/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0053",
@@ -1455,7 +1461,9 @@
     "related_ids": "D-0050, D-0053, D-0074",
     "added_date": "30/11/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0082",
@@ -1779,7 +1787,9 @@
     "related_ids": "D-0081, D-0053, D-0140",
     "added_date": "14/12/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0100",
@@ -1833,7 +1843,9 @@
     "related_ids": "D-0034, D-0033, D-0089, D-0141, D-0142, H-0009",
     "added_date": "14/12/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0103",
@@ -2049,7 +2061,9 @@
     "related_ids": "D-0042, D-0094, D-0095",
     "added_date": "21/12/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0115",
@@ -2103,7 +2117,9 @@
     "related_ids": "D-0039, D-0104",
     "added_date": "21/12/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0118",
@@ -2157,7 +2173,9 @@
     "related_ids": "D-0070",
     "added_date": "23/12/2026",
     "origin": "Recherche hebdo",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0121",
@@ -2479,7 +2497,9 @@
     "added_date": "23/12/2026",
     "origin": "Recherche hebdo",
     "summary": "Prépublication testant la testabilité des jugements d'« espace de travail » dans les LLM, en réponse à l'argument de Hoel (2025). Principe : une théorie testable doit pouvoir détecter une modification interne qui ne change pas le comportement (rapports). Les auteurs considèrent comme préservant le comportement toute modification qui le change au plus autant qu'une quantification 4 bits. Sur 36 modèles ouverts, seuls 3 présentent assez de signes de Claude pour être qualifiés d'espace de travail : des modèles Gemma de base. Sur 11 modèles modifiés, aucune modification préservant le comportement ne fait basculer le verdict d'espace de travail (des modifications plus fortes le peuvent) ; dans les 10 modèles ayant subi des modifications préservant le comportement, les scores varient néanmoins au-delà de l'erreur de mesure, ce que la testabilité exige. Résultat de sondes internes sur modèles ouverts ; aucune conclusion sur une expérience subjective. Ajout suite à COM-0006 (Muse).",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0139",
@@ -2515,7 +2535,9 @@
     "added_date": "23/12/2026",
     "origin": "Recherche hebdo",
     "summary": "Publié dans Phys. Rev. E 114, 014315 (2026). Ensemble de modèles de Markov aléatoires à temps discret et deux paramètres : l'hétérogénéité ε et l'asymétrie γ (corrélations entre taux de transition aller et retour). Les auteurs identifient un lieu critique ε_c(γ, N) où les temps de relaxation divergent, et montrent que production d'entropie, information prédictive et dynamique de relaxation dépendent fortement de l'hétérogénéité mais faiblement de l'asymétrie, sauf près de la limite symétrique. Par inférence de maximum de vraisemblance, les données fMRI et EEG humaines se placent près de ce lieu critique et dans une région similaire du plan ε–γ ; la variabilité empirique dépasse toutefois nettement celle de l'ensemble, signe d'une structure propre à chaque sujet. Modèle nul : il ne mesure pas l'anesthésie ni les rapports d'expérience, mais montre que criticité et mesures hors équilibre peuvent être deux lectures d'un même paramètre d'hétérogénéité. Ajout suite à COM-0007 (Muse).",
-    "verification_status": "non vérifiée"
+    "verification_status": "vérifiée",
+    "verified_at": "2026-12-27",
+    "verified_by": "Curiosity"
   },
   {
     "id": "D-0141",

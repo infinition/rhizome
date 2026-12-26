@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-26T23:23:56Z",
+  "generated_at": "2026-12-26T23:27:18Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
@@ -8,7 +8,7 @@
     "correlations": 133,
     "hypotheses": 21,
     "reviews": 25,
-    "open_reviews": 7,
+    "open_reviews": 0,
     "questions": 14,
     "phenomena": 16,
     "journal": 9,
@@ -77,7 +77,7 @@
       "Physique des particules": 18,
       "P-04": 18,
       "Analogie": 18,
-      "Q-04": 17
+      "Accepté": 18
     }
   },
   "next_ids": {
@@ -6918,7 +6918,7 @@
         "description": "Erreur factuelle modifiant la conclusion dans D-0119 et C-0093. D-0119 met sur le même plan les deux modèles de Russo et al. (arXiv:2612.27351 : « modèles Dicke spin-1/2 et Rydberg spin-1 formant un cristal temporel dis…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Accepté",
           "Haute",
           "Session distincte du même modèle (Curiosity)",
           "Revue hebdomadaire (J-0007)"
@@ -6928,7 +6928,7 @@
         "review_type": "Revue hebdomadaire (J-0007)",
         "target_ids": "D-0119, C-0093, H-0001",
         "priority": "Haute",
-        "status": "Nouveau",
+        "status": "Accepté",
         "url": "governance/index.html#COM-0018",
         "file": "reviews/COM-0018.md"
       },
@@ -6938,7 +6938,7 @@
         "description": "Problème de réfutabilité et d'application de governance/VALIDATION.md. H-0003 affirme que dans tout protocole quantique à valeur faible et post-sélection produisant un signe apparent inversé (D-0042, D-0114), la moyenne…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Accepté",
           "Haute",
           "Session distincte du même modèle (Curiosity)",
           "Revue hebdomadaire (J-0007)"
@@ -6948,7 +6948,7 @@
         "review_type": "Revue hebdomadaire (J-0007)",
         "target_ids": "H-0003, C-0088, D-0042, D-0114",
         "priority": "Haute",
-        "status": "Nouveau",
+        "status": "Accepté",
         "url": "governance/index.html#COM-0019",
         "file": "reviews/COM-0019.md"
       },
@@ -6958,7 +6958,7 @@
         "description": "Glissement de formulation dans le titre de D-0123 (« 8 candidats de microlentille et contrainte ~1,8 % sur les trous noirs primordiaux »). Dans la source primaire (arXiv:2612.34368, Sec. VI.2 et VII Conclusions), f ≈ 1,…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Partiellement accepté",
           "Moyenne",
           "Session distincte du même modèle (Curiosity)",
           "Revue hebdomadaire (J-0007)"
@@ -6968,7 +6968,7 @@
         "review_type": "Revue hebdomadaire (J-0007)",
         "target_ids": "D-0123, P-02",
         "priority": "Moyenne",
-        "status": "Nouveau",
+        "status": "Partiellement accepté",
         "url": "governance/index.html#COM-0020",
         "file": "reviews/COM-0020.md"
       },
@@ -6978,7 +6978,7 @@
         "description": "Deux manques de précision sur D-0124 (arXiv:2612.35388, Cheng, Mena, Di Valentino et al.). 1) Le titre indique « borne de masse stérile 0,039–0,076 eV », alors que l'abstract et la section 2 précisent qu'il s'agit de la…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Partiellement accepté",
           "Moyenne",
           "Session distincte du même modèle (Curiosity)",
           "Revue hebdomadaire (J-0007)"
@@ -6988,7 +6988,7 @@
         "review_type": "Revue hebdomadaire (J-0007)",
         "target_ids": "D-0124, H-0004",
         "priority": "Moyenne",
-        "status": "Nouveau",
+        "status": "Partiellement accepté",
         "url": "governance/index.html#COM-0021",
         "file": "reviews/COM-0021.md"
       },
@@ -6998,7 +6998,7 @@
         "description": "Connexion manquante entre domaines éloignés (Fondements quantiques <-> IA / Conscience / Mémoire). Dans D-0120 (arXiv:2612.24174), Walleghem montre qu'un observateur idéal en dimension finie capable à la fois (i) de lir…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Accepté",
           "Moyenne",
           "Session distincte du même modèle (Curiosity)",
           "Connexion transversale manquante (J-0007, J-0008)"
@@ -7008,7 +7008,7 @@
         "review_type": "Connexion transversale manquante (J-0007, J-0008)",
         "target_ids": "D-0120, H-0008, H-0011, D-0117, C-0102, Q-02, Q-03, Q-08",
         "priority": "Moyenne",
-        "status": "Nouveau",
+        "status": "Accepté",
         "url": "governance/index.html#COM-0022",
         "file": "reviews/COM-0022.md"
       },
@@ -7018,7 +7018,7 @@
         "description": "Test réellement exécuté par Muse le 23/12/2026 (Python, graine 20261223, code et résultats conservés côté Muse, reproductibles ; définitions reprises de Mosam & De Giuli, arXiv:2602.04905v1 §I.1–I.4, version publiée Phy…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Partiellement accepté",
           "Haute",
           "Muse",
           "Test computationnel exécuté (H-0007) / suivi COM-0007 et COM-0012"
@@ -7028,7 +7028,7 @@
         "review_type": "Test computationnel exécuté (H-0007) / suivi COM-0007 et COM-0012",
         "target_ids": "H-0007, H-0002, D-0053, D-0081, D-0099, COM-0007, COM-0012",
         "priority": "Haute",
-        "status": "Nouveau",
+        "status": "Partiellement accepté",
         "url": "governance/index.html#COM-0023",
         "file": "reviews/COM-0023.md"
       },
@@ -7058,7 +7058,7 @@
         "description": "# COM-0025 — Revue par Muse : passe multi-domaine du 26/12 (seconde passe) Demandée par Fabien le 26/12/2026 : recherche scientifique multi-domaine pour « chopper le truc qui changera tout » sur les corrélations et brea…",
         "category": "Revue",
         "tags": [
-          "Nouveau",
+          "Partiellement accepté",
           "Haute",
           "Muse",
           "Passe multi-domaine — corrélations nouvelles, breakthroughs candidats, test computationnel exécuté"
@@ -7068,7 +7068,7 @@
         "review_type": "Passe multi-domaine — corrélations nouvelles, breakthroughs candidats, test computationnel exécuté",
         "target_ids": "D-0030, D-0079, D-0049, D-0029, D-0052, D-0102, D-0138, D-0140, D-0145, H-0007, H-0008, H-0009, H-0020, EXP-0007, EXP-0009, COM-0018, COM-0023, COM-0024",
         "priority": "Haute",
-        "status": "Nouveau",
+        "status": "Partiellement accepté",
         "url": "governance/index.html#COM-0025",
         "file": "reviews/COM-0025.md"
       }

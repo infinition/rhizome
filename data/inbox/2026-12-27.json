@@ -1,12 +1,12 @@
 {
   "schema_version": "1.1",
   "date": "2026-12-27",
-  "generated_at": "2026-12-26T23:19:41Z",
+  "generated_at": "2026-12-27T05:39:31Z",
   "window_days": 3,
   "totals": {
-    "total_available": 888,
-    "fetched": 888,
-    "new": 782,
+    "total_available": 893,
+    "fetched": 893,
+    "new": 787,
     "duplicates": 106,
     "sources_ok": 28,
     "sources_partial": 0,
@@ -11759,6 +11759,51 @@
         "B",
         "transversal"
       ],
+      "title": "Haiti as a Cautionary Case Study: Why African States Must Prioritize Governance, Security, and Reforms",
+      "authors": [],
+      "published": "2026-12-27",
+      "doi": "10.31235/osf.io/fbdct_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/fbdct_v1/",
+      "abstract": "Haiti’s long crisis of governance and security is a warning about how institutional weakness, political fragmentation, elite capture, impunity, and the erosion of public authority interact to produce severe state fragility. African countries have varied political histories that cannot be equated with Haiti’s. The article therefore asks which institutional lessons carry across. Adopting a qualitative explanatory case-study design, the study combines documentary analysis of Haiti’s historical and…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Humanitarian Diplomacy and ECOWAS Mediation in the Sahel Crisis",
+      "authors": [],
+      "published": "2026-12-27",
+      "doi": "10.31235/osf.io/8uwv4_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/8uwv4_v1/",
+      "abstract": "ECOWAS has long treated mediation, constitutional governance and humanitarian relief as parts of one peace and security agenda. The coups and drawn-out transitions in Mali, Burkina Faso and Niger put that claim to a hard test. This article examines how ECOWAS deployed mediation in the Central Sahel between 2020 and 2026 and evaluates the extent to which humanitarian priorities shaped its diplomatic practice. It is a qualitative comparison of the three cases, based on documentary analysis and pr…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Who does not respond? Using reminders and rewards to detect and correct survey nonresponse bias",
+      "authors": [],
+      "published": "2026-12-27",
+      "doi": "10.31235/osf.io/7a6hg_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/7a6hg_v1/",
+      "abstract": "Surveys often suffer from low response rates and nonresponse bias. We propose a method to detect and correct nonresponse bias using sequential reminders. In a preregistered experiment involving 14,255 individuals, we randomize participation rewards, send reminders, and link the sample to administrative registers. Across 15 register outcomes, our method yields more accurate population mean estimates than conventional weighting and reward-based methods on average. Despite substantial bias in regi…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
       "title": "Institutional Participation beyond Proportional Thinning in the 2025–2026 Contraction of NSF Funding",
       "authors": [],
       "published": "2026-12-26",
@@ -11766,6 +11811,21 @@
       "arxiv_id": "",
       "url": "https://osf.io/preprints/socarxiv/9g3rk_v2/",
       "abstract": "When research funding falls sharply, do agencies simply fund everyone less, or do some institutions drop out more than the cut itself implies? The National Science Foundation made a fifth fewer awards in fiscal year 2025 than in 2024, and two-fifths fewer in 2026. Using all 176,547 NSF research awards from 2011 to 2026, I compare the number of institutions funded each year with the number expected if every institution kept its recent share of each directorate's, division's or programme's shrink…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Beyond Publication Counts: Observable Research Output Portfolios in EU–Japan Collaboration across Four Critical Technologies",
+      "authors": [],
+      "published": "2026-12-27",
+      "doi": "10.31235/osf.io/wurm4_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/wurm4_v1/",
+      "abstract": "Purpose: This study examines how alternative observation rules reshape research-output comparisons in EU–Japan collaboration across artificial intelligence (AI), biotechnology, quantum technology and advanced semiconductors. Design/methodology/approach: We analyze 7,034 exclusive-core publications in OpenAIRE Graph v11.1.1 for 2020–2024. Three nested specifications distinguish strict explicit, broader explicit and inference-inclusive associations. We decompose increments and derive sharp bounds…"
     },
     {
       "source_id": "osf-preprints",
@@ -11796,6 +11856,21 @@
       "arxiv_id": "",
       "url": "https://osf.io/preprints/socarxiv/83cf7_v1/",
       "abstract": "The paper examines whether the alternative return on capital exceeded the return on assets of Russian companies in 2023–2024 and how corporate deposits and investment moved. Bank of Russia and Rosstat data show that in 2024 the rates on deposits, loans and OFZ bonds were above the return on assets in all 17 OKVED2 sections. Term deposits did not grow faster as the rate rose, and their increase equalled 6.9% of two-year investment; no cross-industry link was found. A project example shows how th…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "International air access in Nepal: Kathmandu’s dominance and the prospects for regional gateways",
+      "authors": [],
+      "published": "2026-12-27",
+      "doi": "10.31235/osf.io/vq78x_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/vq78x_v1/",
+      "abstract": "What would make Bhairahawa and Pokhara airports dependable alternatives to Kathmandu airport for international travelers? We combine a historical review of Nepal’s aviation network with passenger counts, published arrival procedures, and scenarios for descent, delay, emissions, and environmental impacts. From January through November 2025, Kathmandu accounted for a whopping 99.7% of the international passenger movements reported for Kathmandu and Bhairahawa combined. The same source gave no sep…"
     },
     {
       "source_id": "osf-preprints",
@@ -13104,7 +13179,7 @@
       "track": [
         "A"
       ],
-      "title": "2 min read NASA’s Hubble Catches an Exploding Star article 1 week ago",
+      "title": "2 min read NASA’s Hubble Catches an Exploding Star article 2 weeks ago",
       "authors": [],
       "published": "",
       "doi": "",

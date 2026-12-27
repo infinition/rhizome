@@ -1,15 +1,15 @@
 {
   "schema_version": "1.1",
-  "updated_at": "2026-12-26T23:19:41Z",
+  "updated_at": "2026-12-27T05:39:31Z",
   "description": "Couverture de la collecte : par jour et par source, nombre récupéré, lu, retenu, et échecs. Un échec reste dans pending_failures tant qu'il n'est pas rattrapé. routines_status suit l'exécution des routines de l'équipe.",
   "days": [
     {
       "date": "2026-12-27",
       "window_days": 3,
       "totals": {
-        "total_available": 888,
-        "fetched": 888,
-        "new": 782,
+        "total_available": 893,
+        "fetched": 893,
+        "new": 787,
         "read": 0,
         "retained": 0,
         "sources_ok": 28,
@@ -207,9 +207,9 @@
           "error": ""
         },
         "osf-preprints": {
-          "total_available": 17,
-          "fetched": 17,
-          "new": 17,
+          "total_available": 22,
+          "fetched": 22,
+          "new": 22,
           "read": 0,
           "retained": 0,
           "status": "ok",

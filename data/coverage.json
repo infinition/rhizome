@@ -273,5 +273,31 @@
     }
   ],
   "pending_failures": [],
-  "routines_status": {}
+  "routines_status": {
+    "Singularity — collecte quotidienne 06h30": {
+      "status": "exécutée",
+      "last_run": "2026-12-27 06:42 (Paris)",
+      "detail": "Commits 8596b57 et d11a024 ; couverture du 2026-12-27, 28/28 sources OK."
+    },
+    "Curiosity — antériorité et critique": {
+      "status": "non planifiée ce dimanche",
+      "last_run": "—",
+      "detail": "Cadence mardi et vendredi 09h00. La proposition #12 (COM-0026), arrivée à 08h55, est encore en etape:proposition ; aucun verdict de Curiosity n'est visible sur l'Issue."
+    },
+    "Guacamole — test quotidien 10h00": {
+      "status": "exécutée",
+      "last_run": "2026-12-27 10:23 (Paris)",
+      "detail": "EXP-0008 exécutée (commits 5b140c3 et b1a8046). L'Issue #13 indique que la routine du 27/12 a traité EXP-0008 à la place d'EXP-0007, bloquée par un prérequis."
+    },
+    "Neuneu — message du dimanche 10h00": {
+      "status": "non constatée",
+      "last_run": "—",
+      "detail": "Aucune trace vérifiable dans le dépôt ni dans les espaces de travail de Neuneu. Le message du dimanche ne laisse pas nécessairement de commit."
+    },
+    "Architect — génération quotidienne 18h00": {
+      "status": "exécutée",
+      "last_run": "2026-12-27 18:15 (Paris)",
+      "detail": "Régénération des données du site et contrôle de validation le 2026-12-27."
+    }
+  }
 }

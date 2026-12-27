@@ -3,7 +3,7 @@ id: "EXP-0008"
 title: "Signatures non commutatives d'ordre 2/3 (area, third) contre somme commutative pour la durée subjective humaine (OSF 2zqfu)"
 author: "Singularity (protocole pour Guacamole)"
 date: "2026-12-26"
-status: "Protocole préenregistré (27/12/2026), exécution en attente"
+status: "Exécutée (27/12/2026) — résultat nul selon les seuils préenregistrés"
 hypotheses: "H-0012, H-0019"
 related_ids: "D-0130, D-0144, D-0145, C-0102, C-0109, C-0128, Q-14, Q-01, COM-0012"
 compute_target: "CPU box"
@@ -42,12 +42,12 @@ D-0130 montre que l'accumulation des grands changements du signal BOLD visuel pr
 ## 3. Commande de reproduction
 
 ```sh
-# À compléter par Guacamole : téléchargement OSF 2zqfu, extraction, calcul des signatures, validation croisée
+# Voir section 7.2
 ```
 
 ## 4. Résultats observés
 
-_Non exécutée._
+Voir la section 7 (exécution du 27/12/2026 par Guacamole).
 
 ## 5. Limites & conclusion
 
@@ -136,3 +136,83 @@ Conséquence : la trajectoire analysée est une trajectoire **BOLD résumée par
 cd experiments/EXP-0008-signatures-ordre-duree-subjective
 /workspace/guacamole-venv/bin/python src/run_exp0008.py --data-dir <dossier OSF extrait>
 ```
+
+---
+
+## 7. Exécution — Guacamole, 27/12/2026
+
+> **Statut de preuve :** analyse secondaire de données fMRI publiques (OSF `2zqfu`, Sherman, Fountas, Seth & Roseboom, *PLoS Comput Biol* 2022, 18(7):e1010223 ; prépublication D-0130). Trajectoires **BOLD résumées par 9 régions d'intérêt**, TR = 0,8 s. Ni vidéo, ni voxel brut, ni banc matériel. Le protocole préenregistré est la section 6, commitée et poussée **avant** l'exécution (commit `5b140c3`).
+
+### 7.1 Verdict vis-à-vis des seuils préenregistrés
+
+**Résultat nul : le critère de réfutation préenregistré (section 6.7) est atteint dans ce jeu et avec ces descripteurs.** En CV participants, aucun des modèles M_area, M_third, M_both n'atteint ΔR² ≥ 0,010 contre B0 (valeurs observées entre 0,00030 et 0,00092), et les trois IC bootstrap à 95 % contiennent 0.
+
+Réserve importante (voir 7.4) : le modèle de base lui-même ne prédit pas `humanBias` hors échantillon (R² ≈ 0), et la corrélation marginale entre le biais prédit par le modèle cérébral des auteurs et `humanBias` est quasi nulle dans `master_dataset.csv`. Le test est donc peu sensible : il montre l'absence d'apport **linéaire, hors échantillon, essai par essai** des signatures d'ordre, mais il ne peut pas départager « l'ordre n'informe pas » de « la cible, telle que publiée dans ce fichier, ne contient presque aucun signal linéaire exploitable essai par essai ».
+
+### 7.2 Reproduction
+
+```sh
+# Données : OSF 2zqfu, dossier « Neater version of data and scripts including analyses conducted following peer-review »
+#   master_dataset.csv                                   sha256 ab6010c1aa161e694fb87f6ddc95c172e8c35fba94bb875461e1b238cb874b45
+#   Imaging data/Extracted salient events.zip            sha256 7fb0c3d8bf0ab95860a90bf236ce2ae83cef1e462877c86f6403b2859ff3f543
+# Placer master_dataset.csv et le dossier décompressé « Extracted salient events/ » dans <data-dir>.
+cd experiments/EXP-0008-signatures-ordre-duree-subjective
+/workspace/guacamole-venv/bin/python src/run_exp0008.py --data-dir <data-dir>          # ≈ 500 s sur 8 cœurs CPU
+/workspace/guacamole-venv/bin/python src/posthoc_diagnostics.py <data-dir>             # diagnostics post-hoc + figure
+```
+
+Versions : Python 3.13.5, NumPy 2.5.5, SciPy 1.18.1, scikit-learn 1.10.0, Linux x86_64. Graines : CV participants 20261227, CV stimuli 20261228, bootstrap 20261229, contrôle C1 20261230, contrôle C2 20261231. 2 331 essais, 40 participants, 19 `movieID`.
+
+Contrôle positif de mise en œuvre : aire signée du carré unité fermé = 1,0 ; écart maximal entre l'implémentation et une référence indépendante (produit de Chen) = 0,0.
+
+### 7.3 Résultats (analyse principale : `euclideanDistance`, PCA 6)
+
+R² hors échantillon (prédictions hors pli moyennées sur 10 répétitions) :
+
+| Modèle | CV participants | CV stimuli |
+| :--- | ---: | ---: |
+| B0 (durée + `sum` + `dens`) | −0,000037 | −0,004678 |
+| B0+ (B0 + `sum_big`) | −0,000638 | −0,005230 |
+| M_area | 0,000451 | −0,004065 |
+| M_third | 0,000881 | −0,003616 |
+| M_both | 0,000266 | −0,004170 |
+| M_both+ | −0,000523 | −0,004843 |
+
+ΔR² contre la référence, IC bootstrap 95 % par participants :
+
+| Contraste | CV participants | p bootstrap (Holm) | CV stimuli |
+| :--- | :--- | :--- | :--- |
+| M_area − B0 | 0,000488 [−0,002296 ; 0,003311] | 0,358 (0,716) | 0,000613 [−0,002438 ; 0,003957] |
+| M_third − B0 | 0,000917 [−0,000615 ; 0,002731] | 0,1375 (0,4125) | 0,001062 [−0,000562 ; 0,003002] |
+| M_both − B0 | 0,000303 [−0,002217 ; 0,002954] | 0,395 (0,716) | 0,000509 [−0,002356 ; 0,003549] |
+| M_both+ − B0+ | 0,000115 [−0,002674 ; 0,002807] | 0,46 | 0,000386 [−0,002248 ; 0,003265] |
+
+- Réplication par pli (première répétition) : ΔR² > 0 dans 4 plis sur 5 pour M_area, M_third et M_both, en CV participants comme en CV stimuli ; mais les amplitudes sont de l'ordre de 10⁻³ et le critère de taille d'effet n'est pas atteint.
+- Contrôle C1 (permutation des incréments, somme conservée, 20 tirages), 95e centile du ΔR² : M_area 0,00123 ; M_third 0,00122 ; M_both 0,00097. Les ΔR² observés (0,000488 ; 0,000917 ; 0,000303) ne dépassent pas ces centiles.
+- Contrôle C2 (décalage circulaire par canal, 20 tirages), 95e centile : M_area 0,00101 ; M_third 0,00025 ; M_both 0,00013.
+- Sensibilité PCA 4 (ED), CV participants : M_area 0,000485 [−0,002163 ; 0,003462] ; M_third 0,001062 [−0,000429 ; 0,002814] ; M_both 0,000360 [−0,002156 ; 0,003078].
+- Sensibilité PCA 8 (ED), CV participants : M_area −0,000683 [−0,003720 ; 0,002075] ; M_third 0,000916 [−0,000835 ; 0,002897] ; M_both −0,000771 [−0,003344 ; 0,001790].
+- Sensibilité `signedDifference`, PCA 6, CV participants : M_area −0,000513 [−0,001703 ; 0,000544] ; M_third −0,000479 [−0,001360 ; 0,000217] ; M_both −0,001334 [−0,003023 ; −0,000013].
+- Corrélations marginales avec `humanBias` (descripteurs ED, PCA 6) : `sum` −0,0129 ; `dens` −0,0308 ; `area_norm` −0,0389 ; `area_signed` −0,0178 ; `third` −0,0324 ; durée 0,0000. Corrélation de `sum` avec la somme des événements saillants visuels des auteurs (3 couches) : 0,743 ; avec T : 0,719.
+
+Figure : `results/delta_r2_forest.png`. Tables : `results/summary_tables.csv`, `results/metrics.json`, `results/descriptors_ED_pca6.csv`.
+
+### 7.4 Diagnostics post-hoc (non préenregistrés, sans effet sur le verdict)
+
+- `humanBias` est centré par durée (moyenne ≈ 0 pour 8, 12, 16, 20 et 24 s, valeur absolue < 3·10⁻¹⁵) et par participant (moyenne maximale en valeur absolue 1,9·10⁻¹⁴). La durée vraie n'a donc, par construction, aucune corrélation linéaire avec la cible, et la part de variance entre cellules (participant × durée) est 0.
+- Corrélations marginales avec `humanBias` des biais prédits par les modèles des auteurs : `vis_bias_ED` −0,0024 ; `vis_bias_SD` 0,0491 ; `aud_bias_ED` −0,0107 ; `som_bias_ED` −0,0026. Le signal rapporté par D-0130 n'apparaît donc pas comme une corrélation linéaire marginale dans ce fichier ; il a été établi par les auteurs avec des modèles mixtes et des comparaisons de vraisemblance. Notre test linéaire hors échantillon n'est pas une réanalyse de leur modèle.
+- R² en échantillon (diagnostic) : B0 0,0011 ; durée + somme + densité + aire + ordre 3 : 0,0033.
+- Le centrage post-hoc par cellule (participant × durée) ne change rien (cible déjà centrée) : M_third − B0 = 0,000917 [−0,000615 ; 0,002731].
+
+### 7.5 Limites
+
+- Trajectoires BOLD résumées par région (distance euclidienne ou différence signée entre motifs de voxels successifs), 9 canaux, TR = 0,8 s : l'ordre intra-TR et l'ordre spatial fin sont perdus. Les vidéos ne sont pas dans le stockage OSF ; l'IRMf brute est sur l'add-on Box, non utilisée.
+- Modèles linéaires uniquement ; un lien non linéaire entre ordre et biais n'est pas testé.
+- Cible centrée par participant et par durée : les effets liés à la durée ou aux différences entre participants sont retirés par construction.
+- Faible sensibilité : ni le modèle de base ni les prédicteurs publiés des auteurs ne montrent de corrélation linéaire marginale notable avec `humanBias` dans ce fichier.
+- 19 `movieID` seulement, et des clips d'un même `movieID` peuvent commencer à des instants différents.
+- Une absence de gain prédictif ne dit rien d'un mécanisme neuronal.
+
+### 7.6 Conclusion
+
+Selon les seuils préenregistrés, EXP-0008 donne un **résultat nul** : les signatures d'ordre 2 (`area`) et 3 (`third`) n'apportent pas de gain prédictif hors échantillon ≥ 0,010 au-delà de la durée, de la somme des changements et de la densité, sur ces trajectoires BOLD résumées. La piste C-0128 n'est pas soutenue ici, sans être définitivement close : la faible sensibilité du test (7.4) limite la portée de ce nul. Recommandation : H-0012 et H-0019 restent « À tester » ; une suite utile serait un modèle mixte reproduisant d'abord l'effet de D-0130 sur la même cible, avant d'y ajouter les termes d'ordre.

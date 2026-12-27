@@ -1614,5 +1614,113 @@
     "sources": "https://arxiv.org/abs/2612.36814 ; https://arxiv.org/abs/2602.04905",
     "reasoning": "Proposition de Muse (COM-0024). La morphogenèse par attracteurs dans un automate cellulaire neuronal (D-0134, Metzner et al.) produit des formes stables régénérées après perturbation ; Mosam & De Giuli (D-0140) montrent qu'irréversibilité et criticité peuvent être deux lectures d'un même paramètre d'hétérogénéité ε. Pont absent de la base entre biologie/émergence et temps/conscience : la « mémoire d'attracteur » de D-0134 est-elle une hétérogénéité, ou un courant hors équilibre spécifique ? Test in silico : estimer ε et l'asymétrie sur les trajectoires de l'automate, puis appliquer la résidualisation de type H-0007 (COM-0023) en comparant états attracteurs, transitoires et régénération. Correspondance formelle à établir ; aucune mesure commune n'est encore définie.",
     "verification_status": "non vérifiée"
+  },
+  {
+    "id": "C-0134",
+    "element_1": "D-0126",
+    "element_2": "D-0143",
+    "link_type": "Complète",
+    "confidence": "Moyenne",
+    "questions": "Q-16, Q-13",
+    "date": "27/12/2026",
+    "sources": "https://arxiv.org/abs/2612.29539 ; https://github.com/infinition/rhizome/blob/main/experiments/EXP-0006-pincelle/README.md",
+    "reasoning": "Deux stratégies distinctes contre l'oubli lors de l'ajout d'une compétence. STAGE-WAM (D-0126) garde une copie gelée d'un world-action model, génère des observations d'ancrage et de courts rollouts, et fait remonter le succès sur les anciennes tâches LIBERO-Long de 8,9 % à 70,4 % (Object : 71,8 % à 93,6 %) par rapport au replay complet, à budget égal : l'ancienne compétence est préservée par réactivation générée. Pincelle (D-0143, EXP-0006, H-0018) la préserve par construction : le circuit de saisie à 7 connexions est intégralement gelé et le dépôt est obtenu en ajoutant 3 connexions (96/96 dépôts en position exacte), sans modifier la primitive de base. Les deux illustrent le compromis stabilité-plasticité de Q-16 et le volet « préserver la plasticité » de Q-13, par des mécanismes différents (rejeu génératif avec entraînement d'un côté, gel structurel et ajout combinatoire de l'autre). Meilleur contre-exemple : Pincelle ne mesure pas la rétention sur une séquence de tâches ; son « sans oubli » vient du gel, pas d'une résistance démontrée à l'interférence. Ni l'un ni l'autre ne mesure la perte de plasticité (capacité à apprendre encore après de nombreuses mises à jour). Simulation ou bancs de prépublication uniquement.",
+    "verification_status": "non vérifiée"
+  },
+  {
+    "id": "C-0135",
+    "element_1": "D-0126",
+    "element_2": "H-0018",
+    "link_type": "Complète",
+    "confidence": "Moyenne",
+    "questions": "Q-16, Q-13",
+    "date": "27/12/2026",
+    "sources": "https://arxiv.org/abs/2612.29539 ; https://github.com/infinition/rhizome/blob/main/experiments/EXP-0006-pincelle/README.md",
+    "reasoning": "H-0018 (composition modulaire sur circuits réflexes figés) prédit qu'étendre un circuit gelé par quelques connexions sensorielles conserve 100 % de la compétence de base sans réentraînement, pour un coût de recherche inférieur à une réoptimisation de bout en bout. STAGE-WAM (D-0126) atteint une rétention élevée des anciennes tâches par une voie opposée : le modèle n'est pas gelé pour la nouvelle tâche, mais une copie gelée sert d'enseignant qui régénère des exemples des anciennes étapes. H-0018 fournit donc la prédiction « protection structurelle », D-0126 un point de comparaison « réactivation par rejeu » pour Q-16. Test discriminant possible : même séquence de tâches, mesurer rétention de la compétence de base et réussite de la nouvelle, à budget égal, entre extension gelée et rejeu génératif. Limite : H-0018 porte sur des circuits à connexions discrètes en simulation SO-101, D-0126 sur un world-action model neuronal ; la comparaison exige une tâche commune. La perte de plasticité n'est prédite ni mesurée par H-0018.",
+    "verification_status": "non vérifiée"
+  },
+  {
+    "id": "C-0136",
+    "element_1": "D-0126",
+    "element_2": "D-0144",
+    "link_type": "Piste à explorer",
+    "confidence": "Faible",
+    "questions": "Q-15, Q-16, Q-13",
+    "date": "27/12/2026",
+    "sources": "https://arxiv.org/abs/2612.29539 ; https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md",
+    "reasoning": "Piste sur la forme de la mémoire, pour Q-15 (mur mémoire) et Q-16 (mémoire continue). STAGE-WAM (D-0126) limite l'oubli en gardant une copie gelée d'un world-action model et en générant des observations d'ancrage et de courts rollouts des étapes passées : le passé est régénéré à partir d'un modèle plutôt que conservé intégralement. FluidHorizon (D-0144, EXP-0004) montre qu'une représentation compacte du changement demandé (z_but − z_départ normalisé) suffit à sélectionner le bon geste (64/64 après stabilisation, contre 43/64 pour la distance latente à l'image but), et que la paire état + but surpasse chaque entrée seule (test croisé 17/25 latent, 23/25 pixels, contre 6–8/25). Question : une mémoire qui conserve un état compact plus un changement, ou qui régénère le passé à la demande, peut-elle remplacer une partie d'un historique stocké ? Meilleur contre-exemple : aucune des deux fiches ne mesure la mémoire d'un cache d'attention, la VRAM ou la longueur de contexte ; le changement latent compare deux images d'une tâche robotique courte. Analogie exploratoire seulement, sans formalisme commun établi. La collecte du 27/12/2026 contient des prépublications sur le KV-cache non encore lues ni versées en découvertes.",
+    "verification_status": "non vérifiée"
+  },
+  {
+    "id": "C-0137",
+    "element_1": "D-0144",
+    "element_2": "D-0136",
+    "link_type": "Nuance",
+    "confidence": "Moyenne",
+    "questions": "Q-17, Q-19, Q-13",
+    "date": "27/12/2026",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0004-fluidhorizon/README.md ; https://arxiv.org/html/2608.11363v3",
+    "reasoning": "Deux résultats négatifs convergents sur la généralisation hors distribution (Q-17). FluidHorizon (D-0144, EXP-0004) : le réflexe calibré avec repli réussit 96/96 en distribution, mais hors distribution (+0,30 rad) le filtre de confiance accepte 6/8 échecs avec le changement latent et 20/22 avec RGB ; l'encodeur FluidWorld gelé reste sous les pixels bruts sur le test croisé (17/25 contre 23/25). MiDAS (D-0136) : toutes les méthodes partent de 0,0 % en zéro-shot, la robustesse visuelle et langagière vient surtout du pré-entraînement, et les décalages d'états plus forts restent difficiles. Dans les deux cas, un prior ou un filtre calibré en distribution ne garantit pas le transfert hors distribution. Pour Q-19, MiDAS montre aussi que l'efficacité en échantillons dépend du pré-entraînement : un backbone ResNet entraîné de zéro pendant le RL en ligne s'effondre. Limite : tâches, robots et métriques différents, aucune mesure commune ; convergence de constats, pas mécanisme partagé démontré.",
+    "verification_status": "non vérifiée"
+  },
+  {
+    "id": "C-0138",
+    "element_1": "D-0135",
+    "element_2": "D-0128",
+    "link_type": "Complète",
+    "confidence": "Moyenne",
+    "questions": "Q-17, Q-13",
+    "date": "27/12/2026",
+    "sources": "https://arxiv.org/abs/2612.35592 ; https://arxiv.org/abs/2606.02027",
+    "reasoning": "Deux voies vers la généralisation hors distribution et le transfert (Q-17). D-0135 apprend un world model multimodal puis optimise une politique VLA par PPO dans ce modèle, en passant de 16 à 1024 tâches ; sur 228 tâches réelles non vues, le succès passe de 41,58 % à 70,70 %. D-0128 (World–Task Factorization) impose au contraire une structure analytique différentiable du système et de l'environnement, avec une politique compacte qui module les gradients de tâche, et rapporte une généralisation hors distribution et un transfert matériel sans réentraînement sur trois problèmes hétérogènes. Les deux séparent ce qui relève du monde de ce qui relève de la tâche, mais l'une apprend le modèle du monde à grande échelle, l'autre l'impose. Meilleur contre-exemple : D-0135 repose sur une infrastructure et un pré-entraînement importants ; D-0128 garde une phase d'apprentissage des tâches et n'offre pas de généralisation illimitée. Aucune ne démontre une généralisation causale ou compositionnelle générale. Recoupe Q-13 : dans les deux cas la compétence vient d'une optimisation ou d'une structure antérieure.",
+    "verification_status": "non vérifiée"
+  },
+  {
+    "id": "C-0139",
+    "element_1": "D-0136",
+    "element_2": "D-0127",
+    "link_type": "Complète",
+    "confidence": "Moyenne",
+    "questions": "Q-19, Q-13",
+    "date": "27/12/2026",
+    "sources": "https://arxiv.org/html/2608.11363v3 ; https://doi.org/10.1073/pnas.2409160121",
+    "reasoning": "Pont pour l'efficacité d'échantillonnage (Q-19). MiDAS (D-0136) montre que les représentations d'un VLA pré-entraîné (π0.5) sont très efficaces en échantillons pour le RL résiduel en ligne, alors qu'un backbone ResNet entraîné de zéro s'effondre ; toutes les méthodes restent à 0,0 % en zéro-shot avant la démonstration. Le genomic bottleneck (D-0127, PNAS) compresse les règles de connectivité dans un réseau générateur de poids, avec une performance initiale parfois proche du réseau entraîné et un transfert amélioré pour certains problèmes complexes, pas universel. Dans les deux cas, le coût en données d'une nouvelle tâche baisse grâce à une information acquise avant la tâche (pré-entraînement ou générateur optimisé par gradient), ce qui rejoint la réserve de Q-13 : la compétence est héritée d'une optimisation antérieure. Meilleur contre-exemple : MiDAS demande encore une démonstration, 350 trajectoires par tâche et 5–6 h en ligne sur YAM réel ; D-0127 ne porte pas sur un robot apprenant en ligne. Mécanismes distincts, aucune mesure commune du nombre d'exemples.",
+    "verification_status": "non vérifiée"
+  },
+  {
+    "id": "C-0140",
+    "element_1": "D-0143",
+    "element_2": "D-0129",
+    "link_type": "Complète",
+    "confidence": "Moyenne",
+    "questions": "Q-22, Q-13",
+    "date": "27/12/2026",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0006-pincelle/README.md ; https://arxiv.org/abs/2612.14470",
+    "reasoning": "Pont vers l'ancrage moteur (Q-22, paradoxe de Moravec). Pincelle (D-0143, EXP-0006) obtient une saisie dès la première exposition avec un circuit sensorimoteur minimal de 7 connexions et 4 unités à seuil (96/96 sur positions holdout), en boucle fermée sur les capteurs. Les CPG hiérarchiques (D-0129) séparent oscillateurs bas niveau, commande intermédiaire αβ-CPG et politique haute niveau liée à la tâche, avec transfert entre morphologies symétriques. Les deux placent la compétence motrice dans une structure de bas niveau séparée des objectifs, une voie pour un contrôle robuste et léger sous un niveau de décision plus haut. Meilleur contre-exemple : dans Pincelle, perception (filtre couleur), cinématique inverse, primitives et destination sont fournies à la main ; le transfert sur SO-101 réel et la consommation énergétique ne sont pas testés ; D-0129 repose aussi sur une optimisation préalable. Aucun des deux ne relie un raisonnement sémantique de haut niveau à un contrôle moteur haute fréquence sur robot réel : le fossé de Moravec reste ouvert. Recoupe Q-13 (priors moteurs précâblés).",
+    "verification_status": "non vérifiée"
+  },
+  {
+    "id": "C-0141",
+    "element_1": "D-0143",
+    "element_2": "D-0125",
+    "link_type": "Complète",
+    "confidence": "Moyenne",
+    "questions": "Q-16, Q-22, Q-18, Q-13",
+    "date": "27/12/2026",
+    "sources": "https://github.com/infinition/rhizome/blob/main/experiments/EXP-0006-pincelle/README.md ; https://arxiv.org/abs/2612.14417",
+    "reasoning": "Adaptation après déploiement sans réentraînement complet. EDIT (D-0125) fait éditer en boucle fermée, par un LLM, les poids d'une politique locomotrice pré-entraînée : 30/32 pannes simulées récupérées, médiane 36 s, contre au plus 2/32 en 600 s pour le fine-tuning ; moins convaincant si la dynamique change fortement. Pincelle (D-0143) restaure 96/96 saisies sous un biais visuel XY de (+15, −10) mm après 5 mises à jour résiduelles au poignet (contre 1/96 sans mémoire), sans toucher au circuit précâblé. Pour Q-16, ce sont deux formes d'adaptation rapide qui préservent la compétence de base ; pour Q-22, deux boucles de correction ancrées dans le retour du robot. Pour Q-18, la correction de Pincelle est une mise à jour locale et résiduelle d'un petit nombre de paramètres au poignet, sans rétropropagation à travers le circuit ; mais elle suppose un biais constant et un retour relatif idéal du simulateur, et ne constitue pas une règle d'assignation de crédit passant à l'échelle. Meilleur contre-exemple : EDIT s'appuie sur les connaissances antérieures du LLM et sur des poids préexistants ; Pincelle sur une calibration conçue pour un biais constant. Ni règle locale générale, ni transfert matériel démontré.",
+    "verification_status": "non vérifiée"
+  },
+  {
+    "id": "C-0142",
+    "element_1": "D-0138",
+    "element_2": "D-0139",
+    "link_type": "Complète",
+    "confidence": "Moyenne",
+    "questions": "Q-21, Q-02, Q-03",
+    "date": "27/12/2026",
+    "sources": "https://arxiv.org/abs/2612.15303 ; https://arxiv.org/abs/2612.25419",
+    "reasoning": "Deux tests critiques de la lecture interne des LLM, pertinents pour l'interprétabilité (Q-21). D-0138 exige qu'une théorie testable détecte une modification interne qui ne change pas le comportement : sur 11 modèles modifiés, aucune modification préservant le comportement ne fait basculer le verdict d'espace de travail, mais dans les 10 modèles concernés les scores varient au-delà de l'erreur de mesure. D-0139 teste le J-space avec un consommateur tenu à l'écart : patcher la composante J change 0 action contrefactuelle sur 1 024, et pour les quatre consommateurs la composante J est équivalente à un sous-espace aléatoire de même rang à 5 points près. Les deux montrent qu'un sous-espace lisible ou verbalisable n'est pas nécessairement un mécanisme causal partagé, ce qui borne ce qu'une lecture interne peut garantir. Meilleur contre-exemple : ces travaux portent sur des sondes d'espace de travail, pas sur la superposition ni sur des bornes formelles de robustesse ; D-0139 limite lui-même ses conclusions aux récupérations en une étape. Aucun ne propose d'architecture interprétable par construction.",
+    "verification_status": "non vérifiée"
   }
 ]

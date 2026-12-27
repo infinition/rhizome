@@ -581,12 +581,12 @@ def main():
             "kind": "question",
             "category": "Question",
             "title": q.get("question", ""),
-            "description": clean_excerpt(q.get("consensus", ""), 180),
+            "description": clean_excerpt(q.get("consensus") or q.get("description", ""), 180),
             "tags": tags,
             "status": q.get("convergence_index", ""),
             "domain": "",
             "url": f"questions/index.html#{q['id']}",
-            "search": norm_search(f"{q['id']} {q.get('question')} {q.get('consensus')} {q.get('main_hypotheses')}"),
+            "search": norm_search(f"{q['id']} {q.get('question')} {q.get('consensus')} {q.get('main_hypotheses')} {q.get('description', '')} {q.get('origin', '')}"),
         })
     for p in phenomena:
         tags = [t for t in [p.get("domain"), p.get("status")] if t]
@@ -732,7 +732,7 @@ def main():
             "label": q.get("question", q["id"]),
             "domain": "",
             "status": q.get("convergence_index", ""),
-            "description": clean_excerpt(q.get("consensus", ""), 260),
+            "description": clean_excerpt(q.get("consensus") or q.get("description", ""), 260),
             "tags": [f"Convergence : {q.get('convergence_index')}"] if q.get("convergence_index") else [],
             "url": f"questions/index.html#{q['id']}",
         }
@@ -1269,19 +1269,21 @@ def main():
     for q in questions:
         qid = q["id"]
         tags = [f"Convergence : {q.get('convergence_index')}"] if q.get("convergence_index") else []
-        search_blob = f"{qid} {q.get('question','')} {q.get('consensus','')} {q.get('main_hypotheses','')}"
+        search_blob = f"{qid} {q.get('question','')} {q.get('consensus','')} {q.get('main_hypotheses','')} {q.get('description','')} {q.get('origin','')}"
         q_cards.append(f"""
         <article class="card" id="{esc(qid)}" data-item data-conv="{esc(q.get('convergence_index',''))}" data-tags="{esc('|'.join(tags))}" data-search="{esc(search_blob)}">
           <div class="card-head">
             <div class="meta-row">
               <span class="badge id">{esc(qid)}</span>
               {render_verification_badge(q)}
-              <span class="badge {badge_cls(q.get('convergence_index',''))}">Convergence : {esc(q.get('convergence_index',''))}</span>
+              {f'<span class="badge {badge_cls(q.get("convergence_index",""))}">Convergence : {esc(q.get("convergence_index",""))}</span>' if q.get('convergence_index') else ''}
               <span class="badge">{esc(q.get('discoveries_count',''))} déc. · {esc(q.get('correlations_count',''))} corr.</span>
             </div>
             {copy_btn(qid)}
           </div>
           <h3>{esc(q.get('question',''))}</h3>
+          {f'<div class="kv"><strong>Formulation :</strong> {linkify_urls_and_ids(q.get("description", ""), valid_ids, "../")}</div>' if q.get('description') else ''}
+          {f'<div class="kv"><strong>Origine :</strong> {linkify_urls_and_ids(q.get("origin", ""), valid_ids, "../")}</div>' if q.get('origin') else ''}
           <div class="kv"><strong>Consensus :</strong> {linkify_urls_and_ids(q.get('consensus', ''), valid_ids, "../")}</div>
           <div class="kv"><strong>Hypothèses principales :</strong> {linkify_urls_and_ids(q.get('main_hypotheses', ''), valid_ids, "../")}</div>
           <div class="kv"><strong>Arguments pour :</strong> {linkify_urls_and_ids(q.get('evidence_for', ''), valid_ids, "../")}</div>

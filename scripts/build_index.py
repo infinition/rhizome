@@ -229,7 +229,7 @@ def main():
             "id": q["id"],
             "title": q.get("question", ""),
             "question": q.get("question", ""),
-            "description": clean_excerpt(q.get("consensus", ""), 220),
+            "description": clean_excerpt(q.get("consensus") or q.get("description", ""), 220),
             "category": "Question",
             "tags": dedup_tags([f"Convergence : {q.get('convergence_index', '')}" if q.get("convergence_index") else ""]),
             "convergence_index": q.get("convergence_index", ""),

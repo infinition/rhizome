@@ -10,8 +10,8 @@
         "total_available": 893,
         "fetched": 893,
         "new": 787,
-        "read": 0,
-        "retained": 0,
+        "read": 20,
+        "retained": 9,
         "sources_ok": 28,
         "sources_partial": 0,
         "sources_error": 0
@@ -30,7 +30,7 @@
           "total_available": 30,
           "fetched": 30,
           "new": 15,
-          "read": 0,
+          "read": 1,
           "retained": 0,
           "status": "ok",
           "error": ""
@@ -39,8 +39,8 @@
           "total_available": 75,
           "fetched": 75,
           "new": 72,
-          "read": 0,
-          "retained": 0,
+          "read": 1,
+          "retained": 1,
           "status": "ok",
           "error": ""
         },
@@ -57,8 +57,8 @@
           "total_available": 15,
           "fetched": 15,
           "new": 12,
-          "read": 0,
-          "retained": 0,
+          "read": 1,
+          "retained": 1,
           "status": "ok",
           "error": ""
         },
@@ -66,8 +66,8 @@
           "total_available": 5,
           "fetched": 5,
           "new": 5,
-          "read": 0,
-          "retained": 0,
+          "read": 3,
+          "retained": 2,
           "status": "ok",
           "error": ""
         },
@@ -75,8 +75,8 @@
           "total_available": 129,
           "fetched": 129,
           "new": 125,
-          "read": 0,
-          "retained": 0,
+          "read": 9,
+          "retained": 4,
           "status": "ok",
           "error": ""
         },
@@ -84,8 +84,8 @@
           "total_available": 173,
           "fetched": 173,
           "new": 137,
-          "read": 0,
-          "retained": 0,
+          "read": 3,
+          "retained": 1,
           "status": "ok",
           "error": ""
         },
@@ -120,7 +120,7 @@
           "total_available": 12,
           "fetched": 12,
           "new": 7,
-          "read": 0,
+          "read": 2,
           "retained": 0,
           "status": "ok",
           "error": ""
@@ -567,5 +567,15 @@
       "last_run": "2026-12-27 18:15 (Paris)",
       "detail": "Régénération des données du site et contrôle de validation le 2026-12-27."
     }
-  }
+  },
+  "reading_log": [
+    {
+      "date": "2026-12-28",
+      "actor": "Singularity",
+      "scope": "Passage lecture et propositions du lundi 28/12/2026 (J-0010)",
+      "method": "Les 804 titres uniques des collectes du 27/12 (787) et du 28/12 (17) ont été balayés ; 'read' compte uniquement les textes dont au moins le résumé a été lu, 'retained' ceux devenus fiches D. Trois sources citées par l'Issue #12 (arXiv:2612.30862, 2612.39986, 2512.11974), absentes des collectes, ont été lues en texte complet et retenues (D-0166 à D-0168) ; elles ne sont pas comptées dans les jours de collecte.",
+      "read_total": 20,
+      "retained_total": 9
+    }
+  ]
 }

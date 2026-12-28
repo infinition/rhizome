@@ -1842,5 +1842,65 @@
     "sources": "https://github.com/infinition/FluidVLA ; https://github.com/infinition/rhizome/blob/main/experiments/EXP-0006-pincelle/README.md",
     "reasoning": "Ancrage sur le même bras SO-101, avec deux niveaux de preuve opposés (Q-22). FluidVLA (D-0151), modèle vision-langage-action par réaction-diffusion, atteint en imitation synthétique ~4,1 ms par pas (~244 Hz), mais son premier test en direct sur le SO-101 réel a révélé une politique figée (raw_delta constants à +/-0,001 deg pendant plus de 480 pas), attribuée notamment au pooling global et à la supervision en actions absolues ; les corrections V2 n'étaient pas encore testées. Pincelle (D-0143, EXP-0006) réussit 96/96 saisies en boucle fermée, mais uniquement en simulation MuJoCo, avec perception, cinématique inverse et primitives fournies, sans transfert matériel testé. Le passage simulation → robot réel est précisément le fossé de Q-22 : un modèle rapide en simulation peut être figé sur le robot, et un circuit robuste en simulation n'a pas été confronté au matériel. Meilleur contre-exemple : tâches différentes (imitation de politique apprise contre circuit réflexe énuméré), donc pas de comparaison de performance ; la nuance porte sur l'écart simulation-réel.",
     "verification_status": "non vérifiée"
+  },
+  {
+    "id": "C-0153",
+    "element_1": "D-0166",
+    "element_2": "D-0140",
+    "link_type": "Nuance",
+    "confidence": "Moyenne",
+    "questions": "Q-02, Q-03",
+    "date": "28/12/2026",
+    "sources": "https://arxiv.org/abs/2612.30862 ; https://arxiv.org/abs/2602.04905",
+    "reasoning": "Deux façons distinctes dont une mesure d'irréversibilité dépend de la description plutôt que de la seule asymétrie sous-jacente, pertinentes pour la résidualisation exigée par H-0007 sur l'irréversibilité cérébrale (D-0053). Rengifo, Meibohm & Klapp (D-0166) montrent qu'à états coarse-grainés identiques, la chaleur estimée pour une relaxation peut différer même par le signe selon la règle de comptage des transitions : les recroisements rapides des frontières ajoutent des transitions avant et arrière presque égales et masquent l'irréversibilité, alors que les probabilités des puits restent exactes. Mosam & De Giuli (D-0140) montrent dans un ensemble markovien nul que production d'entropie et information prédictive dépendent fortement de l'hétérogénéité ε et faiblement de l'asymétrie γ. Point commun : une quantité d'irréversibilité observée peut être dominée par un choix de description (règle de comptage, hétérogénéité) sans que la dynamique des probabilités le révèle. Meilleur contre-exemple : les mécanismes diffèrent (recroisements de frontière d'une particule brownienne continue contre hétérogénéité des taux d'un réseau markovien discret), et D-0166 ne porte ni sur le cerveau ni sur l'hétérogénéité ; le lien est une mise en garde méthodologique, pas un mécanisme commun démontré. Conséquence pratique possible pour EXP-0009 : la règle de discrétisation et d'observation des transitions est un paramètre à documenter, en plus de ε.",
+    "verification_status": "non vérifiée"
+  },
+  {
+    "id": "C-0154",
+    "element_1": "D-0166",
+    "element_2": "D-0168",
+    "link_type": "Nuance",
+    "confidence": "Moyenne",
+    "questions": "Q-01",
+    "date": "28/12/2026",
+    "sources": "https://arxiv.org/abs/2612.30862 ; https://arxiv.org/abs/2512.11974",
+    "reasoning": "Deux études du coarse-graining et de la production d'entropie, avec des conclusions complémentaires. Rengifo et al. (D-0166) : le comptage direct des transitions reproduit les probabilités des états mais cache l'irréversibilité par les recroisements de frontière ; un filtre de Poisson restaure l'asymétrie des comptages. Teza, Stella & GrandPre (D-0168) : un regroupement (lumping) en modèle semi-markovien peut reproduire exactement la statistique complète de la production d'entropie dans certains cas (anneau périodique, boucles secondaires), la moyenne restant exacte même quand des cycles cachés sont fusionnés, mais l'information d'ordre supérieur peut être perdue et la symétrie de Gallavotti-Cohen brisée. Les deux montrent que la fidélité des probabilités ou de la moyenne ne garantit pas celle des statistiques d'irréversibilité. Meilleur contre-exemple : Rengifo et al. notent eux-mêmes que le milestoning combiné à des temps d'attente semi-markoviens reproduit la dissipation d'états stationnaires hors équilibre dans d'autres travaux ; le coarse-graining ne cache donc pas toujours l'irréversibilité, cela dépend de la règle et du régime (relaxation transitoire contre état stationnaire).",
+    "verification_status": "non vérifiée"
+  },
+  {
+    "id": "C-0155",
+    "element_1": "D-0167",
+    "element_2": "D-0168",
+    "link_type": "Piste à explorer",
+    "confidence": "Faible",
+    "questions": "Q-01",
+    "date": "28/12/2026",
+    "sources": "https://arxiv.org/abs/2612.39986 ; https://arxiv.org/abs/2512.11974",
+    "reasoning": "Deux résultats sur les limites des estimateurs de production d'entropie sous observation partielle. van der Meer (D-0167) montre que l'ordre entre la TUR et l'estimateur par transitions observées, favorable aux transitions près de l'équilibre, peut s'inverser loin de l'équilibre d'un facteur arbitrairement grand, et que l'estimateur gagnant peut ne récupérer qu'une petite fraction de la dissipation. Teza et al. (D-0168) montrent que le regroupement d'états peut briser la symétrie de Gallavotti-Cohen et violer la TUR à cause des effets de mémoire introduits par l'impossibilité de distinguer deux états. Piste : la validité d'un estimateur d'irréversibilité dépend à la fois du régime (distance à l'équilibre) et de la résolution d'observation. Meilleur contre-exemple : van der Meer compare deux bornes inférieures sur réseaux markoviens partiellement observés, Teza et al. étudient la statistique complète sous regroupement ; les objets comparés ne sont pas les mêmes, et aucun des deux ne porte sur des données cérébrales. Aucune conclusion transférable sans test.",
+    "verification_status": "non vérifiée"
+  },
+  {
+    "id": "C-0156",
+    "element_1": "D-0171",
+    "element_2": "D-0172",
+    "link_type": "Nuance",
+    "confidence": "Moyenne",
+    "questions": "Q-16",
+    "date": "28/12/2026",
+    "sources": "https://arxiv.org/abs/2612.41191 ; https://arxiv.org/abs/2612.40958",
+    "reasoning": "Deux prépublications du 24/12/2026 sur l'apprentissage continu (Q-16), dans deux cadres différents. COET (D-0171) préserve les valeurs singulières initiales des matrices de poids par transformations orthogonales, sans pénalité spectrale, et aide des agents de renforcement continu à garder leur capacité d'apprendre de nouvelles tâches après plusieurs changements de tâche (MetaWorld, DMC, Procgen). CoLES (D-0172) évalue oubli et plasticité en post-entraînement de LLM : un LoRA partagé apprend moins et oublie plus que le fine-tuning complet, le fine-tuning complet séquentiel peut dépasser l'entraînement joint de 1,31 point sur Qwen3-4B, et un oubli apparent peut venir du « format hijacking » sans perte de connaissance. Rapprochement : préserver la capacité d'apprendre et préserver les acquis ne se mesurent pas de la même façon selon le cadre, et une baisse de performance n'est pas toujours une perte. Meilleur contre-exemple : COET agit sur la plasticité en RL continu, CoLES mesure surtout l'oubli et propose une métrique de plasticité corrélée négativement à la performance ; les deux ne testent pas la même grandeur, et aucune comparaison directe n'est possible.",
+    "verification_status": "non vérifiée"
+  },
+  {
+    "id": "C-0157",
+    "element_1": "D-0176",
+    "element_2": "D-0165",
+    "link_type": "Piste à explorer",
+    "confidence": "Faible",
+    "questions": "Q-15",
+    "date": "28/12/2026",
+    "sources": "https://arxiv.org/abs/2612.40502 ; https://github.com/infinition/FluidLM",
+    "reasoning": "Deux réponses au mur mémoire du KV-cache (Q-15). Le token de 2 Ko (D-0176) garde l'attention mais compresse les clés et valeurs de toutes les couches d'un token d'un facteur 64 à 72 dans un code int4 partagé de 2 Ko, en conservant 98,8 à 99,3 % du bf16 exact sur LongBench (8 tâches) pour Qwen3-4B et Llama-3.1-8B-Instruct. FluidLM (D-0165) supprime le KV-cache en remplaçant l'attention par réaction-diffusion et SSM sélectif, avec une mémoire d'inférence annoncée linéaire, mais sa perte de 5,85 sur TinyStories à 44,2M paramètres n'est pas compétitive face à un Transformer équivalent. Piste : la compression inter-couches montre qu'une grande redondance existe entre les caches des couches, ce qui fixe une référence de coût mémoire pour toute architecture sans KV-cache. Meilleur contre-exemple : D-0176 compresse un Transformer déjà entraîné et performant, D-0165 est un prototype entraîné de zéro sur un seul jeu de données ; ni les tâches, ni les échelles, ni les métriques ne sont comparables.",
+    "verification_status": "non vérifiée"
   }
 ]

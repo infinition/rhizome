@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-27",
+  "maj": "2026-12-28",
   "semaine": [
     {
       "titre": "Lien Analogie : Séparation d'échelles : relie une dynamique dopaminergique phasique sub-seco…",
@@ -56,8 +56,14 @@
       "resultat": "[Simulation in silico, graine 42] Part de variance expliquée par l'hétérogénéité : η²(ε) = 0.968. L'asymétrie temporelle résiduelle reste détectable en scénario pur, mais chute en scénario mixte.",
       "limite": "Modèle nul markovien uniquement — aucune donnée EEG humaine analysée à ce stade.",
       "url": "labo/index.html#EXP-0001"
+    },
+    {
+      "titre": "Signatures non commutatives d'ordre 2/3 (area, third) contre somme commutative pour la durée subjective humaine (OSF 2zqfu) (simulation)",
+      "resultat": "Statut : protocole rédigé le 26/12/2026 (analyse croisée Singularity, C-0128). Aucun résultat à ce stade. Données : OSF `2zqfu` (https://osf.io/2zqfu), associées à D-0130.",
+      "limite": "Modèle nul markovien uniquement — aucune donnée EEG humaine analysée à ce stade.",
+      "url": "labo/index.html#EXP-0008"
     }
   ],
   "questions": [],
-  "couverture": "Couverture du 2026-12-27 : 28/28 sources OK, 893/893 entrées récupérées (787 nouvelles)."
+  "couverture": "Couverture du 2026-12-28 : 28/28 sources OK, 181/181 entrées récupérées (17 nouvelles)."
 }

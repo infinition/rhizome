@@ -1,0 +1,345 @@
+{
+  "schema_version": "1.1",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T05:40:41Z",
+  "window_days": 3,
+  "totals": {
+    "total_available": 181,
+    "fetched": 181,
+    "new": 17,
+    "duplicates": 164,
+    "sources_ok": 28,
+    "sources_partial": 0,
+    "sources_error": 0
+  },
+  "items": [
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "SLIT1 promotes dendritic branching and increases the density of overlapping HOMER1 and VGLUT1 puncta in cultured mouse hippocampal neurons",
+      "authors": [
+        "Nakamura, K.",
+        "Itagaki, K.",
+        "Sanaka, S.",
+        "Kamiya, S.",
+        "Kubo, A.",
+        "Morikawa, M.",
+        "Iwata, S.",
+        "Takei, Y."
+      ],
+      "published": "2026-12-27",
+      "doi": "10.64898/2026.12.22.776051",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.22.776051",
+      "abstract": "Axon guidance cues have long been known to regulate axonal growth and pathfinding. Less is known about how they shape dendritic arbors or influence transitions between immature and mature spine morphologies. This study examined how SLIT1 affects dendritic growth in developing mouse hippocampal neurons and the density of overlapping excitatory synaptic markers along mature dendrites in culture. In the mouse primary somatosensory cortex, the Slit receptor Roundabout 1 (ROBO1) localized to apical…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "What do neuronal engulfment sites reveal about individual microglia in the developing brain?",
+      "authors": [
+        "Navarro Quiroz, R.",
+        "Zarate Penata, E.",
+        "Escorcia Lindo, K.",
+        "Jaruffe Pinilla, A.",
+        "De Arco-Rodriguez, B. E.",
+        "Bello Lemus, Y.",
+        "Luna Rodriguez, I.",
+        "Acosta Hoyos, A."
+      ],
+      "published": "2026-12-27",
+      "doi": "10.64898/2026.12.26.776855",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.26.776855",
+      "abstract": "During brain development, microglia engulf dying neurons at their branches or cell body (soma). When branch engulfments decrease and soma engulfments increase, how many individual cells must show both changes? In this exploratory reanalysis, we compared six cell records per hour in each of three developing zebrafish before and during photoactivation of PST-1, a microtubule destabilizer. Across fish, branch engulfments fell from 42 to 15 and soma engulfments rose from 15 to 38. Both changes occu…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation",
+      "authors": [
+        "Pesti, B.",
+        "Lauria, R.",
+        "Kumpesa, N.",
+        "Badillo, S.",
+        "Kehm, S.",
+        "Giroud, N.",
+        "Richardson, M.",
+        "Girardeau, A."
+      ],
+      "published": "2026-12-27",
+      "doi": "10.64898/2026.12.23.776424",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.23.776424",
+      "abstract": "Clinical trials of TREM2-targeting antibodies in Alzheimer's disease have faced setbacks due to lack of efficacy or safety concerns. Here, we investigate an Fc-silenced TREM2/A{beta} bispecific antibody designed to preferentially engage plaque-associated microglia. It enabled A{beta}-coated beads uptake and activated the TREM2 signaling pathway in cell culture. While acute in vivo dosing enhanced amyloid uptake, chronic administration yielded a region-specific reduction in thalamic plaque burde…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "The glial cation-chloride cotransporter Ncc69 regulates heat- and bang-induced seizure susceptibility across distinct life stages in Drosophila melanogaster",
+      "authors": [
+        "Buczynski, B.",
+        "DeFazio, D. L.",
+        "Sipes, C.",
+        "Murphy, E. J.",
+        "Hinestroza, M. I.",
+        "Casciani, S.",
+        "Williams, M.",
+        "Pacheco, S."
+      ],
+      "published": "2026-12-27",
+      "doi": "10.64898/2026.12.22.776101",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.22.776101",
+      "abstract": "The nervous system must employ homeostatic processes to effectively adapt to environmental challenges, such as fluctuations in temperature, allowing organisms to maintain critical behavioral and physiological stability. Here we demonstrate that in Drosophila melanogaster, the glial cation-chloride cotransporter Ncc69 impacts susceptibility to heat-induced and bang-induced seizures due to function in neuropil ensheathing glia (EGN). Studies utilizing a temperature-sensitive Gal80 reveal that the…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Transcriptomic features of limbic/striatal circuits associate with learning in hyperactive Myt1l haploinsufficient mice",
+      "authors": [
+        "Jones, E. F.",
+        "Murrell, C. L.",
+        "McCullough, K. B.",
+        "Nasiru, M.",
+        "Nwacha, A.",
+        "McFarland White, K.",
+        "Nemera, M.",
+        "Feng, A."
+      ],
+      "published": "2026-12-27",
+      "doi": "10.64898/2026.12.22.776228",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.22.776228",
+      "abstract": "MYT1L haploinsufficiency causes MYT1L Syndrome, characterized by broad neurodevelopmental delays and significant challenges for patients/families due to emotional dysregulation, inattention, hyperactivity, and impulsivity. Here, using a comprehensive activity and learning pipeline on MYT1L Syndrome model mice and littermate controls, we demonstrate that individual mice exhibit stable, trait-like behavioral patterns across multiple tasks, revealing an interconnected axis of activity, learning, a…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain",
+      "authors": [
+        "Alves, C. L.",
+        "Bordes, J.",
+        "Kalbasi, A.",
+        "Andrianarivelo, N.",
+        "Bellone, C."
+      ],
+      "published": "2026-12-27",
+      "doi": "10.64898/2026.12.22.775879",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.22.775879",
+      "abstract": "How the brain keeps a stable functional organization while staying flexible to behavioural demands is unclear. Beyond what neurons are and encode, they can be grouped by the partners they fire with. We introduce temporal multiplex tracking to follow these functional communities over time, separately from firing-rate changes, in 942 electrophysiology sessions, mainly from mice. Communities were distinct from response tuning and shaped, but not defined, by anatomy, synaptic wiring and cell type.…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice",
+      "authors": [
+        "Gong, N. N.",
+        "Huang, Z.",
+        "Wang, Y.",
+        "Asan, A.",
+        "Iqbal, S.",
+        "Kozhemiako, N.",
+        "Jiang, C.",
+        "Guo, Z."
+      ],
+      "published": "2026-12-27",
+      "doi": "10.64898/2026.12.24.776683",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.24.776683",
+      "abstract": "Bipolar disorder (BP) and schizophrenia (SCZ) share substantial phenotypic, genetic, and symptomatic overlap, which complicates diagnostic separation and can delay effective treatment. Sleep EEG abnormalities are well established in SCZ, but whether BP shares them or shows distinct abnormalities is unclear. We compared sleep macroarchitecture and non-rapid eye movement (NREM) sleep microarchitecture across BP (n = 60), SCZ (n = 59), and healthy controls (HC; n = 85) using overnight high-density…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "A network model of hippocampal cognitive map formation, stability and drift by regulation of OLM interneurons",
+      "authors": [
+        "Gao, Y."
+      ],
+      "published": "2026-12-27",
+      "doi": "10.64898/2026.12.22.775802",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.22.775802",
+      "abstract": "During the exploration of a novel environment, hippocampal CA1 neurons rapidly develop place fields to represent a spatial cognitive map of the environment. After formation, place fields are gradually stabilized so that returning to the same environment can recover the previous field locations. Despite stabilized, place cells can still change its field locations in familiar environments after multiple days or weeks, called representation drift. The underlying circuitry mechanisms of cognitive m…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Bottom-up input robustly drives cortical burst firing",
+      "authors": [
+        "Tang, V. D.",
+        "Mojica Soto-Albors, R.",
+        "Yaeger, C.",
+        "Halgren, M.",
+        "Gao, S.",
+        "Harnett, M."
+      ],
+      "published": "2026-12-27",
+      "doi": "10.64898/2026.12.21.775914",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.21.775914",
+      "abstract": "Burst firing in cortical pyramidal neurons has been widely proposed to arise through coincident input to the apical dendritic tuft and the soma. This arrangement would provide a privileged output mode to convey specific information about top-down input. However, the contribution of this mechanism to burst firing in the awake neocortex remains unclear. Here we combined Neuropixels recordings, targeted optogenetic perturbations, and in vivo whole-cell recordings in mouse primary visual cortex to…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "A generative neocortical-hippocampal network model of memory replay",
+      "authors": [
+        "Fontaine, L.",
+        "Alexandre, F."
+      ],
+      "published": "2026-12-27",
+      "doi": "10.64898/2026.12.22.776030",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.22.776030",
+      "abstract": "The neocortex and the hippocampus are two complementary learning systems, which interact during memory construction and consolidation. The hippocampus quickly stores experiences using sparse, pattern-separated representations, which minimize interference between experiences. The neocortex slowly learns regularities from experience using dense, overlapping representations that allow it to generalize. The hippocampus replays the stored experiences back to the neocortex, where they are slowly tran…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Dense core vesicles map neuropeptide signaling across the fly brain-and-cord",
+      "authors": [
+        "Azatian, Y.",
+        "Delgado, K. M.",
+        "Gerhard, S.",
+        "McKim, T. H.",
+        "Salman, F.",
+        "Chang, Z.",
+        "Anastassatos, D.",
+        "Chen, S."
+      ],
+      "published": "2026-12-27",
+      "doi": "10.64898/2026.11.30.770294",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.11.30.770294",
+      "abstract": "Neuropeptides are the largest class of neuromodulators and can transform network function, but their organization across neurons and nervous systems is poorly understood. We inferred neuropeptide use by detecting 437 million dense core vesicles (DCVs) across two Drosophila connectomes, spanning a whole brain and a brain and nerve cord. DCV density varies continuously over 28-fold across cell types, suggesting a continuum of neuropeptidergic capacity. A fifth of cell types are DCVrich, most not…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "A Meta-Analysis of the Converging Effects of Different Antipsychotic Treatments on the Frontal Cortex Transcriptome in Laboratory Rodents and Non-Human Primates",
+      "authors": [
+        "Hagenauer, M. H.",
+        "Bhuiyan, M. R.",
+        "Geoghegan, E. M.",
+        "Flandreau, E. I.",
+        "Watson, S. J.",
+        "Akil, H."
+      ],
+      "published": "2026-12-27",
+      "doi": "10.64898/2026.06.24.734301",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.06.24.734301",
+      "abstract": "Psychotic illnesses are among the most debilitating classes of psychiatric disorders, requiring targeted and effective treatment strategies. Although antipsychotics are the primary pharmacological therapy for psychosis, their full range of effects remains unclear, including effects within the frontal cortex, a brain region linked structurally and functionally to psychotic disorders. To examine the effects of antipsychotic treatment on the frontal cortex, we conducted a meta-analysis of publicly…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Task-Dependent Effects of Channel Density on Multivariate Pattern Analysis and Spatial Representational Similarity Analysis: Evidence from Three EEG Datasets",
+      "authors": [
+        "Hou, L.",
+        "zhang, g.",
+        "Hao, Y.",
+        "Karkkainen, T.",
+        "Cong, F."
+      ],
+      "published": "2026-12-27",
+      "doi": "10.64898/2026.01.26.701731",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.01.26.701731",
+      "abstract": "Despite the widespread use of EEG decoding and representational similarity analysis (RSA), the impact of electrode density on these multivariate approaches has not been systematically evaluated, particularly across different visual cognitive paradigms. We compared four electrode configurations (19, 32, 64, and 128 channels) across three EEG datasets encompassing visual perception, visual search, and emotion-related visual attention. Following common filtering and resampling, the 128-channel rec…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Scale-mixture Langevin sampling in the subspaces of recurrent cortical circuit dynamics",
+      "authors": [
+        "Chen, Z.",
+        "Ren, Y.",
+        "Zhang, W.-H."
+      ],
+      "published": "2026-12-27",
+      "doi": "10.64898/2026.09.28.754844",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.09.28.754844",
+      "abstract": "Recurrent cortical circuits are hypothesized to perform Bayesian posterior sampling through their stochastic dynamics. Yet identifying which sampling algorithm a circuit intrinsically implements, as opposed to manually mapping designed algorithms onto circuits, requires rigorous theoretical analysis of the biological circuit dynamics, and remains a fundamental open challenge because of the analytical intractability of nonlinear recurrent dynamics. Here, we tackle this challenge through comprehe…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Developmental NMDA receptor signaling regulates cerebellar unipolar brush cell number and dampens excitability",
+      "authors": [
+        "Hariani, H. N.",
+        "Pena, G. A.",
+        "Joshlin, Z. E.",
+        "Balmer, T. S."
+      ],
+      "published": "2026-12-27",
+      "doi": "10.64898/2026.08.21.744536",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.08.21.744536",
+      "abstract": "Unipolar brush cells (UBCs) are excitatory interneurons that have a characteristic dendritic brush that amplifies and extends incoming signals in the cerebellum. UBCs transform synaptic input through their ionotropic and metabotropic glutamate receptors. Differential regulation of receptor subunits is a critical developmental process, but how the expression of glutamatergic receptors changes in UBCs as they develop is unclear. NMDA-type glutamate receptors (NMDARs) are particularly important fo…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "What is the folk concept of remembering?",
+      "authors": [],
+      "published": "2026-12-27",
+      "doi": "10.31219/osf.io/94p3w_v3",
+      "arxiv_id": "",
+      "url": "https://osf.io/94p3w_v3/",
+      "abstract": "What is involved in the concept of remembering? According to the Causal Theory, someone remembers an event only if (1) the event occurred (Factivity), (2) they experienced it themselves (Prior Experience), and (3) their current representation of it is appropriately caused by that experience (Causality). Post-causal theories reject one or more of these conditions. In two pre-registered experiments, we examine whether ordinary speakers conform with these conditions when they judge that someone re…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "What is the folk concept of remembering?",
+      "authors": [],
+      "published": "2026-12-27",
+      "doi": "10.31219/osf.io/94p3w_v2",
+      "arxiv_id": "",
+      "url": "https://osf.io/94p3w_v2/",
+      "abstract": "What is involved in understanding the concept of remembering? According to the Causal Theory, the most popular analysis of remembering in philosophy, someone can be said to remember if and only if (1) the remembered event occurred (Factivity), (2) one has had personal experience of the event (Prior Experience), and (3) there exists an appropriate causal connection between one’s current memory and one’s prior experience of the event (Causality). We tested whether this way of understanding rememb…"
+    }
+  ]
+}

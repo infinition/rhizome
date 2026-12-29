@@ -818,17 +818,17 @@
     "Singularity — lecture et propositions lundi/jeudi 08h00": {
       "status": "non planifiée ce mardi",
       "last_run": "2026-12-28 08:20 (Paris)",
-      "detail": "Cadence lundi et jeudi 08h00. Dernier passage constaté : commit c223156, journal J-0010. L'Issue #12 reste en etape:proposition."
+      "detail": "Cadence lundi et jeudi 08h00. Dernier passage constaté : commit c223156, journal J-0010. L'Issue #12 est depuis passée en etape:ecarte après le test de Guacamole du 29/12."
     },
     "Curiosity — antériorité et critique": {
-      "status": "pas encore due",
-      "last_run": "—",
-      "detail": "Cadence mardi et vendredi 09h00 ; le passage de ce mardi 29/12 n'était pas encore dû à 08h30. L'Issue #12 (COM-0026), arrivée le 27/12 à 08h55, est toujours en etape:proposition, sans verdict de Curiosity visible. Curiosity intervient aussi à l'arrivée d'une proposition."
+      "status": "exécutée",
+      "last_run": "2026-12-29 09:19 (Paris)",
+      "detail": "Passage du mardi 29/12 constaté sur l'Issue #12 (COM-0026) : Porte 2 antériorité à 09:19 (Paris), verdict « partiellement » ; Porte 3 critique à 09:19 (Paris), verdict « à tester ». L'Issue est ensuite passée en etape:test, puis en etape:ecarte après le test."
     },
     "Guacamole — test quotidien 10h00": {
-      "status": "pas encore due",
-      "last_run": "2026-12-28 10:10 (Paris)",
-      "detail": "Cadence quotidienne 10h00 si la file n'est pas vide ; le passage de ce mardi n'était pas encore dû. Dernière trace : préenregistrement opérationnel d'EXP-0009 (commit 223d885). La fiche reste « exécution en attente »."
+      "status": "exécutée",
+      "last_run": "2026-12-29 10:18 (Paris)",
+      "detail": "EXP-0010 : préenregistrement poussé avant exécution (commit 4a88b2f, 10:09 Paris), puis résultats (commit 158dbaa, 10:18 Paris). Simulation de l'ensemble de Mosam ; l'Issue #12 est passée en etape:ecarte, écartée dans le cadre testé selon les seuils préenregistrés."
     },
     "Neuneu — message du dimanche 10h00": {
       "status": "non planifiée ce mardi",
@@ -837,8 +837,8 @@
     },
     "Architect — génération quotidienne 18h00": {
       "status": "exécutée",
-      "last_run": "2026-12-28 18:15 (Paris)",
-      "detail": "Régénération des données du site et contrôle de validation le 2026-12-28 (0 erreur). Le passage du 29/12 à 18h00 n'est pas encore dû."
+      "last_run": "2026-12-29 18:10 (Paris)",
+      "detail": "Régénération des données du site et contrôle de validation le 2026-12-29 (0 erreur). data/index.json ne changeait que par l'horodatage ; data/home.json est inchangé."
     },
     "Architect — audit technique mardi/vendredi 08h30": {
       "status": "exécutée",

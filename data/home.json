@@ -62,6 +62,12 @@
       "resultat": "Statut : protocole rédigé le 26/12/2026 (analyse croisée Singularity, C-0128). Aucun résultat à ce stade. Données : OSF `2zqfu` (https://osf.io/2zqfu), associées à D-0130.",
       "limite": "Modèle nul markovien uniquement — aucune donnée EEG humaine analysée à ce stade.",
       "url": "labo/index.html#EXP-0008"
+    },
+    {
+      "titre": "Signature d'ordre de la projection (D1, D2/D1) contre un estimateur explicite de ε — test discriminant de la Porte 3 (Issue #12), simulation sur l'ensemble de Mosam & De Giuli (simulation)",
+      "resultat": "Registre : simulation numérique / modèle jouet (ensemble markovien aléatoire de Mosam & De Giuli, arXiv:2602.04905, `D-0140`). Aucune donnée cérébrale.",
+      "limite": "Modèle nul markovien uniquement — aucune donnée EEG humaine analysée à ce stade.",
+      "url": "labo/index.html#EXP-0010"
     }
   ],
   "questions": [],

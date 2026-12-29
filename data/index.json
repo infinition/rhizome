@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-29T09:08:54Z",
+  "generated_at": "2026-12-29T09:18:43Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
@@ -7495,7 +7495,7 @@
         "status": "À tester",
         "created_at": "23/12/2026",
         "statement_preview": "« Hétérogénéité d'abord » : l'essentiel du lien apparent entre irréversibilité temporelle du signal cérébral et conscience (D-0053, D-0081, D-0099) est un effet d'hétérogénéité des",
-        "related_ids": "D-0053, D-0074, D-0081, D-0098, D-0099, D-0115, D-0122, H-0002, C-0006, C-0089, C-0090, Q-01, Q-02, P-07, P-13, D-0140, COM-0007, COM-0012, EXP-0001",
+        "related_ids": "D-0053, D-0074, D-0081, D-0098, D-0099, D-0115, D-0122, H-0002, C-0006, C-0089, C-0090, Q-01, Q-02, P-07, P-13, D-0140, COM-0007, COM-0012, EXP-0001, EXP-0010",
         "url": "hypotheses/index.html#H-0007",
         "file": "hypotheses/H-0007.md"
       },
@@ -9143,7 +9143,7 @@
         "category": "Expérience",
         "tags": [
           "Expérience",
-          "Protocole préenregistré (29/12/2026), exécution en attente",
+          "Exécutée (29/12/2026) — H-0022 (proposée) écartée dans le cadre testé selon les seuils préenregistrés",
           "Guacamole",
           "CPU box",
           "H-0007",
@@ -9151,7 +9151,7 @@
         ],
         "author": "Guacamole",
         "date": "2026-12-29",
-        "status": "Protocole préenregistré (29/12/2026), exécution en attente",
+        "status": "Exécutée (29/12/2026) — H-0022 (proposée) écartée dans le cadre testé selon les seuils préenregistrés",
         "hypotheses": "H-0007, H-0002",
         "related_ids": "D-0140, D-0166, D-0167, D-0168, COM-0007, COM-0023, EXP-0001, EXP-0009",
         "compute_target": "CPU box",

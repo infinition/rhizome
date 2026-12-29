@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "updated_at": "2026-12-29T05:38:12Z",
+  "updated_at": "2026-12-29T05:47:52Z",
   "description": "Couverture de la collecte : par jour et par source, nombre récupéré, lu, retenu, et échecs. Un échec reste dans pending_failures tant qu'il n'est pas rattrapé. routines_status suit l'exécution des routines de l'équipe.",
   "days": [
     {
@@ -543,24 +543,24 @@
       "date": "2026-12-29",
       "window_days": 3,
       "totals": {
-        "total_available": 720,
-        "fetched": 720,
-        "new": 468,
+        "total_available": 742,
+        "fetched": 742,
+        "new": 474,
         "read": 0,
         "retained": 0,
-        "sources_ok": 27,
+        "sources_ok": 28,
         "sources_partial": 0,
-        "sources_error": 1
+        "sources_error": 0
       },
       "sources": {
         "arxiv-hep-th": {
-          "total_available": 0,
-          "fetched": 0,
-          "new": 0,
+          "total_available": 22,
+          "fetched": 22,
+          "new": 6,
           "read": 0,
           "retained": 0,
-          "status": "error",
-          "error": "HTTPError: HTTP Error 429: Too Many Requests"
+          "status": "ok",
+          "error": ""
         },
         "arxiv-gr-qc": {
           "total_available": 29,
@@ -808,16 +808,7 @@
       }
     }
   ],
-  "pending_failures": [
-    {
-      "source_id": "arxiv-hep-th",
-      "status": "error",
-      "first_failed_at": "2026-12-29T05:38:12Z",
-      "last_failed_at": "2026-12-29T05:38:12Z",
-      "attempts": 1,
-      "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "pending_failures": [],
   "routines_status": {
     "Singularity — collecte quotidienne 06h30": {
       "status": "exécutée",

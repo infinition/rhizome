@@ -1,16 +1,16 @@
 {
   "schema_version": "1.1",
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T05:38:12Z",
+  "generated_at": "2026-12-29T05:47:52Z",
   "window_days": 3,
   "totals": {
-    "total_available": 720,
-    "fetched": 720,
-    "new": 468,
-    "duplicates": 252,
-    "sources_ok": 27,
+    "total_available": 742,
+    "fetched": 742,
+    "new": 474,
+    "duplicates": 268,
+    "sources_ok": 28,
     "sources_partial": 0,
-    "sources_error": 1
+    "sources_error": 0
   },
   "items": [
     {
@@ -8285,6 +8285,98 @@
       "arxiv_id": "",
       "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
       "abstract": ""
+    },
+    {
+      "source_id": "arxiv-hep-th",
+      "track": [
+        "A"
+      ],
+      "title": "Four questions for a frontier de Sitter vacuum",
+      "authors": [
+        "Omer Guleryuz"
+      ],
+      "published": "2026-12-27",
+      "doi": "",
+      "arxiv_id": "2612.43543",
+      "url": "https://arxiv.org/abs/2612.43543",
+      "abstract": "De Luca, Silverstein and Torroba recently proposed a metastable de Sitter vacuum of M theory with an explicit potential. We ask four questions about it. Is the vacuum isolated? It is not. We find de Sitter minima of this potential for 18,379 choices of the fluxes, certify each minimum by a computer-assisted proof, and prove that only finitely many choices are possible. A scaling law explains the size of this family and how small the vacuum energy can become. How much may the potential change? E…"
+    },
+    {
+      "source_id": "arxiv-hep-th",
+      "track": [
+        "A"
+      ],
+      "title": "Flatness obstruction and magnetized vacua in Yang-Mills theories on two-dimensional orbifolds",
+      "authors": [
+        "Kentaro Kojima",
+        "Yusuke Ushijima"
+      ],
+      "published": "2026-12-27",
+      "doi": "",
+      "arxiv_id": "2612.43342",
+      "url": "https://arxiv.org/abs/2612.43342",
+      "abstract": "A pure Yang-Mills theory on an orbifold is specified not only by the gauge group and geometry but also by the twists defining the boundary conditions of the gauge fields. These boundary conditions can give rise to a global obstruction to flatness, requiring a nonzero magnetic field in the classical vacuum even when the gauge group is simply connected. We investigate the classical vacuum structure and fluctuation spectra of Yang-Mills theories on $T^2/\\mathbb{Z}_N$ ($N=2,3$) with a compact simpl…"
+    },
+    {
+      "source_id": "arxiv-hep-th",
+      "track": [
+        "A"
+      ],
+      "title": "Analytic geometry of moduli of curves and bundles",
+      "authors": [
+        "Leon A Takhtajan"
+      ],
+      "published": "2026-12-27",
+      "doi": "10.4213/rm10332",
+      "arxiv_id": "2612.43121",
+      "url": "https://arxiv.org/abs/2612.43121",
+      "abstract": "This survey addresses various topics in the complex, symplectic, spectral, and algebraic geometry of moduli spaces of algebraic curves and of stable vector bundles over a curve."
+    },
+    {
+      "source_id": "arxiv-hep-th",
+      "track": [
+        "A"
+      ],
+      "title": "Quadratic Boundary JT Gravity as $φ^4$ Quantum Mechanics",
+      "authors": [
+        "Cem Dalkirmaz"
+      ],
+      "published": "2026-12-26",
+      "doi": "",
+      "arxiv_id": "2612.43064",
+      "url": "https://arxiv.org/abs/2612.43064",
+      "abstract": "We construct a quadratic boundary deformation of Euclidean Jackiw-Teitelboim (JT) gravity in its $\\mathrm{SL}(2,\\mathbb{R})$ BF formulation on hyperbolic trumpet and double trumpet topologies, establishing an exact, non-perturbative path integral equivalence to 0+1D $φ^4$ quantum mechanics. On the asymptotic $\\mathrm{AdS}_2$ rim, a strictly $LN_-$ invariant quadratic boundary action yields well-posed nonlinear Robin conditions while preserving $LN_-$ as a gauge redundancy. On the fixed holonomy…"
+    },
+    {
+      "source_id": "arxiv-hep-th",
+      "track": [
+        "A"
+      ],
+      "title": "Mixing of conformal spins by the running coupling in the six-gluon Mandelstam cut of planar QCD",
+      "authors": [
+        "Alex Prygarin",
+        "Claudelle Capasia Madjuogang Sandeu"
+      ],
+      "published": "2026-12-26",
+      "doi": "",
+      "arxiv_id": "2612.42878",
+      "url": "https://arxiv.org/abs/2612.42878",
+      "abstract": "We show that the running coupling mixes conformal spins one and minus one, the two spins that give the fastest growth with energy in the six-gluon Mandelstam cut of planar QCD. In multi-Regge kinematics we compute the matrix element for the rapidity evolution of the exchanged pair of Reggeized gluons, to next-to-leading logarithmic accuracy in the cut. The spins mix because the scale of the coupling varies with the angle between the two Reggeized gluons' transverse momenta. The mixing of two st…"
+    },
+    {
+      "source_id": "arxiv-hep-th",
+      "track": [
+        "A"
+      ],
+      "title": "Supersymmetric QCD$_2$ with massless quarks in the Veneziano limit",
+      "authors": [
+        "Wenrong Sun"
+      ],
+      "published": "2026-12-26",
+      "doi": "",
+      "arxiv_id": "2612.42727",
+      "url": "https://arxiv.org/abs/2612.42727",
+      "abstract": "Two-dimensional $SU(N)$ gauge theory with an adjoint Majorana fermion of mass $m$ and massless quarks has a supersymmetric massive spectrum at $m^2=m_s^2=g^2(N+N_f)/2π$. We compute this spectrum at large $N$ for any fixed ratio $κ=N_f/N$, by light-cone quantization in a basis of color currents that keeps supersymmetry exact at finite resolution. In the planar limit two blocks of the color current algebra, mesons and gluinoballs, determine all massive states other than baryons. The mass of the l…"
     }
   ]
 }

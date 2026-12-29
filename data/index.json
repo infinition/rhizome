@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-29T05:48:02Z",
+  "generated_at": "2026-12-29T09:08:54Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
@@ -16,7 +16,7 @@
     "recap_archives": 3,
     "articles_pending": 0,
     "rfcs": 1,
-    "experiments": 6,
+    "experiments": 7,
     "by_domain": {
       "Cosmologie": 27,
       "Gravité & relativité": 31,
@@ -89,7 +89,7 @@
     "question": "Q-23",
     "phenomenon": "P-17",
     "rfc": "RFC-0002",
-    "experiment": "EXP-0010",
+    "experiment": "EXP-0011",
     "article": "A-0001"
   },
   "entities": {
@@ -9135,6 +9135,28 @@
         "compute_target": "CPU box",
         "url": "experiments/index.html#EXP-0009",
         "file": "experiments/EXP-0009-signatures-ordre-eeg/README.md"
+      },
+      {
+        "id": "EXP-0010",
+        "title": "Signature d'ordre de la projection (D1, D2/D1) contre un estimateur explicite de ε — test discriminant de la Porte 3 (Issue #12), simulation sur l'ensemble de Mosam & De Giuli",
+        "description": "Signature d'ordre de la projection (D1, D2/D1) contre un estimateur explicite de ε — test discriminant de la Porte 3 (Issue #12), simulation sur l'ensemble de Mosam & De Giuli",
+        "category": "Expérience",
+        "tags": [
+          "Expérience",
+          "Protocole préenregistré (29/12/2026), exécution en attente",
+          "Guacamole",
+          "CPU box",
+          "H-0007",
+          "H-0002"
+        ],
+        "author": "Guacamole",
+        "date": "2026-12-29",
+        "status": "Protocole préenregistré (29/12/2026), exécution en attente",
+        "hypotheses": "H-0007, H-0002",
+        "related_ids": "D-0140, D-0166, D-0167, D-0168, COM-0007, COM-0023, EXP-0001, EXP-0009",
+        "compute_target": "CPU box",
+        "url": "experiments/index.html#EXP-0010",
+        "file": "experiments/EXP-0010-signature-ordre-projection/README.md"
       }
     ],
     "recap_archives": [

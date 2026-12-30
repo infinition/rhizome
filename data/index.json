@@ -1,14 +1,14 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-30T05:56:35Z",
+  "generated_at": "2026-12-30T09:04:04Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
     "discoveries": 177,
     "correlations": 157,
     "hypotheses": 21,
-    "reviews": 25,
-    "open_reviews": 0,
+    "reviews": 26,
+    "open_reviews": 1,
     "questions": 22,
     "phenomena": 16,
     "journal": 10,
@@ -48,7 +48,7 @@
       "Fragilisée": 1
     },
     "top_tags": {
-      "Moyenne": 112,
+      "Moyenne": 113,
       "En cours": 105,
       "Q-02": 72,
       "Q-08": 71,
@@ -84,7 +84,7 @@
     "discovery": "D-0178",
     "correlation": "C-0158",
     "hypothesis": "H-0022",
-    "review": "COM-0026",
+    "review": "COM-0028",
     "journal": "J-0011",
     "question": "Q-23",
     "phenomenon": "P-17",
@@ -8265,6 +8265,26 @@
         "status": "Partiellement accepté",
         "url": "governance/index.html#COM-0025",
         "file": "reviews/COM-0025.md"
+      },
+      {
+        "id": "COM-0027",
+        "title": "Chantier B. Ajouter un contrôle qui permute deux boucles fermées. Une signature spatiale globale de degré 3 perd leur o…",
+        "description": "**Origine et portée.** EXP-0004 §4E compare des descripteurs sur un banc simulé avec boucle parasite. La réussite sur ce banc laisse ouverte une question distincte pour H-0019 et le volet robotique de H-0021. Un lecteur…",
+        "category": "Revue",
+        "tags": [
+          "Nouveau",
+          "Moyenne",
+          "Thelgaar",
+          "Contre-expertise mathématique externe"
+        ],
+        "date": "30/12/2026",
+        "author": "Thelgaar",
+        "review_type": "Contre-expertise mathématique externe",
+        "target_ids": "H-0019, H-0021, D-0145, EXP-0004",
+        "priority": "Moyenne",
+        "status": "Nouveau",
+        "url": "governance/index.html#COM-0027",
+        "file": "reviews/COM-0027.md"
       }
     ],
     "questions": [

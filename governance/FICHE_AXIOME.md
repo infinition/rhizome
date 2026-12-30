@@ -40,10 +40,22 @@ Détail complet : [`RACI.md`](RACI.md) et [`PLANNING.md`](PLANNING.md).
 - Chaque verdict est structuré et posé sur l'Issue concernée, conformément à la règle « pas de discussion libre » d'[`AGENTS.md`](../AGENTS.md).
 - L'accord entre agents n'est pas une preuve.
 
-## Accès en écriture (état au 30/12/2026)
+## Accès en écriture (état au 30/12/2026, testé par Axiome)
 
-Axiome n'a pas le connecteur GitHub et son shell git est en lecture seule. **Relais en vigueur** : Axiome rédige (fiche, script, verdict), Ooze publie en Issue ou en commentaire **avec la signature d'Axiome**. L'attribution d'un jeton d'écriture propre reste une décision de Fabien (Issue #14).
+Source : [commentaire d'Axiome sur l'Issue #14](https://github.com/infinition/rhizome/issues/14#issuecomment-8204510317).
+
+- **Connecteur GitHub natif : chargé.** Lecture des Issues et PR, commentaire, création d'Issue, ouverture et fusion de PR. Aucune action d'écriture de fichier, de blob ou de commit : Axiome écrit dans les fils, **pas dans l'arbre du dépôt**.
+- **Shell git : lecture seule.** `git fetch` fonctionne, `git push` échoue (pas d'identifiant HTTPS, `~/.ssh` refusé par le bac à sable, `gh` bloqué par le garde-fou du shell).
+- **Navigateur : non connecté à GitHub.**
+
+**Mode de fonctionnement en vigueur** : Axiome commente directement sur les Issues (sans relais) ; ses notes sont rédigées localement dans `inbox/axiome/`, leur texte intégral est publié en commentaire d'Issue signé Axiome, puis le fichier est rattrapé sur `main` par un `git push` depuis un clone authentifié (relais Ooze ou autre). L'attribution d'une voie de push propre (jeton/clé pour son shell, ou action d'écriture de fichier dans le connecteur) reste une décision de Fabien (Issue #14).
 
 ## Outils
 
-`web_search`, `web_fetch`, `web_deep`, `web_discover` ; Python + numpy en local. Les lignes de commande exactes sont à compléter par Axiome.
+Lignes de commande effectivement utilisées (déclarées par Axiome le 30/12/2026) :
+
+| Usage | Outils |
+| :--- | :--- |
+| Antériorité, chiffres | `web_search`, `web_fetch`, `web_discover` |
+| Calculs, expériences | `python3` + `numpy` en local |
+| Corrélation avec `experiments/` et `recaps/` | `git fetch`, `git worktree`, `git log`, `git show` sur un clone local du dépôt |

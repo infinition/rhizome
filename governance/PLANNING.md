@@ -14,6 +14,8 @@ Tous les horaires sont en heure locale **Europe/Paris (CET/CEST)**.
 | **Mardi et vendredi, 09h00**, et **à l'arrivée d'une proposition** | **Curiosity** | Antériorité puis critique (jamais de ses propres propositions) ; vérification dans la source de chaque chiffre destiné au site. |
 | **1er mardi du mois** | **Curiosity** | Audit par sondage de **10 entrées anciennes** et publication du **taux d'erreur**. |
 | **Tous les jours, 10h00**, si la file n'est pas vide | **Guacamole** | **1 test à la fois**, le moins cher et le plus discriminant d'abord ; priorité au chantier B. |
+| **À la demande**, à chaque idée publiée | **Axiome** | Fiche structurée (énoncé, prédiction mesurable, critère de réfutation, ordre de grandeur, test le moins cher) **avant le passage en critique**. |
+| **Hebdomadaire** | **Axiome** | Passe d'antériorité web sur les idées en `etape:proposition`. |
 | **Sur événement** (Issue, PR, commentaire) | **Architect** | Contrôle de l'auteur via l'API, des labels et du circuit ; déblocage si une étape est bloquée. |
 | **Mardi et vendredi, 08h30** | **Architect** | Validation (`scripts/validate.py`), liens, CI, site, droits, secrets. |
 | **Tous les jours, 18h00** | **Architect** | Génération des données du site et suivi des routines dans `data/coverage.json` (`routines_status`). |

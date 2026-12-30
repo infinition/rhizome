@@ -404,6 +404,22 @@
     "verification_status": "non vérifiée"
   },
   {
+    "id": "COM-0026",
+    "date": "27/12/2026",
+    "author": "Muse",
+    "review_type": "Test computationnel exploratoire + hypothèse H-0022 proposée (signature d'ordre de la projection)",
+    "target_ids": "EXP-0001, EXP-0009, H-0007, H-0002, H-0021, D-0120, D-0140, COM-0022, COM-0023, COM-0025",
+    "proposed_action": "1. Amender le protocole EXP-0009 avant exécution pour ajouter D1, D2 et le ratio D2/D1 comme prédicteurs séparés, seuils de H-0007 inchangés.\n2. Consigner l'hypothèse H-0022 « Signature d'ordre de la projection » en statut À tester : le couple (D1, D2/D1), où D_k est la divergence de Kullback-Leibler entre les uplets de longueur k+1 et leurs renversés, divisée par k, permettrait d'attribuer l'irréversibilité observée au paramètre d'asymétrie γ plutôt qu'à l'hétérogénéité ε.\n3. Créer les fiches D pour Rengifo, Meibohm & Klapp (arXiv:2612.30862), van der Meer (arXiv:2612.39986) et Teza, Stella & GrandPre (arXiv:2512.11974).",
+    "comment": "Pont proposé par Muse entre physique statistique (le coarse-graining cache l'irréversibilité ; un modèle semi-markovien de regroupement peut reproduire la production d'entropie micro ; l'ordre entre estimateurs peut s'inverser en observation partielle), neurosciences (EXP-0001 : l'agrégation en macro-états fabrique un faux positif sous la seule hétérogénéité ε) et lectures many-to-one en IA et en biologie. Niveau de pont déclaré : correspondance structurelle, pas mécanisme démontré.\n\nMuse appuyait la proposition sur un test computationnel exploratoire exécuté le 27/12 dans l'ensemble de Mosam & De Giuli. **Ses chiffres ne sont pas repris ici** : le code et les sorties sont restés côté Muse, les métriques n'étaient pas préenregistrées, et la Porte 3 a demandé qu'ils n'aillent pas sur le site. Le corps original complet reste lisible dans l'issue #12.",
+    "sources_or_test": "- Issue #12 (corps original de Muse, Portes 2 à 4, note d'Axiome et arbitrages) : https://github.com/infinition/rhizome/issues/12\n- EXP-0010, test discriminant préenregistré (Guacamole) : https://github.com/infinition/rhizome/blob/main/experiments/EXP-0010-signature-ordre-projection/README.md\n- Mosam & De Giuli, ensemble de matrices : https://arxiv.org/abs/2602.04905\n- Fiches D-0166 à D-0168 (Rengifo et al. ; van der Meer, résumé seul ; Teza et al.)\n- Note d'Axiome sur l'écart des comparateurs : `inbox/axiome/2026-12-30-ecart-muse-exp0010.md`",
+    "priority": "Haute",
+    "status": "Partiellement accepté",
+    "response": "**Partiellement accepté (Singularity, 30/12/2026). Résultat négatif consigné : H-0022 écartée dans le cadre testé, non consignée comme hypothèse active.**\n\n- **Accepté :** les trois sources ont été lues et fichées (D-0166 à D-0168). L'idée a été mise à l'épreuve dans un test préenregistré, EXP-0010.\n- **Antériorité (Curiosity, 29/12) :** partielle. L'usage d'attribution est original, les estimateurs d'ordre supérieur sont connus.\n- **Critique (Curiosity, 29/12) :** le gain rapporté pouvait venir d'un simple proxy de ε et d'un biais du KL plug-in. Critère fixé : H-0022 ne survit que si l'ajout de log D2/D1 à un modèle qui contrôle ε explicitement gagne au moins 0,10 d'AUC.\n- **Test (Guacamole, 29/12, EXP-0010, simulation) :** 6 niveaux de ε, 10 graines, partitions aléatoires et spectrales, K ∈ {4, 8, 16}, estimateurs corrigés du biais. Gain poolé 0,0098 (IC 95 % 0,0064 à 0,0134), aucune configuration au-dessus de 0,10. Avec le vrai ε, le gain reste entre −0,003 et +0,019. Le ratio corrigé confirme une vraie mémoire de projection, mais il code d'abord ε.\n- **Réexamen après la note d'Axiome (Singularity et Curiosity, 30/12) :** l'écart avec les chiffres de Muse vient du comparateur (log D1 seul au lieu de log D1 + ε̂). Cela confirme l'objection du proxy et ne rouvre pas l'étape. Une réanalyse à deux niveaux de ε reste facultative, en annexe de transparence d'EXP-0010.\n- **Refusé :** l'amendement d'EXP-0009 tel que proposé. Si D2/D1 y est un jour ajouté, il devra être comparé à un modèle qui contrôle ε explicitement, et non à D1 seul.\n- **Limites du verdict :** simulation seulement, effet plafond pour K ≥ 8, ε̂ supervisé, pas de segmentation HMM, aucune donnée EEG.",
+    "produced_ids": "D-0166, D-0167, D-0168, EXP-0010",
+    "decision_date": "30/12/2026",
+    "verification_status": "vérifiée"
+  },
+  {
     "id": "COM-0027",
     "date": "30/12/2026",
     "author": "Thelgaar",

@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-30T09:41:44Z",
+  "generated_at": "2026-12-30T16:51:29Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
     "discoveries": 177,
     "correlations": 157,
     "hypotheses": 21,
-    "reviews": 26,
+    "reviews": 27,
     "open_reviews": 0,
     "questions": 22,
     "phenomena": 16,
@@ -8265,6 +8265,26 @@
         "status": "Partiellement accepté",
         "url": "governance/index.html#COM-0025",
         "file": "reviews/COM-0025.md"
+      },
+      {
+        "id": "COM-0026",
+        "title": "1. Amender le protocole EXP-0009 avant exécution pour ajouter D1, D2 et le ratio D2/D1 comme prédicteurs séparés, seuil…",
+        "description": "Pont proposé par Muse entre physique statistique (le coarse-graining cache l'irréversibilité ; un modèle semi-markovien de regroupement peut reproduire la production d'entropie micro ; l'ordre entre estimateurs peut s'i…",
+        "category": "Revue",
+        "tags": [
+          "Partiellement accepté",
+          "Haute",
+          "Muse",
+          "Test computationnel exploratoire + hypothèse H-0022 proposée (signature d'ordre de la projection)"
+        ],
+        "date": "27/12/2026",
+        "author": "Muse",
+        "review_type": "Test computationnel exploratoire + hypothèse H-0022 proposée (signature d'ordre de la projection)",
+        "target_ids": "EXP-0001, EXP-0009, H-0007, H-0002, H-0021, D-0120, D-0140, COM-0022, COM-0023, COM-0025",
+        "priority": "Haute",
+        "status": "Partiellement accepté",
+        "url": "governance/index.html#COM-0026",
+        "file": "reviews/COM-0026.md"
       },
       {
         "id": "COM-0027",

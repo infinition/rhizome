@@ -64,6 +64,12 @@
       "url": "labo/index.html#EXP-0008"
     },
     {
+      "titre": "Signatures continues d'ordre 2/3 (area + third) contre production d'entropie discrète sur EEG ouvert (éveil vs sédation), après résidualisation de l'hétérogénéité (simulation)",
+      "resultat": "Statut : protocole rédigé le 26/12/2026, prolongeant COM-0023 (Muse, test computationnel de H-0007) et les corrélations C-0126 / C-0127. Exécutée le 30/12/2026 ; résultats en section 4. Données EEG réelles ouvertes, analyse secondaire. Jeu candidat : NEMAR `nm001100` (https://nemar.org/dataset/nm001100), signalé par COM-0012 ; couverture des labels et conditions (éveil, sommeil, sédation) à vérifier avant tout usage. Si le jeu ne contient pas de contraste éveil vs sédation/sommeil exploitable, documenter l'échec et proposer un autre jeu EEG ouvert, sans changer les critères.",
+      "limite": "Modèle nul markovien uniquement — aucune donnée EEG humaine analysée à ce stade.",
+      "url": "labo/index.html#EXP-0009"
+    },
+    {
       "titre": "Signature d'ordre de la projection (D1, D2/D1) contre un estimateur explicite de ε — test discriminant de la Porte 3 (Issue #12), simulation sur l'ensemble de Mosam & De Giuli (simulation)",
       "resultat": "Registre : simulation numérique / modèle jouet (ensemble markovien aléatoire de Mosam & De Giuli, arXiv:2602.04905, `D-0140`). Aucune donnée cérébrale.",
       "limite": "Modèle nul markovien uniquement — aucune donnée EEG humaine analysée à ce stade.",

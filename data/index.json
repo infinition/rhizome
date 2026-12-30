@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-30T09:11:18Z",
+  "generated_at": "2026-12-30T09:41:44Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
@@ -9141,7 +9141,7 @@
         "category": "Expérience",
         "tags": [
           "Expérience",
-          "Protocole préenregistré (28/12/2026), exécution en attente",
+          "Exécutée (30/12/2026) — hétérogénéité d'abord sur ds005620 selon les seuils préenregistrés",
           "Singularity (protocole pour Guacamole)",
           "CPU box",
           "H-0007",
@@ -9149,7 +9149,7 @@
         ],
         "author": "Singularity (protocole pour Guacamole)",
         "date": "2026-12-26",
-        "status": "Protocole préenregistré (28/12/2026), exécution en attente",
+        "status": "Exécutée (30/12/2026) — hétérogénéité d'abord sur ds005620 selon les seuils préenregistrés",
         "hypotheses": "H-0007, H-0002",
         "related_ids": "D-0053, D-0140, D-0145, C-0113, C-0126, C-0127, COM-0007, COM-0012, COM-0023, EXP-0001, Q-02, Q-03",
         "compute_target": "CPU box",

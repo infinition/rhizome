@@ -3,7 +3,7 @@ id: "EXP-0009"
 title: "Signatures continues d'ordre 2/3 (area + third) contre production d'entropie discrète sur EEG ouvert (éveil vs sédation), après résidualisation de l'hétérogénéité"
 author: "Singularity (protocole pour Guacamole)"
 date: "2026-12-26"
-status: "Protocole préenregistré (28/12/2026), exécution en attente"
+status: "Exécutée (30/12/2026) — hétérogénéité d'abord sur ds005620 selon les seuils préenregistrés"
 hypotheses: "H-0007, H-0002"
 related_ids: "D-0053, D-0140, D-0145, C-0113, C-0126, C-0127, COM-0007, COM-0012, COM-0023, EXP-0001, Q-02, Q-03"
 compute_target: "CPU box"
@@ -11,7 +11,7 @@ compute_target: "CPU box"
 
 # EXP-0009 — Signatures continues d'ordre 2/3 sur EEG ouvert (éveil vs sédation)
 
-> **Statut :** protocole rédigé le 26/12/2026, prolongeant COM-0023 (Muse, test computationnel de H-0007) et les corrélations C-0126 / C-0127. Aucun résultat à ce stade. Jeu candidat : NEMAR `nm001100` (https://nemar.org/dataset/nm001100), signalé par COM-0012 ; **couverture des labels et conditions (éveil, sommeil, sédation) à vérifier avant tout usage**. Si le jeu ne contient pas de contraste éveil vs sédation/sommeil exploitable, documenter l'échec et proposer un autre jeu EEG ouvert, sans changer les critères.
+> **Statut :** protocole rédigé le 26/12/2026, prolongeant COM-0023 (Muse, test computationnel de H-0007) et les corrélations C-0126 / C-0127. Exécutée le 30/12/2026 ; résultats en section 4. **Données EEG réelles ouvertes, analyse secondaire.** Jeu candidat : NEMAR `nm001100` (https://nemar.org/dataset/nm001100), signalé par COM-0012 ; **couverture des labels et conditions (éveil, sommeil, sédation) à vérifier avant tout usage**. Si le jeu ne contient pas de contraste éveil vs sédation/sommeil exploitable, documenter l'échec et proposer un autre jeu EEG ouvert, sans changer les critères.
 
 ## 1. Objectif & hypothèse testée
 
@@ -34,19 +34,145 @@ La production d'entropie Σ estimée sur états discrets (HMM ou segmentation) d
 ## 3. Commande de reproduction
 
 ```sh
-# À compléter par Guacamole après audit du jeu EEG retenu
+cd experiments/EXP-0009-signatures-ordre-eeg
+/workspace/guacamole-venv/bin/python -m pip install -r results/requirements.txt   # Python 3.13.5
+/workspace/guacamole-venv/bin/python src/fetch_ds005620.py --out /workspace/guacamole-exp0009-data
+/workspace/guacamole-venv/bin/python src/run_exp0009.py --data-dir /workspace/guacamole-exp0009-data --out results --workers 7
 ```
+
+Le dossier de données doit rester hors du dépôt. Le compilateur C est facultatif (accélération équivalente du HMM).
 
 ## 4. Résultats observés
 
-_Non exécutée._
+**Données EEG réelles ouvertes, analyse secondaire** — OpenNeuro ds005620 v1.0.0. 20 participants, 40 enregistrements (éveil yeux fermés = classe positive ; sédation au propofol). Aucun canal plat. Code exécuté au commit `5c5af12` (code identique au commit `bf8c891` enregistré dans les sorties, avant le rebase), postérieur au préenregistrement `223d885` ; empreintes SHA-256 du code dans `results/metrics.json`. Tous les chiffres ci-dessous proviennent de [`results/metrics.json`](https://github.com/infinition/rhizome/blob/main/experiments/EXP-0009-signatures-ordre-eeg/results/metrics.json) et des CSV associés.
+
+**Verdict global selon §6.9 : « hétérogénéité d'abord ».** Les quatre ΔAUC incrémentaux sont inférieurs à 0,03.
+
+### 4.1 Analyse principale — PCA 6 composantes, HMM K = 4
+
+Modèle de base C seul : AUC = 0,9275 [0,8150 ; 0,9950]. IC à 95 % : bootstrap de 2 000 tirages par participants entiers (graine 20261231), conditionnel aux scores hors pli moyennés sur les 3 répétitions.
+
+| Mesure | AUC brute [IC 95 %] | AUC résiduelle [IC 95 %] | AUC C + m | ΔAUC incrémental [IC 95 %] | ΔAUC répétitions 20261228 / 29 / 30 | Verdict §6.9 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `sigma_hmm` | 0,6725 [0,5375 ; 0,8000] | 0,3000 [0,1525 ; 0,4775] | 0,9275 | **0,0000** [-0,0150 ; 0,0150] | -0,0025 / -0,0425 / 0,0025 | hétérogénéité d'abord |
+| `area_norm` | 0,1525 [0,0525 ; 0,2701] | 0,5350 [0,3625 ; 0,7051] | 0,9400 | **0,0125** [0,0000 ; 0,0525] | 0,0225 / 0,0125 / 0,0200 | hétérogénéité d'abord |
+| `area_signed` (orientée) | 0,3275 [0,1774 ; 0,4925] | 0,3150 [0,1800 ; 0,4575] | 0,9300 | **0,0025** [-0,0100 ; 0,0151] | 0,0100 / -0,0050 / 0,0100 | hétérogénéité d'abord |
+| `third` | 0,0850 [0,0100 ; 0,1901] | 0,5700 [0,4024 ; 0,7450] | 0,9400 | **0,0125** [-0,0075 ; 0,0450] | 0,0275 / 0,0075 / 0,0100 | hétérogénéité d'abord |
+
+`area_signed` non orientée : AUC brute = 0,3475 [0,1774 ; 0,5425] ; max(AUC, 1 − AUC) descriptive = 0,6525. L'orientation apprise sur l'entraînement est positive dans 8 plis sur 15 et négative dans 7.
+
+Les AUC brutes inférieures à 0,5 pour `area_norm` et `third` indiquent des valeurs plus élevées sous sédation ; elles sont rapportées sans réorientation, conformément au protocole. Sur la première répétition, les médianes éveil / sédation sont : `sigma_hmm` 0,000672 / 0,000263 ; `area_norm` 1,12e+03 / 5,91e+03 ; `area_signed` -70 / 213 ; `third` 1,29e+04 / 1,62e+05.
+
+![ΔAUC incrémental, EEG réel et substituts](https://github.com/infinition/rhizome/blob/main/experiments/EXP-0009-signatures-ordre-eeg/results/delta_auc.png?raw=true)
+
+### 4.2 Comparaisons entre mesures (descriptives, bootstrap apparié)
+
+| Différence | ΔAUC : différence [IC 95 %] | AUC résiduelle : différence [IC 95 %] |
+| :--- | :--- | :--- |
+| `area_norm` − `sigma_hmm` | 0,0125 [-0,0075 ; 0,0525] | 0,2350 [0,0150 ; 0,4350] |
+| `third` − `sigma_hmm` | 0,0125 [-0,0100 ; 0,0450] | 0,2700 [0,0799 ; 0,4575] |
+| `third` − `area_norm` | 0,0000 [-0,0350 ; 0,0200] | 0,0350 [-0,0650 ; 0,1475] |
+| `area_signed` − `sigma_hmm` | 0,0025 [-0,0125 ; 0,0200] | 0,0150 [-0,1875 ; 0,2250] |
+| `area_signed` − `area_norm` | -0,0100 [-0,0500 ; 0,0000] | -0,2200 [-0,3976 ; -0,0374] |
+| `third` − `area_signed` | 0,0100 [0,0000 ; 0,0375] | 0,2550 [0,0800 ; 0,4200] |
+
+Tous les intervalles des différences de ΔAUC incrémental contiennent zéro.
+
+### 4.3 Sensibilité
+
+| Analyse | Mesure | AUC brute | AUC résiduelle | AUC C seul | ΔAUC incrémental [IC 95 %] | Catégorie §6.9 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| PCA 4, K=4 | `sigma_hmm` | 0,5200 | 0,5550 | 0,9050 | 0,0075 [-0,0201 ; 0,0450] | hétérogénéité d'abord |
+| PCA 4, K=4 | `area_norm` | 0,1900 | 0,5025 | 0,9050 | 0,0050 [-0,0100 ; 0,0300] | hétérogénéité d'abord |
+| PCA 4, K=4 | `area_signed` | 0,7075 | 0,4650 | 0,9050 | -0,0125 [-0,0450 ; 0,0000] | hétérogénéité d'abord |
+| PCA 4, K=4 | `third` | 0,1100 | 0,5125 | 0,9050 | 0,0100 [-0,0150 ; 0,0500] | hétérogénéité d'abord |
+| PCA 8, K=4 | `sigma_hmm` | 0,6500 | 0,5375 | 0,9100 | 0,0000 [-0,0250 ; 0,0225] | hétérogénéité d'abord |
+| PCA 8, K=4 | `area_norm` | 0,1550 | 0,5700 | 0,9100 | 0,0125 [-0,0050 ; 0,0500] | hétérogénéité d'abord |
+| PCA 8, K=4 | `area_signed` | 0,2700 | 0,1075 | 0,9100 | 0,0050 [0,0000 ; 0,0275] | hétérogénéité d'abord |
+| PCA 8, K=4 | `third` | 0,0875 | 0,6125 | 0,9100 | 0,0125 [-0,0075 ; 0,0400] | hétérogénéité d'abord |
+| PCA 6, K=3 | `sigma_hmm` | 0,4950 | 0,6025 | 0,8975 | 0,0050 [-0,0225 ; 0,0250] | hétérogénéité d'abord |
+| PCA 6, K=3 | `area_norm` | 0,1525 | 0,4725 | 0,8975 | 0,0250 [-0,0025 ; 0,0625] | hétérogénéité d'abord |
+| PCA 6, K=3 | `area_signed` | 0,3275 | 0,3425 | 0,8975 | 0,0000 [-0,0350 ; 0,0226] | hétérogénéité d'abord |
+| PCA 6, K=3 | `third` | 0,0850 | 0,5550 | 0,8975 | 0,0275 [-0,0025 ; 0,0700] | hétérogénéité d'abord |
+| PCA 6, K=6 | `sigma_hmm` | 0,6800 | 0,3475 | 0,9275 | -0,0525 [-0,1675 ; 0,0050] | hétérogénéité d'abord |
+| PCA 6, K=6 | `area_norm` | 0,1525 | 0,4875 | 0,9275 | 0,0000 [-0,0150 ; 0,0175] | hétérogénéité d'abord |
+| PCA 6, K=6 | `area_signed` | 0,3275 | 0,2150 | 0,9275 | -0,0025 [-0,0150 ; 0,0000] | hétérogénéité d'abord |
+| PCA 6, K=6 | `third` | 0,0850 | 0,5650 | 0,9275 | 0,0050 [-0,0100 ; 0,0275] | hétérogénéité d'abord |
+
+Pour K = 3 et K = 6, les covariables markoviennes sont elles aussi calculées avec ce nombre d'états. Certains ΔAUC individuels de répétition dépassent 0,03 dans ces analyses (K = 3 : `area_norm` 0,0675, `third` 0,0700 à la première répétition) ; les valeurs agrégées restent toutes sous 0,03.
+
+### 4.4 Contrôle N1 — substituts IAAFT multivariés
+
+Cinq substituts par enregistrement. Chaque colonne de substituts donne la moyenne sur les 5 jeux [minimum ; maximum].
+
+| Mesure | AUC brute réelle | AUC brute N1 | AUC résiduelle N1 | ΔAUC réel | ΔAUC N1 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `sigma_hmm` | 0,6725 | 0,6700 [0,5975 ; 0,7100] | 0,5195 [0,3725 ; 0,6150] | 0,0000 | 0,0030 [0,0000 ; 0,0075] |
+| `area_norm` | 0,1525 | 0,1480 [0,1350 ; 0,1600] | 0,5385 [0,4725 ; 0,5825] | 0,0125 | 0,0105 [0,0000 ; 0,0325] |
+| `area_signed` | 0,3275 | 0,4755 [0,3075 ; 0,5750] | 0,4125 [0,2825 ; 0,5200] | 0,0025 | 0,0020 [0,0000 ; 0,0025] |
+| `third` | 0,0850 | 0,0780 [0,0725 ; 0,0875] | 0,6040 [0,5100 ; 0,7000] | 0,0125 | 0,0000 [-0,0100 ; 0,0100] |
+
+Qualité des substituts : distribution d'amplitude conservée exactement pour 200/200 enregistrements substitués ; erreur quadratique médiane des corrélations inter-canaux = 0,00271 (maximum 0,0373) ; erreur relative médiane des amplitudes de Fourier = 0,0274, mais maximum = 0,5651 (`sub-1010`, sédation, voir `results/surrogate_quality.csv`) ; corrélation médiane des log-spectres = 0,9456.
+
+Les substituts conservent une séparation brute très proche de celle des données réelles pour `sigma_hmm`, `area_norm` et `third`. La baisse attendue sous N1 si l'asymétrie temporelle portait cette séparation n'est donc pas observée pour ces mesures ; `area_signed` orientée passe de 0,3275 à 0,4755, soit vers le hasard.
+
+### 4.5 Contrôle N2 — renversement temporel
+
+| Mesure | AUC brute renversée | AUC résiduelle renversée | ΔAUC renversé [IC 95 %] |
+| :--- | :--- | :--- | :--- |
+| `sigma_hmm` | 0,6500 | 0,3950 | -0,0075 [-0,0325 ; 0,0125] |
+| `area_norm` | 0,1525 | 0,5600 | 0,0100 [0,0000 ; 0,0451] |
+| `area_signed` | 0,3275 | 0,2575 | 0,0025 [0,0000 ; 0,0150] |
+| `third` | 0,0850 | 0,5950 | 0,0100 [-0,0025 ; 0,0475] |
+
+- `area_signed` change de signe pour 40 / 40 / 40 enregistrements sur 40 (3 répétitions) ; corrélation entre original et renversé = -1,0000.
+- Invariance numérique : changement relatif maximal de `area_norm` = 5,36e-15, de `third` = 9,31e-15.
+- Σ étant positif ou nul par construction, le signe est contrôlé sur l'asymétrie des flux projetée sur la direction des flux d'origine, en renversant la même séquence de Viterbi. Cette quantité est négative après renversement pour 40 / 40 / 40 enregistrements sur 40. Médianes de la première répétition : 0,000404 à l'origine, -0,000404 après renversement.
+- Après réajustement complet du HMM sur l'EEG renversé, la corrélation linéaire entre Σ d'origine et Σ renversé varie selon la répétition : 0,0317 / 0,5710 / 0,8790. L'estimation discrète est donc sensible au réajustement.
+
+### 4.6 Contrôle N3 — permutations appariées des labels
+
+| Mesure | ΔAUC observé | Permutations ≥ observé | p (proportion sur 500) | Moyenne permutée | Percentile 95 permuté |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `sigma_hmm` | 0,0000 | 258/500 | 0,516 | -0,0006 | 0,0676 |
+| `area_norm` | 0,0125 | 119/500 | 0,238 | -0,0011 | 0,0450 |
+| `area_signed` | 0,0025 | 204/500 | 0,408 | 0,0018 | 0,0775 |
+| `third` | 0,0125 | 119/500 | 0,238 | -0,0005 | 0,0476 |
+
+### 4.7 Contrôle positif de mise en œuvre
+
+- Aire du carré unité : 1,0 ; écart absolu maximal avec le produit de Chen de référence d'EXP-0008 : 2,27e-13 ; invariance de `sum` par permutation des incréments vérifiée.
+- Chaîne simulée asymétrique : Σ = 1,4675 ; chaîne réversible : Σ = 4,43e-05.
+- Étape E accélérée comparée à hmmlearn natif : écart de log-vraisemblance = 1,82e-11, états décodés différents = 0.
+
+### 4.8 Détails d'exécution et déviations
+
+**Aucune déviation au protocole ni aux seuils préenregistrés.** Tous les nombres de substituts, répétitions, tirages bootstrap et permutations ont été conservés.
+
+- Dans chaque pli, la PCA est ajustée uniquement sur les participants d'apprentissage et appliquée à la fois à ces participants et aux participants de test. PCA de covariance, sans standardisation supplémentaire par canal.
+- Substituts générés sur les 62 canaux filtrés et rééchantillonnés, avant la référence moyenne (20 itérations ; ajustement des phases selon Schreiber & Schmitz 2000, §4.6), puis référence, découpage, centrage et normalisation propres à chaque jeu de substituts.
+- Pour N2, la même PCA est utilisée avant et après renversement : renverser chaque fenêtre ne change ni la moyenne ni la covariance des échantillons.
+- Pour N3, les plis restent ceux de l'analyse principale.
+- L'étape E du HMM gaussien de hmmlearn est accélérée par un noyau C équivalent (`src/hmm_estep.c`, compilé automatiquement ; sinon hmmlearn natif). Initialisation, étape M et décodage Viterbi restent ceux de hmmlearn.
+- Convergence : dans l'analyse principale, le modèle retenu atteint la limite de 100 itérations pour 205/600 ajustements à K = 4 (82/600 à K = 3 ; 489/600 à K = 6). Aucune initialisation en échec. Ces nombres comptent chaque enregistrement dans chaque pli.
+- Une exécution antérieure, avec du code non commité et un schéma de projection incohérent entre plis, a été interrompue le 30/12/2026 avant toute sortie de résultats ; elle n'entre pas dans cette analyse. Le code corrigé a été commité avant l'exécution publiée.
+- Les fenêtres EEG téléchargées le 28/12/2026 hors dépôt ont été réutilisées après vérification de leurs empreintes SHA-256 (`results/data_manifest.json`).
 
 ## 5. Limites & conclusion
 
-- Sur EEG bruité, la variance d'une signature d'ordre 3 croît vite avec la dimension.
-- Le jeu candidat peut ne pas contenir le contraste attendu (NEMAR nm001100 est décrit dans la base comme portant sur des rapports de rêve).
-- Une séparation statistique n'établit pas que l'irréversibilité est une signature indépendante de la conscience.
+**Conclusion :** sur cette cohorte, aucune des quatre mesures n'apporte un gain incrémental atteignant 0,03 par rapport aux covariables d'hétérogénéité, de spectre et de dynamique. Le résultat est compatible avec H-0007 sur ce jeu. La séparation brute de `area_norm` et `third` est aussi présente sur les substituts IAAFT, ce qui ne permet pas de l'attribuer à une asymétrie temporelle propre. L'ordre 3 n'apporte pas de gain incrémental par rapport à `area_norm` ici. Recommandation : conserver H-0007 et H-0002 dans leur statut actuel en attendant une cohorte indépendante.
 
+**Limites :**
+
+- Un seul jeu, une seule cohorte de 20 participants, un seul contraste (éveil yeux fermés vs sédation au propofol) et une fenêtre de 120 s par enregistrement. **Ce test ne peut pas, à lui seul, réfuter H-0007**, dont le critère exige deux jeux ou deux cohortes ; il ne l'établit pas non plus de façon générale.
+- Effet plafond possible : le modèle de covariables seul atteint déjà une AUC de 0,9275. C inclut le spectre et l'amplitude en plus de l'hétérogénéité ; le verdict préenregistré « hétérogénéité d'abord » ne signifie donc pas que l'hétérogénéité seule a été isolée.
+- Petit échantillon : 10 covariables pour 32 observations d'apprentissage par pli ; les IC bootstrap ne réajustent pas les modèles et ne reflètent pas toute l'incertitude d'entraînement. Quatre mesures sont testées sans correction pour comparaisons multiples.
+- AUC résiduelles : celles de `sigma_hmm` (0,3000) et de `area_signed` (0,3150) sont inférieures à 0,5. Une AUC inférieure à 0,5 peut encore indiquer une discrimination dans le sens inverse ; elles ne doivent pas toutes être lues comme une absence totale d'information résiduelle.
+- Aucun rejet d'amplitude, comme préenregistré. Des valeurs extrêmes de Σ existent : maximum hors pli 7,24 (`sub-1062`, éveil) ; la conservation de ces observations peut influencer les régressions linéaires.
+- Une partie des HMM atteint 100 itérations sans satisfaire le critère de convergence. Le renversement de N2 montre une variabilité de Σ après réajustement.
+- N1 n'approxime le spectre que de façon inégale : 20 itérations suffisent pour la plupart des enregistrements, mais l'erreur spectrale reste importante pour certains.
+- Sur EEG bruité, la variance d'une signature d'ordre 3 croît avec la dimension. Une séparation statistique n'établit pas que l'irréversibilité est une signature indépendante de la conscience.
+- Ce test ne mesure ni la latence avant la réponse motrice au réveil ni les rapports d'expérience ; il ne teste donc pas directement la prédiction de H-0002.
 
 ---
 

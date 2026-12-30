@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "updated_at": "2026-12-29T05:47:52Z",
+  "updated_at": "2026-12-30T05:42:35Z",
   "description": "Couverture de la collecte : par jour et par source, nombre récupéré, lu, retenu, et échecs. Un échec reste dans pending_failures tant qu'il n'est pas rattrapé. routines_status suit l'exécution des routines de l'équipe.",
   "days": [
     {
@@ -806,9 +806,310 @@
           "error": ""
         }
       }
+    },
+    {
+      "date": "2026-12-30",
+      "window_days": 3,
+      "totals": {
+        "total_available": 386352,
+        "fetched": 1605,
+        "new": 1154,
+        "read": 0,
+        "retained": 0,
+        "sources_ok": 24,
+        "sources_partial": 2,
+        "sources_error": 2
+      },
+      "sources": {
+        "arxiv-hep-th": {
+          "total_available": 190058,
+          "fetched": 100,
+          "new": 100,
+          "read": 0,
+          "retained": 0,
+          "status": "partiel",
+          "error": "arXiv page start=100: HTTPError: HTTP Error 429: Unknown Error"
+        },
+        "arxiv-gr-qc": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "error",
+          "error": "HTTPError: HTTP Error 429: Unknown Error"
+        },
+        "arxiv-quant-ph": {
+          "total_available": 194989,
+          "fetched": 200,
+          "new": 191,
+          "read": 0,
+          "retained": 0,
+          "status": "partiel",
+          "error": "arXiv page start=200: HTTPError: HTTP Error 429: Unknown Error"
+        },
+        "arxiv-astro-ph": {
+          "total_available": 130,
+          "fetched": 130,
+          "new": 121,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "arxiv-cond-mat-stat-mech": {
+          "total_available": 73,
+          "fetched": 73,
+          "new": 42,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "arxiv-q-bio-nc": {
+          "total_available": 16,
+          "fetched": 16,
+          "new": 14,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "arxiv-cs-lg": {
+          "total_available": 468,
+          "fetched": 468,
+          "new": 398,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "arxiv-cs-ai": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "error",
+          "error": "HTTPError: HTTP Error 429: Unknown Error"
+        },
+        "arxiv-cs-ne": {
+          "total_available": 20,
+          "fetched": 20,
+          "new": 7,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "arxiv-cs-ro": {
+          "total_available": 178,
+          "fetched": 178,
+          "new": 134,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "arxiv-math-ph": {
+          "total_available": 127,
+          "fetched": 127,
+          "new": 79,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "arxiv-nlin": {
+          "total_available": 23,
+          "fetched": 23,
+          "new": 6,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "biorxiv-neuroscience": {
+          "total_available": 102,
+          "fetched": 102,
+          "new": 38,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "crossref-nature": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "crossref-science": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "crossref-prl": {
+          "total_available": 31,
+          "fetched": 31,
+          "new": 22,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "crossref-prx": {
+          "total_available": 1,
+          "fetched": 1,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "crossref-neuron": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "crossref-nature-neuroscience": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "crossref-nature-machine-intelligence": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "crossref-science-robotics": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "osf-preprints": {
+          "total_available": 17,
+          "fetched": 17,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "openreview": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "collab-cern": {
+          "total_available": 10,
+          "fetched": 10,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "collab-lvk": {
+          "total_available": 11,
+          "fetched": 11,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "collab-desi": {
+          "total_available": 6,
+          "fetched": 6,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "collab-euclid": {
+          "total_available": 29,
+          "fetched": 29,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "collab-jwst": {
+          "total_available": 63,
+          "fetched": 63,
+          "new": 2,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        }
+      }
     }
   ],
-  "pending_failures": [],
+  "pending_failures": [
+    {
+      "source_id": "arxiv-cs-ai",
+      "status": "error",
+      "first_failed_at": "2026-12-30T05:42:35Z",
+      "last_failed_at": "2026-12-30T05:42:35Z",
+      "attempts": 1,
+      "last_error": "HTTPError: HTTP Error 429: Unknown Error"
+    },
+    {
+      "source_id": "arxiv-gr-qc",
+      "status": "error",
+      "first_failed_at": "2026-12-30T05:42:35Z",
+      "last_failed_at": "2026-12-30T05:42:35Z",
+      "attempts": 1,
+      "last_error": "HTTPError: HTTP Error 429: Unknown Error"
+    },
+    {
+      "source_id": "arxiv-hep-th",
+      "status": "partiel",
+      "first_failed_at": "2026-12-30T05:42:35Z",
+      "last_failed_at": "2026-12-30T05:42:35Z",
+      "attempts": 1,
+      "last_error": "arXiv page start=100: HTTPError: HTTP Error 429: Unknown Error"
+    },
+    {
+      "source_id": "arxiv-quant-ph",
+      "status": "partiel",
+      "first_failed_at": "2026-12-30T05:42:35Z",
+      "last_failed_at": "2026-12-30T05:42:35Z",
+      "attempts": 1,
+      "last_error": "arXiv page start=200: HTTPError: HTTP Error 429: Unknown Error"
+    }
+  ],
   "routines_status": {
     "Singularity — collecte quotidienne 06h30": {
       "status": "exécutée",

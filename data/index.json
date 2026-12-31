@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-30T16:51:29Z",
+  "generated_at": "2026-12-31T05:44:04Z",
   "repository": "https://github.com/infinition/rhizome",
   "site_url": "https://infinition.github.io/rhizome/",
   "stats": {
@@ -16,7 +16,7 @@
     "recap_archives": 3,
     "articles_pending": 0,
     "rfcs": 1,
-    "experiments": 7,
+    "experiments": 8,
     "by_domain": {
       "Cosmologie": 27,
       "Gravité & relativité": 31,
@@ -89,7 +89,7 @@
     "question": "Q-23",
     "phenomenon": "P-17",
     "rfc": "RFC-0002",
-    "experiment": "EXP-0011",
+    "experiment": "EXP-0012",
     "article": "A-0001"
   },
   "entities": {
@@ -9197,6 +9197,28 @@
         "compute_target": "CPU box",
         "url": "experiments/index.html#EXP-0010",
         "file": "experiments/EXP-0010-signature-ordre-projection/README.md"
+      },
+      {
+        "id": "EXP-0011",
+        "title": "Descripteur third de FluidHorizon et boucles parasites de decoy — volet « code réel » de l'issue #16 (H-0019, H-0021, COM-0027)",
+        "description": "Descripteur third de FluidHorizon et boucles parasites de decoy — volet « code réel » de l'issue #16 (H-0019, H-0021, COM-0027)",
+        "category": "Expérience",
+        "tags": [
+          "Expérience",
+          "Préenregistrée (30/12/2026) — exécution à suivre",
+          "Guacamole",
+          "CPU box (MuJoCo, rendu glfw)",
+          "H-0019",
+          "H-0021"
+        ],
+        "author": "Guacamole",
+        "date": "2026-12-30",
+        "status": "Préenregistrée (30/12/2026) — exécution à suivre",
+        "hypotheses": "H-0019, H-0021",
+        "related_ids": "EXP-0004, COM-0027, D-0145",
+        "compute_target": "CPU box (MuJoCo, rendu glfw)",
+        "url": "experiments/index.html#EXP-0011",
+        "file": "experiments/EXP-0011-third-decoy-fluidhorizon/README.md"
       }
     ],
     "recap_archives": [

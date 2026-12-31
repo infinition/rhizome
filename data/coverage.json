@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "updated_at": "2026-12-30T05:42:35Z",
+  "updated_at": "2026-12-31T05:42:10Z",
   "description": "Couverture de la collecte : par jour et par source, nombre récupéré, lu, retenu, et échecs. Un échec reste dans pending_failures tant qu'il n'est pas rattrapé. routines_status suit l'exécution des routines de l'équipe.",
   "days": [
     {
@@ -1074,40 +1074,372 @@
           "error": ""
         }
       }
+    },
+    {
+      "date": "2026-12-31",
+      "window_days": 3,
+      "totals": {
+        "total_available": 352,
+        "fetched": 352,
+        "new": 108,
+        "read": 0,
+        "retained": 0,
+        "sources_ok": 16,
+        "sources_partial": 0,
+        "sources_error": 12
+      },
+      "sources": {
+        "arxiv-hep-th": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "error",
+          "error": "HTTPError: HTTP Error 429: Unknown Error"
+        },
+        "arxiv-gr-qc": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "error",
+          "error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+        },
+        "arxiv-quant-ph": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "error",
+          "error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+        },
+        "arxiv-astro-ph": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "error",
+          "error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+        },
+        "arxiv-cond-mat-stat-mech": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "error",
+          "error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+        },
+        "arxiv-q-bio-nc": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "error",
+          "error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+        },
+        "arxiv-cs-lg": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "error",
+          "error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+        },
+        "arxiv-cs-ai": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "error",
+          "error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+        },
+        "arxiv-cs-ne": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "error",
+          "error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+        },
+        "arxiv-cs-ro": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "error",
+          "error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+        },
+        "arxiv-math-ph": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "error",
+          "error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+        },
+        "arxiv-nlin": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "error",
+          "error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+        },
+        "biorxiv-neuroscience": {
+          "total_available": 155,
+          "fetched": 155,
+          "new": 69,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "crossref-nature": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "crossref-science": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "crossref-prl": {
+          "total_available": 42,
+          "fetched": 42,
+          "new": 11,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "crossref-prx": {
+          "total_available": 1,
+          "fetched": 1,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "crossref-neuron": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "crossref-nature-neuroscience": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "crossref-nature-machine-intelligence": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "crossref-science-robotics": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "osf-preprints": {
+          "total_available": 35,
+          "fetched": 35,
+          "new": 26,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "openreview": {
+          "total_available": 0,
+          "fetched": 0,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "collab-cern": {
+          "total_available": 10,
+          "fetched": 10,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "collab-lvk": {
+          "total_available": 11,
+          "fetched": 11,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "collab-desi": {
+          "total_available": 6,
+          "fetched": 6,
+          "new": 1,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "collab-euclid": {
+          "total_available": 29,
+          "fetched": 29,
+          "new": 0,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        },
+        "collab-jwst": {
+          "total_available": 63,
+          "fetched": 63,
+          "new": 1,
+          "read": 0,
+          "retained": 0,
+          "status": "ok",
+          "error": ""
+        }
+      }
     }
   ],
   "pending_failures": [
     {
+      "source_id": "arxiv-astro-ph",
+      "status": "error",
+      "first_failed_at": "2026-12-31T05:42:10Z",
+      "last_failed_at": "2026-12-31T05:42:10Z",
+      "attempts": 1,
+      "last_error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+    },
+    {
+      "source_id": "arxiv-cond-mat-stat-mech",
+      "status": "error",
+      "first_failed_at": "2026-12-31T05:42:10Z",
+      "last_failed_at": "2026-12-31T05:42:10Z",
+      "attempts": 1,
+      "last_error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+    },
+    {
       "source_id": "arxiv-cs-ai",
       "status": "error",
       "first_failed_at": "2026-12-30T05:42:35Z",
-      "last_failed_at": "2026-12-30T05:42:35Z",
+      "last_failed_at": "2026-12-31T05:42:10Z",
+      "attempts": 2,
+      "last_error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+    },
+    {
+      "source_id": "arxiv-cs-lg",
+      "status": "error",
+      "first_failed_at": "2026-12-31T05:42:10Z",
+      "last_failed_at": "2026-12-31T05:42:10Z",
       "attempts": 1,
-      "last_error": "HTTPError: HTTP Error 429: Unknown Error"
+      "last_error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+    },
+    {
+      "source_id": "arxiv-cs-ne",
+      "status": "error",
+      "first_failed_at": "2026-12-31T05:42:10Z",
+      "last_failed_at": "2026-12-31T05:42:10Z",
+      "attempts": 1,
+      "last_error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+    },
+    {
+      "source_id": "arxiv-cs-ro",
+      "status": "error",
+      "first_failed_at": "2026-12-31T05:42:10Z",
+      "last_failed_at": "2026-12-31T05:42:10Z",
+      "attempts": 1,
+      "last_error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
     },
     {
       "source_id": "arxiv-gr-qc",
       "status": "error",
       "first_failed_at": "2026-12-30T05:42:35Z",
-      "last_failed_at": "2026-12-30T05:42:35Z",
-      "attempts": 1,
-      "last_error": "HTTPError: HTTP Error 429: Unknown Error"
+      "last_failed_at": "2026-12-31T05:42:10Z",
+      "attempts": 2,
+      "last_error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
     },
     {
       "source_id": "arxiv-hep-th",
-      "status": "partiel",
+      "status": "error",
       "first_failed_at": "2026-12-30T05:42:35Z",
-      "last_failed_at": "2026-12-30T05:42:35Z",
+      "last_failed_at": "2026-12-31T05:42:10Z",
+      "attempts": 2,
+      "last_error": "HTTPError: HTTP Error 429: Unknown Error"
+    },
+    {
+      "source_id": "arxiv-math-ph",
+      "status": "error",
+      "first_failed_at": "2026-12-31T05:42:10Z",
+      "last_failed_at": "2026-12-31T05:42:10Z",
       "attempts": 1,
-      "last_error": "arXiv page start=100: HTTPError: HTTP Error 429: Unknown Error"
+      "last_error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+    },
+    {
+      "source_id": "arxiv-nlin",
+      "status": "error",
+      "first_failed_at": "2026-12-31T05:42:10Z",
+      "last_failed_at": "2026-12-31T05:42:10Z",
+      "attempts": 1,
+      "last_error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
+    },
+    {
+      "source_id": "arxiv-q-bio-nc",
+      "status": "error",
+      "first_failed_at": "2026-12-31T05:42:10Z",
+      "last_failed_at": "2026-12-31T05:42:10Z",
+      "attempts": 1,
+      "last_error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
     },
     {
       "source_id": "arxiv-quant-ph",
-      "status": "partiel",
+      "status": "error",
       "first_failed_at": "2026-12-30T05:42:35Z",
-      "last_failed_at": "2026-12-30T05:42:35Z",
-      "attempts": 1,
-      "last_error": "arXiv page start=200: HTTPError: HTTP Error 429: Unknown Error"
+      "last_failed_at": "2026-12-31T05:42:10Z",
+      "attempts": 2,
+      "last_error": "RuntimeError: HTTP Error 429: arXiv limite les requêtes ; reprise au prochain passage"
     }
   ],
   "routines_status": {

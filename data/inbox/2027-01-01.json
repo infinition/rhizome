@@ -1,0 +1,1480 @@
+{
+  "schema_version": "1.1",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T05:38:58Z",
+  "window_days": 3,
+  "totals": {
+    "total_available": 365,
+    "fetched": 365,
+    "new": 84,
+    "duplicates": 281,
+    "sources_ok": 16,
+    "sources_partial": 0,
+    "sources_error": 12
+  },
+  "items": [
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "The Effects of Teaching Emotion Words on Emotional Granularity, Emotion Regulation/Dysregulation, and Satisfaction with Life",
+      "authors": [
+        "Fugate, J.",
+        "Kalmus, S.",
+        "Shcherbinin, H.",
+        "McKillip, M.",
+        "Shae, W.",
+        "Kasiska-Pettersen, J."
+      ],
+      "published": "2026-8-17",
+      "doi": "10.64898/2026.08.12.744382",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.08.12.744382",
+      "abstract": "Emotional granularity (EG) has been associated with adaptive emotion regulation, psychological well-being, and reduced psychopathology. The present study examined whether teaching highly specific emotion words would increase EG and improve emotion regulation, emotional dysregulation, and well-being outcomes. A total of 95 adults were randomly assigned to either a 14-day emotion word training condition (n = 48) or a matched control word training condition (n = 47). Before and after training, par…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Correlative light–electron microscopy reveals fundamentally different axonal architectures for fast and modulatory transmission",
+      "authors": [
+        "Lee, K.",
+        "Sahlender, D.",
+        "Blanc, J.",
+        "Jorstad, A.",
+        "Gasselin, C.",
+        "Clerc-Rosset, S.",
+        "Markopoulos, F.",
+        "Petersen, C."
+      ],
+      "published": "2026-8-19",
+      "doi": "10.64898/2026.08.11.744243",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.08.11.744243",
+      "abstract": "We used correlative light and focused ion beam–scanning electron microscopy (FIBSEM) to characterise the ultrastructural organisation of neuromodulatory axons in the upper layers of the adult mouse somatosensory cortex. Cholinergic projections from the basal forebrain and serotonergic axons from the raphe nucleus were reconstructed, enabling quantitative analysis of synapse and vesicle distribution. Consistent with prior work, these axons formed only small and morphologically indistinct synapti…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Hippocampal information topology breaks down in a mouse model of Alzheimer's disease",
+      "authors": [
+        "Yu, J.",
+        "Rajpal, H.",
+        "Go, M.",
+        "Schultz, S."
+      ],
+      "published": "2026-8-19",
+      "doi": "10.64898/2026.08.14.744888",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.08.14.744888",
+      "abstract": "Hippocampal spatial coding depends on coordination among neuronal assemblies, yet how network topology organises information processing across these assemblies, and how this is disrupted in disease, remain unknown. We apply Partial Information Decomposition to CA1 calcium imaging from young and aged wild-type and 5xFAD mice, quantifying redundant and synergistic information sharing within and between assemblies. In healthy CA1, between-assembly pairs carried more joint spatial information than…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Predictive Processing During Audiovisual Sentence Comprehension in Cochlear Implant Users",
+      "authors": [
+        "Gastaldon, S.",
+        "Gheller, F.",
+        "Bonfiglio, N.",
+        "Brotto, D.",
+        "Bottari, D.",
+        "Trevisi, P.",
+        "Martini, A.",
+        "Vespignani, F."
+      ],
+      "published": "2026-12-30",
+      "doi": "10.64898/2026.01.25.701504",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.01.25.701504",
+      "abstract": "This study provides the first neurophysiological evidence of how cochlear implant (CI) input relates to predictive processing during audiovisual language comprehension in deaf individuals. Using EEG, we compared 18 CI users with 18 normal-hearing (NH) controls during sentence comprehension where final word predictability was determined by high or low semantic constraint (HC vs. LC) of the preceding sentence frame. Between sentence frame and final word, an 800 ms silent gap was introduced. Mouth…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Reduced interneuron gene expression in the frontal pole cortex of schizophrenic and bipolar subjects depends on diagnosis, cell-type, and cortical layer",
+      "authors": [
+        "Krolewski, D. M.",
+        "Kumar, V.",
+        "Khalil, H.",
+        "Foltz, M. J.",
+        "Vawter, M. P.",
+        "Bunney, B. G.",
+        "Myers, R. M.",
+        "Lee, F. S."
+      ],
+      "published": "2026-12-30",
+      "doi": "10.64898/2026.11.23.768599",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.11.23.768599",
+      "abstract": "Schizophrenia (SZ) and bipolar disorder (BP) represent two different psychiatric disorders with overlapping neurocognitive deficits. Postmortem studies in the prefrontal cortex indicate that GABA-ergic interneuron dysfunction may mediate cognitive symptoms in both illnesses. The lateral frontal pole cortex (LFPC) is a highly evolved prefrontal region involved in decision-making where examination of interneuron-related gene expression in SZ and BP has not been thoroughly studied. To address this…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Intersectional neuropeptide signaling in the bed nucleus of the stria terminalis coordinates dissociable nodes of social defense",
+      "authors": [
+        "Conoscenti, M. A.",
+        "Monasterio, A. H.",
+        "Xia, W.",
+        "Turman, B. H.",
+        "Poll, N. B.",
+        "Malady, L.",
+        "Reynoso Fernandez, C. P.",
+        "Getson, L. E."
+      ],
+      "published": "2026-12-30",
+      "doi": "10.64898/2026.12.04.771146",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.04.771146",
+      "abstract": "Animals engage in species-specific defensive behaviors in response to perceived threat. While the circuits underlying individual defensive behaviors in response to predatory threat have been well characterized, the biobehavioral mechanisms that allow for the flexible coordination of defensive behaviors in response to social threat remain relatively unknown. Using in-depth behavioral quantification, unsupervised computational analyses, and in vivo imaging, we identified a state of social defense…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Decoding and Interpreting Design States from Continuous fMRI during Sketching",
+      "authors": [
+        "Vedova, C.",
+        "Booras, A.",
+        "Lee, Y.-E.",
+        "Auernhammer, J.",
+        "Saggar, M."
+      ],
+      "published": "2026-12-30",
+      "doi": "10.64898/2026.12.19.775303",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.19.775303",
+      "abstract": "Decoding cognitive and behavioral states from continuous functional magnetic resonance imaging (fMRI) presents methodological challenges arising from temporal dependence, hemodynamic delays, class imbalance, and interindividual variability. Here, we present a framework for interpretable cross-subject decoding of continuously annotated fMRI data, using creative problem solving as a naturalistic experimental testbed. The dataset comprises 112 runs from 19 participants performing open-ended design…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Human commitment to goals and subgoals is supported by distinct progress momentum signals in the brain",
+      "authors": [
+        "Aenugu, S.",
+        "Simon, J.",
+        "O'Doherty, J."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.19.775509",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.19.775509",
+      "abstract": "Human goal pursuit is characterized by a remarkable capacity for persistence, yet requires flexibility when ongoing behavior ceases to be advantageous. What neural computations reconcile these competing demands? Using functional neuroimaging and a freely navigated hierarchical goal-pursuit paradigm, we identify progress momentum as a candidate computation underlying human persistence. Progress momentum, which integrates accumulated progress with the experienced rate of progress, outperforms com…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Topological Inference of Gamma Oscillation Mechanisms",
+      "authors": [
+        "Akingbade, S. W.",
+        "Bueno-Junior, L. S.",
+        "Hartner, J.",
+        "Watson, B. O.",
+        "Forger, D. B."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.30.777524",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.30.777524",
+      "abstract": "Distinct physiological mechanisms can give rise to qualitatively similar neural dynamics, making their origin difficult to infer. This raises the question of whether the geometric organization of neural dynamics can provide information about their underlying mechanisms. We investigate this question using persistent homology rank functions and supervised machine learning, with pyramidal interneuron network gamma (PING) and interneuron network gamma (ING) as mechanistically distinct test cases. S…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Interoceptive perturbations reshape visual exploration and pupillary responses to affective images",
+      "authors": [
+        "Petrizzo, I.",
+        "Hadj-Bouziane, F.",
+        "Blini, E."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.07.17.739163",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.07.17.739163",
+      "abstract": "Perception is a dynamic process of active inference shaped by multiple factors. Continuous inference about interoceptive states colors perception with emotions, which in turn affect basic perceptual and attentional processes. How, then, do we look at the world when experiencing interoceptive perturbations? Here we leverage galvanic vestibular stimulation - a non-invasive brain stimulation technique that induces mild dizziness and nausea - in conjunction with high-resolution eye tracking, pupill…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Recall confidence gates hippocampal valuation during planning",
+      "authors": [
+        "Kim, T.",
+        "Huys, Q. J.",
+        "Wimmer, G. E.",
+        "Lee, S. W."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.30.777531",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.30.777531",
+      "abstract": "Planning relies on long-term memory, yet episodic recall can be unreliable. Prior models specify which memories are retrieved, but it remains unclear how the brain decides whether such imperfect memories should guide value computation. Using a novel cued-recall decision task and a metamemory-based reinforcement learning model, we show that recall confidence gates memory access during model-based planning. This access was withdrawn after overconfident recall failures. Participants who reliably c…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Validation of a three-dimensional Cellpose-SAM workflow for automated retinal ganglion cell counting",
+      "authors": [
+        "Martinez, C. C.",
+        "Hutter, J. A.",
+        "Ogbu, D.",
+        "Torres, L.",
+        "Roth, S."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.777352",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.777352",
+      "abstract": "Background Manual quantification of retinal ganglion cells (RGCs) is labor-intensive and susceptible to inter-observer variability. We developed and evaluated a customized three dimensional Cellpose-Segment Anything Model (SAM) workflow for automated RGC quantification directly from native confocal image stacks. Methods: Retinal flat mounts immunolabeled for RNA-binding protein with multiple splicing (RBPMS) were obtained from nonischemic eyes of 10 male Wistar rats injected intravitreally with…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Cochlear nucleus provides dynamic gain control across sound intensities in central auditory processing",
+      "authors": [
+        "Lin, S.",
+        "Li, G.",
+        "Andresen, N.",
+        "Zhu, H.",
+        "He, S.",
+        "Xie, R."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.777411",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.777411",
+      "abstract": "Central gain control of auditory activity was widely reported in higher-order nuclei including the inferior colliculus (IC) and auditory cortex (AC). As the first nucleus of the central auditory pathway, the cochlear nucleus (CN) receives all input from the auditory nerve (AN) but has been viewed primarily as a relay, leaving its role in auditory gain control unclear. We addressed this question in CBA/CaJ mice of both sexes under normal hearing and during aging. Auditory brainstem response (ABR…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Complement-driven chronic inflammation exacerbates progressive cochlear damage and hearing decline following noise injury",
+      "authors": [
+        "Guo, Z.",
+        "Seicol, B. J.",
+        "Shenouda, M. G.",
+        "Wang, A.",
+        "Bermel, C.",
+        "Lin, S.",
+        "Xie, R."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.777408",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.777408",
+      "abstract": "Noise insult leads to cochlear tissue damage and immune activation, yet the mechanisms linking these responses to the development of noise-induced hearing loss (NIHL) remain unclear. We investigated the roles of the complement system in the cochlea following noise exposure (NE) in mice. NE induced robust activation of the central complement component C3, recognizing and tracking the dynamic progression of cochlear damage, which persisted in association with uncleared cellular debris for at leas…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "A gray eminence in gray matter? Anterior insular connectivity with executive and default mode systems is linked to general intelligence (g)",
+      "authors": [
+        "Bruton, O. J.",
+        "Kristanto, D.",
+        "Thiel, C. M.",
+        "Hildebrandt, A."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.777293",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.777293",
+      "abstract": "The general factor of mental ability (g), which captures shared variance across diverse cognitive tasks, is among the most reliable, heritable and practically useful psychological constructs. Accumulating evidence links higher g to stronger anticorrelation between two major functional brain systems: the central executive and default mode networks. Yet the mechanisms underlying this association remain poorly understood. The triple network model attributes the coordination of these systems to the…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Multidimensional behavioral profiles converge across structural and functional network patterns in patients with focal brain lesions",
+      "authors": [
+        "Jiao, Y.",
+        "Zhang, N.",
+        "Griffis, J.",
+        "Bruss, J.",
+        "Brandauer, C.",
+        "Barry, A.",
+        "Tranel, D.",
+        "Boes, A. D."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.777378",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.777378",
+      "abstract": "Focal brain lesions are associated with diverse, co-occurring neuropsychiatric and behavioral problems, yet how their multidimensional behavioral profiles relate to distributed brain networks remains poorly understood. By mapping lesions onto normative connectomes, we related structural and functional disconnection to 23 measures across somatic/cognitive, internalizing, externalizing, and interpersonal domains in 160 patients. Regularized canonical correlation analysis identified two brain-beha…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Seeing social interaction differently: Attachment avoidance and idiosyncratic neural representations during naturalistic viewing",
+      "authors": [
+        "Fujisaki, K.",
+        "Ueda, R.",
+        "Nakai, R.",
+        "Abe, N."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.775115",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.775115",
+      "abstract": "Attachment avoidance, a tendency to avoid intimacy and dependence on others, predicts poorer relationship functioning and lower well-being. These difficulties may partly stem from differences in how social experiences are understood, given that close relationships are linked to shared understanding and greater neural similarity during common experiences. However, it remains unknown whether attachment avoidance contributes to idiosyncratic neural representations of interpersonal interactions inv…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Kappa opioid receptor knockdown in CeA alters binge drinking and calcium dynamics in a cell-type-dependent manner",
+      "authors": [
+        "Ritchie, J. L.",
+        "Machinski, S. N.",
+        "Gallagher, C.",
+        "Boyt, K. M.",
+        "Zweifel, L.",
+        "Kash, T. L.",
+        "Roland, A. V."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.777354",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.777354",
+      "abstract": "The central amygdala (CeA) is critical for regulating stress, anxiety, and alcohol-related behaviors. The kappa opioid receptor (KOR, encoded by Oprk1), is a protein involved in stress and reward pathways that binds the endogenous opioid dynorphin, both of which are expressed in the CeA. CeA dynorphin expression is increased in models of alcohol dependence and stress-escalated alcohol consumption, and KOR antagonism reduces drinking in these models. Consistent with this, CeA KOR deletion reduce…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Molecular diversity and maturation of inferior colliculus neurons across hearing onset",
+      "authors": [
+        "Huez, E. D. M.",
+        "Bauer, E.",
+        "Roberts, M. T.",
+        "Kellner, V."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.777068",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.777068",
+      "abstract": "The inferior colliculus (IC), an evolutionarily conserved midbrain hub of sensory processing, plays key roles in auditory computations, yet due to its cellular heterogeneity, the underlying neural circuits that drive these computations have remained difficult to discern. Large shifts in activity that occur at hearing onset may further alter the cellular landscape, complicating the development of a systematic understanding of IC cell organization. To identify IC cell populations and track their…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Mapping the geometry of neuron function in primary visual cortex using computational barcodes",
+      "authors": [
+        "Fernandez, I. S.",
+        "Antolik, J.",
+        "Butts, D. A."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.777369",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.777369",
+      "abstract": "The visual system processes stimuli using large neural populations spread across many cortical areas, making it difficult to determine the role of any given neuron in such distributed computations. Most descriptions of visual neuron function are based on the concept of feature detection, where a neuron's activity signals the presence of its preferred feature(s). We instead propose basing a description of neuron function directly on the visual computation that it performs, using computational ba…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Behavioral and Neural Mechanisms of Essential Oil-Mediated Spatial Repellency in Anopheles Mosquitoes",
+      "authors": [
+        "Nguyen, M. N.",
+        "Meier, C. J.",
+        "Luker, H. A.",
+        "Potter, C. J."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.777379",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.777379",
+      "abstract": "Malaria cases have risen since 2022, coinciding with the continued spread of insecticide resistance in Anopheles populations. Because indoor residual spraying and insecticide-treated nets both depend on insecticides that kill mosquitoes on contact, this resistance directly threatens their effectiveness. Tools that keep mosquitoes away from people without needing to kill them could complement these methods. One approach is the use of spatial repellents that deter mosquitoes at a distance by disr…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Augmented Reality Recoloring Influences Taste Expectations and Can Modulate Pre-Existing Taste Without Reliably Eliciting Gustatory Sensations in Neutral-Tasting Water",
+      "authors": [
+        "Duay, K.",
+        "Sandor, C."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.23.776529",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.23.776529",
+      "abstract": "Augmented reality (AR) provides new opportunities to manipulate the visual appearance of foods and beverages and investigate cross-modal influences on taste perception. We examined whether AR-based recoloring of a neutral beverage could elicit specific taste sensations in the absence of corresponding gustatory stimulation. Participants viewed and tasted water recolored in red, green, blue, or yellow through an AR head-mounted display, as well as dichoptic color combinations, and reported taste…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Neuron-Derived Ferritin-containing Extracellular Vesicles Reflect alpha-Synuclein-Induced Ferritin Degradation and Nigral Iron Burden in Parkinson's Disease",
+      "authors": [
+        "Luo, L.",
+        "Su, D.",
+        "Lam, J. S. T.",
+        "Huang, Y.",
+        "Yuan, J.",
+        "Tao, F.",
+        "Yu, Z."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.777216",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.777216",
+      "abstract": "Abstract Background: Parkinson's disease (PD) is characterized by alpha-synuclein (alpha-syn) aggregation and iron deposition in the substantia nigra pars compacta (SNc). While ferritin is essential for maintaining intracellular iron homeostasis, its potential dysregulation by alpha-syn and whether this process is reflected in peripheral blood remain unclear. Objectives: To evaluate plasma neuron-derived ferritin-containing extracellular vesicles (NDFEVs) as a peripheral indicator of ferritin d…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Revealing task-relevant communication between brain regions with contrastive communication subspaces",
+      "authors": [
+        "de Oliveira, E. F.",
+        "Kim, S.",
+        "Batista-Brito, R.",
+        "Sjulson, L."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.28.777141",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.28.777141",
+      "abstract": "Interactions between brain regions are often studied using communication subspaces, which identify low-dimensional activity patterns shared between regions. However, these methods commonly extract large movement-related fluctuations that mask the communication of task-relevant information. Here we describe the contrastive communication subspace (cCS) method, which addresses this problem by comparing a task condition to a baseline condition. cCS extracts the communication subspace with stronger…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Brain pericytes are an oxidative stress-sensitive cell population damaged through ROS-dependent TRPA1 activation.",
+      "authors": [
+        "Groten, C. J.",
+        "Kwan, J.",
+        "Groening, J.",
+        "Belleville, M.",
+        "Weilinger, N.",
+        "Bai, Y.",
+        "Wendt, S.",
+        "Kortje, Z."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.10.19.760199",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.10.19.760199",
+      "abstract": "Oxidative stress is a pathological process driven by an imbalance between the production and clearance of reactive oxygen species (ROS). It is a hallmark of numerous brain disorders, driving neuroinflammation, blood-brain barrier (BBB) disruption, and neurodegeneration. Here, we used two-photon microscopy in rodent brain slices to evaluate cell-type vulnerability to oxidative stress. We identified a microvascular cell population displaying pronounced sensitivity to H2O2 and thiol oxidation. The…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Psilocybin asymmetrically modulates outcome-based choice and cortical processing under uncertainty",
+      "authors": [
+        "Jacobs, D. S.",
+        "Pacheco, A. T.",
+        "Olson, R.",
+        "Langdon, A. J.",
+        "Moghaddam, B."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.07.16.733837",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.07.16.733837",
+      "abstract": "Emerging clinical research with psilocybin highlights the value of meta-learning and flexible modification of previously learned strategies during the psychedelic trip on successful treatment outcome. Here we applied computational modeling and single unit prefrontal cortical recordings to characterize the effect of psilocybin on a task relevant to meta-learning where rats adjusted their choice according to shifting probabilities and recent outcomes. Psilocybin improved choice selectively in unc…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Socioeconomic disadvantage moderates the association between air pollution and functional brain organisation in late childhood",
+      "authors": [
+        "Berto, A.",
+        "Barron, A.",
+        "Tuulari, J. J.",
+        "Pastore, M.",
+        "Suuronen, I.",
+        "Jolly, A.",
+        "Li, R.",
+        "Veronese, M."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.07.771875",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.07.771875",
+      "abstract": "Background. Ambient air pollution can disrupt brain maturation during development, with amplified neurobehavioral outcomes in socioeconomically disadvantaged areas. Whether socioeconomic disadvantage modifies associations between air pollution and functional brain organisation remains unclear. We investigated associations between prenatal and late-childhood air pollution exposure and functional brain organisation, the moderating role of socioeconomic disadvantage, and whether functional connect…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Oligodendroglial dysfunction shapes neurological outcome in mouse models of CIT-associated primary microcephaly",
+      "authors": [
+        "Bonato, M.",
+        "Marchiotto, F.",
+        "Khastkhodaei Ardakani, M.",
+        "Ferrari, F. G. P.",
+        "Di Cintio, N.",
+        "Renna, A.",
+        "Roggero, O. M.",
+        "Montarolo, F."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.08.07.743469",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.08.07.743469",
+      "abstract": "Neurodevelopmental disorders are increasingly recognized as disorders of brain connectivity and circuit dysfunction. Growing evidence suggests that glial and myelin abnormalities may actively contribute to these alterations, rather than simply representing secondary consequences of impaired neuronal development. Primary autosomal recessive microcephaly type 17 (MCPH17) is a severe neurodevelopmental disorder caused by mutations in the CIT gene, encoding Citron kinase (CIT-K). Although MCPH17-as…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Nuclear progesterone receptors regulate pain through delta opioid receptors",
+      "authors": [
+        "Etcheberrigaray, D.",
+        "Sun, H.",
+        "Naqshbandi, F.",
+        "van den Oord, P.",
+        "Williamson, J.",
+        "Kapur, J.",
+        "Joshi, S."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.777383",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.777383",
+      "abstract": "Nuclear progesterone receptors (PRs) regulate pain responses; brain-wide PR absence protects female mice from pain while PR activation increases pain susceptibility. The molecular mechanisms underlying these effects remain unclear. We assessed whether PR's pain-modulating actions occur via opioid receptors, which form the endogenous analgesic system. We used adult female mice expressing PRs or lacking them in the central and peripheral nervous system (PRKO). We also used PR agonist segesterone…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Relative Blindsight Induced by Incongruency with Working Memory",
+      "authors": [
+        "Che, W.",
+        "Lau, H.",
+        "Nakamura, T."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.1101/2025.11.14.688399",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.1101/2025.11.14.688399",
+      "abstract": "The present study demonstrates a blindsight-like dissociation between subjective perception and general perceptual capacity in nonclinical observers. Participants performed either a two-interval forced-choice (2-IFC) or a Yes/No face detection task during working memory delay. To match general perceptual processing capacity across conditions, we titrated stimulus luminance contrast in the 2-IFC task and applied the same contrast in the Yes/No task. In Experiment 1, categorically incongruent (i.…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Modeling the Roles of Attention and Saccadic Suppression in Transsaccadic Space Updating",
+      "authors": [
+        "Wan, F.",
+        "Maheshwari, D.",
+        "Zhang, M.",
+        "Qian, N."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.777313",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.777313",
+      "abstract": "A mechanism for transsaccadic visual stability is forward remapping of receptive fields (RFs), or equivalently, backward updating of stimulus retinotopic positions, driven by corollary discharges (CDs) of saccade motor commands. However, this remapping or updating occurs only for attended stimuli, leading to debates on whether forward remapping is about shifting RFs or shifting attentional pointers. Here we show that these two views can be reconciled in a recent circuit model for remapping and…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Dynamic vision as a low-activity combination of static image responses",
+      "authors": [
+        "Causin, T.",
+        "Livingstone, M.",
+        "Wurm, M. F. N."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.04.770444",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.04.770444",
+      "abstract": "Visual perception happens in a dynamic world, yet our knowledge about the ventral visual system is based on experiments using static images flashed out of a blank screen. How well do they generalize to dynamic vision? We presented three macaques with 100 image-movie pairs while recording multiunit activity from face-selective patches in the inferotemporal cortex. Each image was displayed either in isolation or as the final frame of a movie, matching visual input and duration across conditions.…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Interleukin-17 Receptor A localization and the effects of interleukin-17A on neuronal morphogenesis",
+      "authors": [
+        "Itagaki, K.",
+        "Nakamura, K.",
+        "Sanaka, S.",
+        "Kubo, A.",
+        "Kamiya, S.",
+        "Kurama, Y.",
+        "Morikawa, M.",
+        "Iwata, S."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.30.777654",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.30.777654",
+      "abstract": "Inflammatory cytokines have been implicated in altered brain development and the pathogenesis of neurodevelopmental disorders. However, the extent to which these cytokines directly influence neuronal morphology and thereby affect neural circuit formation remains poorly understood. Interleukin-17A (IL-17A) mediates several effects of maternal immune activation on the developing brain. To investigate its role in neuronal morphogenesis, the distribution of IL-17 receptor A (IL17RA) was examined in…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Individual Differences in Striatal Activity-Motor Performance Relationships across Functional Subregions",
+      "authors": [
+        "Baz, G.-S.",
+        "Scherf, T.",
+        "Schmidt, R."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.777093",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.777093",
+      "abstract": "Understanding how neural activity relates to individual motor performance during learning remains a major challenge, particularly within the striatum, where limited functional sensitivity complicates the characterization of spatially localized responses. Here, we combined 7 T functional MRI with rapid temporal sampling (TR = 300 ms) and NORDIC denoising to investigate striatal activity-behaviour relationships during early motor sequence learning in 39 participants. By preserving unsmoothed voxe…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Cytosolic DNMT1 cooperates with DOCK7 to restrict neuronal branching",
+      "authors": [
+        "Zimmer-Bensch, G. M.",
+        "Pitschelatow, G.",
+        "Du, J.",
+        "Mueller, M. S.",
+        "Kurisu, J.",
+        "Kawaue, T.",
+        "Zuo, K.",
+        "Xie, S."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.1101/2025.10.19.683279",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.1101/2025.10.19.683279",
+      "abstract": "DNMT1 is a nuclear DNA methyltransferase with neuronal functions extending beyond replication-coupled methylation maintenance. Although also detected in the cytoplasm, its functions outside the nucleus remain poorly understood. Here, we identify a non-catalytic cytosolic function of DNMT1 that restricts branching in developing cortical neurons. Catalytically inactive and cytosol-restricted DNMT1 variants rescue the increased branching caused by endogenous DNMT1 depletion. We identify DOCK7, a R…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Evaluation of spatial transcriptomics for scalable studies of neurodevelopmental and psychiatric disorder mouse models",
+      "authors": [
+        "Nemera, M. T.",
+        "Law, T. E.",
+        "D'Souza, R. D.",
+        "Feng, A.",
+        "Edwards, J. R.",
+        "Dougherty, J.",
+        "Gabel, H. W."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.30.777612",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.30.777612",
+      "abstract": "Gene expression changes across brain regions and diverse cell types underlie the etiology and progression of many neurodevelopmental and psychiatric disorders (NPDs). Single-cell-resolution spatial transcriptomics is a powerful method for investigating gene expression states in the context of preserved spatial relationships, and therefore represents a useful tool for investigating the impact of NPD-causing gene mutations in mouse models. The methods for performing spatial transcriptomics experi…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "NeuronFlow: Volumetric image generation and segmentation for connectomics",
+      "authors": [
+        "Rieger, F.",
+        "Urbanova, Z.",
+        "Lacatusu, A.-M.",
+        "Mancu, A.",
+        "Kornfeld, J. M."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.30.777319",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.30.777319",
+      "abstract": "Acquiring synapse-level neural circuits, connectomes, is currently limited by the quality of automated reconstruction methods and the resulting immense cost of manually correcting neuron segmentations of brain microscopy images. We developed a generative image pipeline capable of producing realistic 3D brain data corresponding to segmentations, and used it to synthesize the Neuron Instance Segmentation Benchmark (NISB), featuring simulated ground truth segmentation in various imaging styles for…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Population brain anatomy from heterogeneous imaging",
+      "authors": [
+        "Puonti, O.",
+        "Nielsen, J. D.",
+        "Zemlyanker, D.",
+        "Williams-Ramirez, J.",
+        "Cerri, S.",
+        "Munk, A.",
+        "Billot, B.",
+        "ZHOU, Z."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.30.777611",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.30.777611",
+      "abstract": "Population studies of brain MRI largely rely on high-resolution research acquisitions, leaving vast numbers of clinical scans in hospital archives untapped because analysis methods cannot handle their variability in contrast, resolution, and coverage. We present InstantSurfer, an open-source deep learning framework that estimates cortical surfaces, subcortical structures, and their uncertainties from heterogeneous images in three seconds per scan. It analyzes individual scans and fuses them wit…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Re-evaluating L1CAM for enrichment of brain-derived extracellular vesicles across human tissues, brain cell models and plasma",
+      "authors": [
+        "Jia, Y.-J.",
+        "Feng, Y.",
+        "Xiong, Y.",
+        "Li, Q.-H.",
+        "Wang, Y.-Y.",
+        "Yu, H.-L.",
+        "Xin, J.-Y.",
+        "Xie, J.-H."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.776910",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.776910",
+      "abstract": "Brain-derived extracellular vesicles (EVs) in peripheral biofluids are of interest as minimally invasive biomarkers for neurological diseases. L1 cell adhesion molecule (L1CAM) is widely used to enrich putative neuronal or brain-derived EVs, yet its source specificity and EV association remain controversial. Here, we systematically evaluated L1CAM across human tissues, brain cell models and matched brain and plasma samples. We examined its distribution by histology and proteomics, assessed co-d…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Structured Transitions Between Motor Attractors in Drosophila Grooming",
+      "authors": [
+        "Syed, D. S.",
+        "Ravbar, P.",
+        "Masood, B.",
+        "Simpson, J. H."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.30.777441",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.30.777441",
+      "abstract": "Animals must balance behavioral stability with flexibility, yet the principles governing switching among actions remain poorly understood. Complex behaviors are often produced by alternating between simpler stable motor states, but whether these states correspond to dynamical attractors and how transitions occur between them remain unresolved. We analyzed these questions in Drosophila grooming behavior using a combination of high-speed kinematic tracking, dynamical systems modeling, optogenetic…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Behavioral signatures of confidence-guided waiting are discernible around choice in rats",
+      "authors": [
+        "Sugimoto, S.",
+        "Tanaka, Y. R."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.777213",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.777213",
+      "abstract": "Decision confidence helps animals allocate their resources between pursuing a possible reward and seeking another opportunity. Several behaviors have been proposed to track confidence, though their relative contributions and interactions remain unclear. Here, we developed a task where head-fixed rats made a visual choice and could start the next trial while still waiting for a possible reward. We used this waiting time, also called time investment, as a behavioral measure of confidence. We also…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Pupillary candidate biomarkers of autonomic regulatory processes in psychiatric conditions",
+      "authors": [
+        "Astenvald, R.",
+        "Barnett, W.",
+        "Axelsson, L.",
+        "Nystrom, P."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.30.777512",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.30.777512",
+      "abstract": "Background: Pupillometry provides a non-invasive measure of the autonomic nervous system and may offer objective and biologically informed markers of psychiatric conditions. This exploratory study examined whether biomarkers derived from a light-stimulation task were associated with psychiatric conditions, including attention-deficit/hyperactivity disorder, autism, anxiety-related conditions, and depressive conditions. Methods: A total of 237 participants (60.3% reported female gender) complete…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Clodronate Liposome Administration Exacerbates Ischemic Brain Injury With Myeloid Alterations Resembling Those Observed in Diabetes",
+      "authors": [
+        "Kato, Y.",
+        "Ito, R.",
+        "Yu, K.",
+        "Zhang, H.",
+        "Gilman, D.",
+        "Endo, H.",
+        "Liu, J."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.30.777621",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.30.777621",
+      "abstract": "Background: Functional recovery following ischemic stroke relies heavily on coordinated neurovascular remodeling and microenvironmental resolution of inflammation. Peripheral myeloid cells, historically viewed as uniform drivers of secondary ischemic destruction, comprise heterogeneous subpopulations with divergent reparative and destructive functions. However, the exact cellular subsets orchestrating cerebrovascular integrity and long-term tissue remodeling, and how metabolic comorbidities suc…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Beta activity gates speech production in millimeter-scale articulatory patches in the human primary motor cortex",
+      "authors": [
+        "Diamond, J. M.",
+        "Mahon, M.",
+        "Dister, J.",
+        "Barth, K.",
+        "Berkowitz, J.",
+        "Larsen, E.",
+        "Srivastava, A.",
+        "Rapoport, B. I."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.29.777036",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.29.777036",
+      "abstract": "Speech is produced by coordinated movements of the lips, tongue, jaw and larynx, controlled from ventral sensorimotor cortex. Recordings from the cortical surface have shown that this cortex is organized somatotopically by articulator, an organization that now supports neuroprostheses that decode attempted speech. Beta oscillations in sensorimotor cortex are thought to maintain the current motor state, and they are suppressed when speech begins. How articulatory information is organized at the…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Irradiance-dependent requirement for the melanopsin Opn4xa in zebrafish background adaptation",
+      "authors": [
+        "Takemae, K.",
+        "Kojima, D."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.31.777681",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.31.777681",
+      "abstract": "Most teleosts adjust their body color to match background light intensity, a camouflage response that depends on ocular photoreception. Zebrafish express five melanopsins across distinct classes of retinal neurons, but whether and how individual melanopsins contribute to this response, and whether any such contribution depends on irradiance, has remained unclear. Here we tracked body color in 5-day-old larvae while stepping white-light irradiance from 0.45 to 4.5 mW/cm2. The body color of larva…"
+    },
+    {
+      "source_id": "biorxiv-neuroscience",
+      "track": [
+        "A"
+      ],
+      "title": "Pupil-Linked Effects of Cue Uncertainty on Temporal Dynamics of Attentional Sampling",
+      "authors": [
+        "Liu, X.",
+        "Arcaro, M.",
+        "Kastner, S."
+      ],
+      "published": "2026-12-31",
+      "doi": "10.64898/2026.12.30.777629",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.64898/2026.12.30.777629",
+      "abstract": "Visual attention samples from the environment in rhythmic cycles, with alternating states of enhanced or diminished perceptual sensitivity at an attended location. However, whether these fluctuations are modulated by task context and how they relate to physiological markers of attentional engagement remain poorly understood. Here, we designed a task that combined elements of perceptual decision making and spatial attention to probe the effects of cue uncertainty on attention function. On each t…"
+    },
+    {
+      "source_id": "crossref-prx",
+      "track": [
+        "A"
+      ],
+      "title": "Color Centers and Hyperbolic Phonon Polaritons in Hexagonal Boron Nitride: A New Platform for Quantum Optics",
+      "authors": [
+        "Jie-Cheng Feng",
+        "Johannes Eberle",
+        "Sambuddha Chattopadhyay",
+        "Johannes Knörzer",
+        "Eugene Demler",
+        "Ataç İmamoğlu"
+      ],
+      "published": "2026-12-31",
+      "doi": "10.1103/rst6-xnn4",
+      "arxiv_id": "",
+      "url": "https://doi.org/10.1103/rst6-xnn4",
+      "abstract": "Hyperbolic phonon polaritons (HPPs) in hexagonal boron nitride (hBN) confine midinfrared light to deep-subwavelength scales and may offer a powerful route to achieve strong light-matter interactions. Generation and control of HPPs are typically accessed using near-field probes driven by strong light fields, which do not allow for exploring the quantum regime. A different frontier in hBN research focuses on color centers: these bright, stable, atomically localized quantum emitters that have rapi…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Published Tuition at U.S. Private Schools, 2026–27: Levels, Selection and the Independent–Catholic Price Gap",
+      "authors": [],
+      "published": "2027-01-01",
+      "doi": "10.35542/osf.io/3tzrw_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/3tzrw_v1/",
+      "abstract": "No federal survey has collected private school tuition since 2011–12. We record 2026–27 day tuition for 7,125 U.S. private schools, and seven-day boarding tuition for 228, from the schools’ own published schedules. Median day tuition is $11,400; weighted by enrollment it is $14,900. Schools that publish a price differ from those that do not, and inverse probability weighting lowers the median to $10,468. Within metropolitan areas, independent, Episcopal, Jewish and learning-differences schools…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "From Dependency to Diplomacy: Redefining Africa's Multilateral Strategy on Climate Change",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.31235/osf.io/fhw5t_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/fhw5t_v1/",
+      "abstract": "This paper demonstrates that since 2022, African states have transitioned to a diplomacy strategy in climate multilateralism in which they set the agenda rather than merely responding to it through summit declarations, coalitions, institutional membership, and conference hosting. Africa experiences some of the worst consequences of climate change despite producing less than 4 percent of the world's greenhouse gas emissions. African states have been claimants in the UN climate negotiations for t…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Les contributions de la psychologie politique à l'étude de la polarisation politique : État des lieux",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.31235/osf.io/9gv47_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/9gv47_v1/",
+      "abstract": "Cet article propose un état des lieux des principales contributions de la psychologie politique contemporaine à l'étude de la polarisation politique. En examinant trois piliers conceptuels majeurs—l'identité sociale et le tribalisme politique, la cognition motivée et le traitement de l'information, ainsi que les fondements moraux et les valeurs—nous montrons comment l'intégration de mécanismes psychologiques permet de mieux comprendre la formation des opinions, les dynamiques de polarisation, l…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Moral polarization - Entry for Elgar encyclopedia of moral psychology",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.31235/osf.io/wquyf_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/wquyf_v1/",
+      "abstract": "Moral polarization refers to the process by which political opponents come to perceive one another not merely as mistaken on policy questions but as morally deficient, threatening, or even evil. This encyclopedia entry describes the main aspects of this phenomenon."
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Human rights in environmental certification: gaps to close in consent, health and access to remedy across seafood, forest and palm oil standards",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.31235/osf.io/r2cw7_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/r2cw7_v1/",
+      "abstract": "Buyers, regulators and consumers increasingly rely on environmental certification, which has become a familiar shorthand for responsible production in seafood, forest and palm oil supply chains. A major gap exists, however, between the credibility these labels carry and what they actually require for the people whose lands, health and livelihoods are affected by certified production. This paper examines that gap protection by protection. It compares the standards and complaint procedures of fiv…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Quantum Physics Correction to Relativistic Velocity Addition Formula",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.31219/osf.io/4msb3_v2",
+      "arxiv_id": "",
+      "url": "https://osf.io/4msb3_v2/",
+      "abstract": "Inspection of the relativistic velocity addition formula reveals a need for a small but consequential correction: the said formula (v_BA=(v_B -v_A )/(1 - (v_A v_B)/c^2 ) or v_BA=(v_B +v_A )/(1 + (v_A v_B)/c^2 ) ) gives different answers for v_A= v_B=c. However, logic suggests that both answers should be the indeterminate v_BA=(0 )/(0 ). Since there was no error in the derivation of the formula within the conceptual framework of The Special Theory of Relativity (STR), the error may only be revea…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Performance is borrowed, structure is inherited: Uncovering global patterns in the evolution of music",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.31235/osf.io/9nm4c_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/9nm4c_v1/",
+      "abstract": "Whether global musical diversity reflects deep vertical cultural descent or recent borrowing across neighboring groups has been the subject of debate. Previous comparative work (Passmore et al., 2024) concluded that musical variation tracks geographic proximity rather than evolutionary ancestry, yet those tests were restricted to only 117 societies with matched population-genomic data. This study analyzes the full global Cantometrics archive (5,470 songs across 949 societies) mapped onto a time…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Out of sight, out of cart? The effect of a Nudge(+) that reduced visibility of meat promotions on supermarket shopping behavior",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.31235/osf.io/ez7y3_v3",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/ez7y3_v3/",
+      "abstract": "Supermarkets have a major influence on food purchases and thus represent a good starting point for shifting consumption toward plant-based options. In a field study within a Dutch discount supermarket chain (10 intervention, 10 control stores, 11 weeks), we evaluated the effect of two interventions that were each implemented during half of the weeks on animal- and plant-based purchasing. The Nudge (N) intervention reduced fresh meat visibility by moving promotional products from end-cap display…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "APTx Neuron: A Unified Trainable Neuron Architecture Integrating Activation and Computation",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.1007/978-3-032-27157-0_13",
+      "arxiv_id": "",
+      "url": "https://osf.io/dn8ws_v3/",
+      "abstract": "We propose the APTx Neuron, a novel, unified neural computation unit that integrates non-linear activation and linear transformation into a single trainable expression. The APTx Neuron is derived from the APTx activation function, thereby eliminating the need for separate activation layers and making the architecture both optimization-efficient and elegant. The proposed neuron follows the functional form $y = \\sum_{i=1}^{n} ((\\alpha_i + \\tanh(\\beta_i x_i)) \\cdot \\gamma_i x_i) + \\delta$, where a…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "From Task Delegation to Participation in Professional Decision-Making: A Narrative Review of Distributed Leadership and Teacher Professional Learning in Schools",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.31235/osf.io/8kpjb_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/8kpjb_v1/",
+      "abstract": "Distributing responsibilities among teachers does not necessarily give them influence over instructional decisions or lead to professional learning. This focused narrative review synthesises selected conceptual, survey, and case-study research on distributed leadership in primary and secondary schools. It distinguishes task delegation, substantive participation in professional decision-making, and teacher professional learning. The reviewed studies suggest that principals can create conditions…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Legal-Economic Analysis of The Conflicts And The Emergence of New Structures of The Financial, Monetary And Virtual Currency System In The International Economy (Case Study of the United States)",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.31235/osf.io/ksm42_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/ksm42_v1/",
+      "abstract": "Today, with the expansion of communication and information technologies, we are witnessing the emergence of the effects of virtual space in various areas of life, as the development of the virtual space economy has confronted the world of economics with a new phenomenon called cryptography, with the expansion of which, the monetary dominance of states is decreasing, and new players have entered the new virtual monetary system, and the balance between economic and political powers, especially th…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Rethinking Urban Sprawl: Magnetic Neighborhoods in a Medium-Sized City Context",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.31235/osf.io/yx57b_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/yx57b_v1/",
+      "abstract": "Rapid urbanization in medium-sized cities often produces uneven growth, socio-economic inequalities between parts of the city, and a fast loss of natural resources. This study develops a data-driven approach for analyzing urban growth at the neighborhood scale. It combines a morphological classification (“periphery-core”) with a socio-economic one (“attractive-repulsive”) and applies both to Lüleburgaz, a fast-growing medium-sized city in Türkiye. Contrary to traditional theories, radial and ri…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Pax Africana, Capital-City Geography and State Presence in the Democratic Republic of Congo.",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.31235/osf.io/73nem_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/73nem_v1/",
+      "abstract": "Pax Africana, as articulated by Ali A. Mazrui, places African security, mediation, intervention and arbitration within African agency and political ownership. This paper argues that capital-city geography should not only be considered within this framework but become a core tenet of it. As a state foundational measure, the location of a capital projects the distribution of administrative institutions and the infrastructure connecting regions both shapes how a state projects its intent across it…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Embedding and Assessing Practical AI Literacy Across Online and In-Person Sections",
+      "authors": [],
+      "published": "2027-01-01",
+      "doi": "10.35542/osf.io/mvzd9_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/mvzd9_v1/",
+      "abstract": "This chapter describes an AI-enhanced instructional model, Socratic AI homework using real financial market data combined with a portfolio project culminating in an oral examination, and reports preliminary descriptive evidence from its implementation in self-selected in-person and online synchronous sections of the same undergraduate course. Online students entered expecting fewer connections with classmates; their sense of belonging rose over the semester, and by the end preregistered measure…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Countries Are Not Risk Factors: Frontier Valuation Without a Country Premium",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.31235/osf.io/hb4ds_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/hb4ds_v1/",
+      "abstract": "In finance and economics, valuing assets within frontier countries routinely begins with an index label and a country risk premium added to the discount rate. We first establish a framework to define what makes a market frontier, a continuous score built from non-price measures across 191 economies, and then test whether that status is priced across equities, sovereign bonds, and currencies. In equities, for example, a standard perpetuity model with a country risk premium implies that stocks in…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "The East Asian Miracle and Export-Oriented Industrial Policy",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.31235/osf.io/m6agw_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/m6agw_v1/",
+      "abstract": "We examine the relationship between the turn towards export-oriented industrial policy (EOIP) and aggregate economic development in postwar East Asia. Drawing on historical evidence, we date the turn in Japan, Taiwan, South Korea, and Singapore and show that it combined macroeconomic reforms with substantial industrial policy interventions. We estimate cohort-specific effects using a synthetic difference-in-differences design with historically grounded estimation windows and placebo-based infer…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "From Diagram Interpretation to Misconception Diagnosis: Evaluating Multimodal Generative AI Feedback in Solid Mechanics",
+      "authors": [],
+      "published": "2027-01-01",
+      "doi": "10.35542/osf.io/8rhzf_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/8rhzf_v1/",
+      "abstract": "Multimodal generative artificial intelligence is increasingly used for educational support, but the technical and diagnostic validity of its feedback remains uncertain in diagram-dependent science, technology, engineering, and mathematics (STEM). We evaluated ChatGPT 5.5 Thinking and Gemini 3.5 Thinking using a 540-response solid mechanics benchmark: 288 screenshot-based solution- and tutor-mode responses across 24 problems, 144 matched responses to controlled textual restatements for a selecte…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Contemporary Application",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.31235/osf.io/qt2aw_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/qt2aw_v1/",
+      "abstract": "The architecture’s deployment surface in the contemporary American moment runs through documented state action across the four operative tiers, across multiple policy domains, and across the institutional hierarchy Sections II.G through II.I developed. This Part walks the contemporary record. The walk does not predict what the architecture might enable; it maps what state actors have already done."
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Time management practices of students at a medical training college in coastal Kenya: levels, sex differences and the performance of the Time Management Questionnaire",
+      "authors": [],
+      "published": "2027-01-01",
+      "doi": "10.35542/osf.io/zg7un_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/zg7un_v1/",
+      "abstract": "The concept of time-management is taught as a study skill in health profession training but there is little information available on how students in Kenyan Medical Training Colleges plan their time and if the tools used to measure this actually work. In a cross-sectional study done in a Medical Training College in Coastal Kenya we used the 18-item Time Management Questionnaire (TMQ). From 122 records 103 (57 females and 46 males) students gave consent and completed the questionnaire. We looked…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "The Broken Commute - The Broken Public Transport System of 21st Century Bengaluru",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.31235/osf.io/wyqtz_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/wyqtz_v1/",
+      "abstract": "With the ever-increasing number of startups in Bengaluru, there is an exponential increase of employees, which equates to more individuals using the public transport infrastructure of the city. Once imagined to be the backbone of urban mobility, the system today grapples with overcrowded public buses, delayed metro lines and traffic congestion. Therefore, the question dawns upon us, what are the biggest problems faced by an average commuter in Bengaluru. To answer this, we surveyed 73 commuters…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "From Qualitative Enquiry to Quantitative Modelling: Teaching Hydrostatic Pressure through a Deep-Sea Treasure Hunt",
+      "authors": [],
+      "published": "2027-01-01",
+      "doi": "10.35542/osf.io/gp8ny_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/gp8ny_v1/",
+      "abstract": "In lower secondary physics, students can use experiments to establish that pressure in a liquid increases with depth. This qualitative trend, however, does not by itself show why pressure is directly proportional to depth. This paper addresses the transition from qualitative enquiry to quantitative modelling through a lesson built around the story of Sun Wukong (the Monkey King) retrieving treasure from the sea in Journey to the West. Students are challenged to consider how an ordinary person c…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "An Open Diagnostic Item Bank for Algebra Readiness: Design, Verification and Simulated Recovery of Misconception Flags",
+      "authors": [],
+      "published": "2027-01-01",
+      "doi": "10.35542/osf.io/gxsku_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/gxsku_v1/",
+      "abstract": "Most classroom algebra tests report whether a student answered correctly but not why a wrong answer was chosen. This paper describes the AlgebraDx open diagnostic item bank (v1.0.0), a CC BY 4.0 set of 40 original multiple-choice items for students in grades 9 to 12. The items cover eight strands of algebra readiness, from the meaning of the equal sign to translating words into symbols. Each of the 120 wrong options is written to reveal one of 64 misconceptions documented in the mathematics-edu…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "AlgebraDx: Survey-Aware Diagnostic Classification Models in Python, with a Twelve-Skill Q-Matrix for Algebra Readiness",
+      "authors": [],
+      "published": "2027-01-01",
+      "doi": "10.35542/osf.io/prgy2_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/prgy2_v1/",
+      "abstract": "A test score says how much a student knows but not what. Diagnostic classification models (DCMs) replace the single score with a profile: for each skill in a fixed list, the probability that the student has mastered it. This paper describes AlgebraDx, an open-source Python package that fits the G-DINA family of DCMs (G-DINA, LCDM, DINA, DINO, A-CDM, LLM and R-RUM) to the kind of data that large-scale assessments produce. That means rotated booklets in which each student answers a fraction of th…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Early Warning from Public Data: An Interpretable, Calibrated School-Level Model of First-Year College Outcomes in Indiana",
+      "authors": [],
+      "published": "2027-01-01",
+      "doi": "10.35542/osf.io/95s4y_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/95s4y_v1/",
+      "abstract": "Weak first-year college outcomes cost students time and money, yet high schools learn about them only after a cohort has finished its first college year. We present an interpretable, calibrated early-warning model that predicts, for each Indiana public high school, the mean first-year credits and grade point average of its graduates who enroll at an Indiana public college, using only public school-level signals observable before those students reach college: grade 7/8 state mathematics results,…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "The Illusion of Professional Growth: Rethinking Teacher Knowledge and Deskilling in the Age of Generative AI",
+      "authors": [],
+      "published": "2027-01-01",
+      "doi": "10.35542/osf.io/ph7tk_v2",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/ph7tk_v2/",
+      "abstract": "Generative artificial intelligence (GenAI) has entered the teaching profession at a time when teachers’ opportunities to exercise professional knowledge and judgment have already been constrained by curricular standardization, scripted instruction, and accountability pressures. While growing attention has been paid to the knowledge and skills teachers need to engage with GenAI, less attention has been directed toward what happens to their professional knowledge through such engagement. Drawing…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Ephemeral Pyrotechnics: System Dynamics of Educational Gimmicks via the Flipped Classroom",
+      "authors": [],
+      "published": "2027-01-01",
+      "doi": "10.35542/osf.io/c853r_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/c853r_v1/",
+      "abstract": "Education systems repeatedly adopt high-visibility instructional reforms that surge rapidly, accumulate mostly positive research literatures, and disappear without formal cost-benefit accounting. This article conceptualises that macro-institutional pattern as 'ephemeral pyrotechnics' and examines the flipped classroom as a fast-moving diagnostic case. Combining a cross-national empirical audit (2012–2026) with an eight-stock political-pedagogical System Dynamics model anchored in open experimen…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Schools and Demographic Strata in the Association of Socioeconomic Status, Opportunity to Learn, and Achievement: A Cross-Classified Analysis of US PISA 2012",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.35542/osf.io/n2pbh_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/n2pbh_v1/",
+      "abstract": "Students simultaneously belong to schools and demographic strata, but these overlapping groupings are often modeled separately. This study examined whether the associations among socioeconomic status (SES), opportunity to learn (OTL), and achievement differ across school and stratum levels. We analyzed 2,830 complete-case students from 136 US schools in the 2012 Programme for International Student Assessment (PISA), cross-classifying students by school and 10 gender-by-race/ethnicity strata. Va…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "The Incubation Hypothesis: A Pedagogical and Assessment Ecosystem for the Mathematics Major",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.35542/osf.io/9yz5j_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/9yz5j_v1/",
+      "abstract": "Inspired by the developmental role of business incubators in helping nascent ventures become viable enterprises, this paper proposes Mathematical Incubation as an academic analogue within student-centered pedagogy and as a pedagogical and assessment ecosystem for realizing the Symbiosis Hypothesis. Its distinctive design commitment is to incorporate, in advance, opportunities for learners' life-developed ways of reasoning to surface during classroom encounters and become resources for mathemati…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "The Austro-Hungarian Empire: A Mathematical Assessment of Evidential Limits in Trade History and Policy",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.31235/osf.io/7mzy9_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/socarxiv/7mzy9_v1/",
+      "abstract": "Why do historians and economists, using identical historical datasets, consistently arrive at mutually exclusive conclusions? Using the trade data of the Austro- Hungarian Empire as a case study, this paper argues that the standard cliometric reliance on price-based indices suffers from a fundamental syntactic underdetermination. By generalizing the regression models used by scholars like Schulze and Wolf, this paper demonstrates that the mathematical syntax merely maps covariance; it is inhere…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Cognitive Processes Underlying the Math Skills between Parents’ and Their Children",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.35542/osf.io/qkfrb_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/qkfrb_v1/",
+      "abstract": "Math skills and difficulties are known to run in families but the mechanisms behind this intergenerational transmission remain unclear. This study investigates the intergenerational transmission of mathematical competence by examining the associations between parents’ and children’s cognitive processes and math skills. A total of 216 third graders (104 girls and 112 boys; Mage = 9 years and 10 months, SD = 3 months) and their parents (129 fathers and 166 mothers) completed math, non-symbolic an…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Heat-Safety Policy and Practice for Outdoor Physical Education in Indian Schools: A Scoping Review",
+      "authors": [],
+      "published": "2027-01-01",
+      "doi": "10.35542/osf.io/sjkx6_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/sjkx6_v1/",
+      "abstract": "Extreme heat threatens outdoor physical education (PE), yet Indian schools lack PE-specific heat guidance and teachers decide alone whether activity continues. This scoping review mapped international evidence on heat stress in school PE and sport and translated it into heat-safety policy and practice for Indian schools. Following PRISMA-ScR, PubMed, ERIC, and OpenAlex were searched for English-language peer-reviewed records from 2019 to 2026, with India-specific supplementary searches; screeni…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Rehabilitación comunitaria en la formación médica en Psiquiatría: análisis de los informes de visitas domiciliarias y psicoeducación",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.35542/osf.io/nrbfp_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/nrbfp_v1/",
+      "abstract": "Resumen: La rotación de Psiquiatría del programa de Medicina de la Unidad Central del Valle del Cauca, en Tuluá (Valle del Cauca, Colombia), incluye una práctica comunitaria de rehabilitación con visitas domiciliarias a personas con trastorno mental y baja adherencia. Sistematizamos la experiencia 2024-2026 según Jara Holliday para analizar su organización, evaluación y lo que los estudiantes hicieron y decidieron. Analizamos 22 informes sobre 19 pacientes y sus familias, y 120 rúbricas. Usamos…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Stay or Switch? U.S. Higher Education Institution Perceptions and Decisions to Retain or Change Institutional Accreditors",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.35542/osf.io/mp58h_v1",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/mp58h_v1/",
+      "abstract": "Federal regulations that took effect in 2020 removed the geographic boundaries that had limited most U.S. higher education institutions to a regional institutional accreditor. Little national evidence exists on whether institutions are considering a change of accreditor and what shapes that decision. This report presents summary tables from the Stay or Switch? Survey on Institutional Accreditation, completed between November 2025 and May 2026 by representatives of 463 accredited U.S. institutio…"
+    },
+    {
+      "source_id": "osf-preprints",
+      "track": [
+        "A",
+        "B",
+        "transversal"
+      ],
+      "title": "Disappearing Pressure, Enduring Purpose: Personal Purpose, Open AI Use, and Human Engagement in Education and Work",
+      "authors": [],
+      "published": "2026-12-31",
+      "doi": "10.35542/osf.io/hzbxr_v2",
+      "arxiv_id": "",
+      "url": "https://osf.io/preprints/edarxiv/hzbxr_v2/",
+      "abstract": "Generative AI can reduce the time, effort, and uncertainty involved in producing answers, weakening some traditional sources of productive cognitive effort without eliminating pressure itself. Institutions have responded with restrictions, renewed reliance on supervised assessment, or broad acceptance of AI use without enough attention to learning. This paper proposes a different approach: purposeful accountability. Instructors state course expectations and make institutional resources visible…"
+    },
+    {
+      "source_id": "collab-jwst",
+      "track": [
+        "A"
+      ],
+      "title": "1 min readAstronauts Complete Spacewalk, Restore Station Cooling Functionalityarticle2 days ago",
+      "authors": [],
+      "published": "2026-12-29",
+      "doi": "",
+      "arxiv_id": "",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+      "abstract": ""
+    },
+    {
+      "source_id": "collab-jwst",
+      "track": [
+        "A"
+      ],
+      "title": "3 min read Counting Down to 2027: One article 1 day ago",
+      "authors": [],
+      "published": "",
+      "doi": "",
+      "arxiv_id": "",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+      "abstract": ""
+    },
+    {
+      "source_id": "collab-jwst",
+      "track": [
+        "A"
+      ],
+      "title": "4 min read What’s Up: January 2027 Skywatching Tips from NASA article 12 hours ago",
+      "authors": [],
+      "published": "",
+      "doi": "",
+      "arxiv_id": "",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "abstract": ""
+    }
+  ]
+}

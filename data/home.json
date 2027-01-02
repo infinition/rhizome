@@ -1,5 +1,5 @@
 {
-  "maj": "2027-01-01",
+  "maj": "2027-01-02",
   "semaine": [
     {
       "titre": "Lien Analogie : Séparation d'échelles : relie une dynamique dopaminergique phasique sub-seco…",
@@ -77,5 +77,5 @@
     }
   ],
   "questions": [],
-  "couverture": "Couverture du 2027-01-01 : 16/28 sources OK (12 en erreur), 365/365 entrées récupérées (84 nouvelles)."
+  "couverture": "Couverture du 2027-01-02 : 20/28 sources OK (8 en erreur), 939/939 entrées récupérées (572 nouvelles)."
 }
